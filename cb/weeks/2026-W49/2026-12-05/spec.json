@@ -1,0 +1,188 @@
+{
+ "date": "2026-12-05",
+ "no": 13,
+ "tag": "#TipsMotor",
+ "thumb_title": [
+  "NARIK CHOKE",
+  "SAMBIL GAS?"
+ ],
+ "yt_title": "Narik Choke Sambil Buka Gas? Bisa Jadi Caramu Salah! #shorts",
+ "caption": "Choke ada dua tipe: kupu-kupu dan piston. Di tipe piston, gas harus tetap ditutup waktu choke aktif, kalau dibuka bensin tambahannya malah nggak keluar. Cek buku manual motormu dulu ya. Motor kamu pakai choke tipe apa? 👇\n\n#hondacb #cbjadul #karburator #tipsmotor #motorklasik #shorts",
+ "refs": "Otomotifnet, detikOto",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Narik choke sambil buka gas? Bisa jadi caramu salah.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "NARIK CHOKE",
+      "SAMBIL GAS?"
+     ],
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "bigtext",
+     "text": "BISA SALAH!",
+     "sub": "CEK DULU TIPENYA",
+     "color": "red",
+     "icon": "warn"
+    }
+   ]
+  },
+  {
+   "id": "fungsi",
+   "vo": "Choke itu fungsinya memperkaya campuran bensin, biar mesin dingin gampang hidup.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "icons",
+     "title": [
+      "FUNGSI CHOKE"
+     ],
+     "color": "orange",
+     "pill": "CAMPURAN LEBIH KAYA",
+     "pill_color": "orange",
+     "items": [
+      {
+       "icon": "clock",
+       "x": 540,
+       "y": 1050,
+       "size": 200
+      }
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "bigtext",
+     "text": "MESIN DINGIN",
+     "sub": "JADI GAMPANG HIDUP",
+     "color": "blue"
+    }
+   ]
+  },
+  {
+   "id": "kupu",
+   "vo": "Ada dua tipe. Tipe kupu-kupu, katupnya nutup mulut karbu. Di tipe ini, gas masih boleh dibuka.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "2 TIPE CHOKE",
+     "sub": "KUPU-KUPU & PISTON",
+     "color": "yellow"
+    },
+    {
+     "at": 0.5,
+     "scene": "icons",
+     "title": [
+      "TIPE KUPU-KUPU"
+     ],
+     "color": "green",
+     "pill": "GAS BOLEH DIBUKA",
+     "pill_color": "green",
+     "items": [
+      {
+       "icon": "check",
+       "x": 540,
+       "y": 1050,
+       "size": 150
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "piston",
+   "vo": "Tipe piston beda. Bensinnya lewat jalur khusus, namanya starting jet. Kalau gas dibuka, udara lewat venturi, bensin tambahannya malah nggak keluar.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "TIPE PISTON",
+     "sub": "LEWAT STARTING JET",
+     "color": "orange"
+    },
+    {
+     "at": 0.5,
+     "scene": "icons",
+     "title": [
+      "GAS DIBUKA?"
+     ],
+     "color": "red",
+     "pill": "BENSIN TAMBAHAN NGGAK KELUAR",
+     "pill_color": "red",
+     "items": [
+      {
+       "icon": "cross",
+       "x": 540,
+       "y": 1050,
+       "size": 150
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tutup",
+   "vo": "Jadi di tipe piston, gas harus tetap ditutup waktu choke aktif.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "mythfact",
+     "myth": "Choke + buka gas\nbiar cepat nyala",
+     "fact": "Tipe piston:\ngas harus ditutup"
+    }
+   ]
+  },
+  {
+   "id": "tips",
+   "vo": "Cek buku manual motormu, choke-nya tipe yang mana. Mesin udah hidup dan anget, choke dikembalikan. Kalau tetap susah nyala, cek ke bengkel.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "BIAR BENAR"
+     ],
+     "items": [
+      {
+       "text": "Cek tipe choke\ndi buku manual",
+       "mark": "1",
+       "color": "orange"
+      },
+      {
+       "text": "Mesin anget,\nchoke kembalikan",
+       "mark": "2",
+       "color": "blue"
+      },
+      {
+       "text": "Tetap susah nyala?\nKe bengkel",
+       "mark": "!",
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Follow, besok tips aman naik motor pas hujan deras.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "badge": "SERI EDUKASI CB",
+     "next": "Besok: tips aman naik motor pas hujan deras",
+     "refs": "Otomotifnet, detikOto"
+    }
+   ]
+  }
+ ]
+}

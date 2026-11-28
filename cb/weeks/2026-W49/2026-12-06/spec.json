@@ -1,0 +1,241 @@
+{
+ "date": "2026-12-06",
+ "no": 14,
+ "tag": "#TipsMotor",
+ "thumb_title": [
+  "HUJAN DERAS",
+  "GAS ATAU NEDUH?"
+ ],
+ "yt_title": "Hujan Deras, Tetap Gas atau Neduh? Ini Tips Aman Naik Motor #shorts",
+ "caption": "Musim hujan: cek rem, ban dan lampu, pelan di genangan, jaga jarak lebih jauh, dan ngerem halus pakai rem depan-belakang. Kalau hujan kelewat deras, neduh di tempat aman, jangan di kolong jembatan atau terowongan. Kamu biasanya terobos atau neduh? 👇\n\n#safetyriding #musimhujan #tipsmotor #hondacb #motorklasik #shorts",
+ "hero_prompt": "Photorealistic cinematic photo of a rider in a full rain suit and helmet with clear visor riding a classic small motorcycle slowly on a wet Indonesian road during heavy rain, headlight on, reflections on asphalt, safe riding, no logos, no text, no license plate, face not visible",
+ "refs": "detikOto",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Hujan deras, kamu tetap gas atau neduh? Ini tipsnya biar aman.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "HUJAN DERAS",
+      "GAS ATAU NEDUH?"
+     ],
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "hero_alert",
+     "text": "HATI-HATI!",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "cek",
+   "vo": "Pertama, cek motor. Rem pakem, ban nggak gundul, lampu nyala semua.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "CEK MOTOR"
+     ],
+     "items": [
+      {
+       "text": "Rem pakem",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Ban nggak gundul",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Lampu nyala semua",
+       "mark": "v",
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gear",
+   "vo": "Terus pakai jas hujan setelan, helm visor bening, sarung tangan, sama sepatu anti air.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "SAFETY GEAR"
+     ],
+     "items": [
+      {
+       "text": "Jas hujan setelan",
+       "mark": "1",
+       "color": "blue"
+      },
+      {
+       "text": "Helm visor bening",
+       "mark": "2",
+       "color": "blue"
+      },
+      {
+       "text": "Sarung tangan\n& sepatu anti air",
+       "mark": "3",
+       "color": "blue"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "genangan",
+   "vo": "Lewat genangan, kurangi kecepatan. Biar ban nggak ngambang di atas air, alias aquaplaning.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "gauge",
+     "title": [
+      "LEWAT GENANGAN"
+     ],
+     "value": [
+      0.8,
+      0.25
+     ],
+     "gauge_text": "PELAN",
+     "gauge_color": "green"
+    },
+    {
+     "at": 0.5,
+     "scene": "icons",
+     "title": [
+      "AQUAPLANING"
+     ],
+     "color": "blue",
+     "rain": true,
+     "pill": "BAN NGAMBANG DI AIR",
+     "pill_color": "blue",
+     "items": [
+      {
+       "icon": "wheel",
+       "x": 540,
+       "y": 1050,
+       "size": 260
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jarak",
+   "vo": "Jaga jarak lebih jauh dari biasanya. Jalan licin, jarak pandang juga pendek.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "JAGA JARAK",
+     "sub": "LEBIH JAUH DARI BIASANYA",
+     "color": "yellow",
+     "rain": true
+    },
+    {
+     "at": 0.5,
+     "scene": "icons",
+     "title": [
+      "JALAN LICIN"
+     ],
+     "color": "white",
+     "rain": true,
+     "items": [
+      {
+       "icon": "motor",
+       "x": 540,
+       "y": 1050,
+       "size": 260
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rem",
+   "vo": "Ngerem halus dan pelan, pakai rem depan sama belakang barengan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "lever",
+     "title": [
+      "NGEREM HALUS"
+     ],
+     "presses": 3,
+     "count_text": "TEKAN HALUS"
+    },
+    {
+     "at": 0.55,
+     "scene": "drum",
+     "title": [
+      "DEPAN + BELAKANG"
+     ],
+     "color": "green",
+     "expand": [
+      0,
+      0.9
+     ],
+     "rain": true
+    }
+   ]
+  },
+  {
+   "id": "neduh",
+   "vo": "Kalau hujannya kelewat deras, berhenti dan neduh. Tapi jangan neduh di kolong jembatan atau terowongan, bahaya buat kamu dan pengendara lain.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "icons",
+     "title": [
+      "KELEWAT DERAS?",
+      "NEDUH DULU"
+     ],
+     "color": "white",
+     "rain": true,
+     "items": [
+      {
+       "icon": "house",
+       "x": 540,
+       "y": 1050,
+       "size": 220
+      }
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "bigtext",
+     "text": "JANGAN DI KOLONG",
+     "sub": "JEMBATAN / TEROWONGAN",
+     "color": "red",
+     "icon": "cross"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Follow, minggu depan seri tips CB berikutnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "badge": "SERI MUSIM HUJAN",
+     "next": "Minggu depan: tips CB musim hujan lainnya",
+     "refs": "detikOto"
+    }
+   ]
+  }
+ ]
+}

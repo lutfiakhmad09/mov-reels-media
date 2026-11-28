@@ -1,0 +1,188 @@
+{
+ "date": "2026-12-01",
+ "no": 9,
+ "tag": "#TipsMotor",
+ "thumb_title": [
+  "GEBER GAS",
+  "SEBELUM MATI?"
+ ],
+ "yt_title": "Geber Gas Sebelum Matiin Motor Biar Aki Awet? Ternyata Mitos! #shorts",
+ "caption": "Kebiasaan geber gas sebelum matiin mesin ternyata mitos. Aki sudah diisi otomatis waktu motor jalan, dan mematikan mesin di putaran tinggi justru berisiko buat komponen mesin. Kamu masih suka geber sebelum matiin? Jujur di komen 👇\n\n#hondacb #motorklasik #tipsmotor #mitosmotor #rawatmotor #shorts",
+ "hero_prompt": "Photorealistic photo of a rider's gloved hand on the throttle grip of a classic 1970s small motorcycle parked at night in a quiet Indonesian alley, warm street light, shallow depth of field, no logos, no text, no license plate, no face",
+ "refs": "kumparanOTO",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Sebelum matiin motor, kamu suka geber gas dulu? Stop dulu.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "GEBER GAS",
+      "SEBELUM MATI?"
+     ],
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "bigtext",
+     "text": "STOP!",
+     "sub": "INI MITOS",
+     "color": "red",
+     "icon": "cross"
+    }
+   ]
+  },
+  {
+   "id": "warisan",
+   "vo": "Kebiasaan ini katanya warisan dari zaman dulu, biar kelistrikan motor tetap aman.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "WARISAN",
+     "sub": "KEBIASAAN ZAMAN DULU",
+     "color": "yellow",
+     "icon": "clock"
+    },
+    {
+     "at": 0.5,
+     "scene": "icons",
+     "title": [
+      "BIAR KELISTRIKAN",
+      "AMAN?"
+     ],
+     "color": "white",
+     "items": [
+      {
+       "icon": "battery",
+       "x": 540,
+       "y": 1050,
+       "size": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "katanya",
+   "vo": "Katanya biar aki tetap penuh. Padahal waktu motor jalan, aki udah diisi otomatis sama sistem pengisian.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "mythfact",
+     "myth": "Geber gas biar\naki penuh",
+     "fact": "Aki diisi otomatis\nwaktu motor jalan"
+    }
+   ]
+  },
+  {
+   "id": "oli",
+   "vo": "Bahayanya, pas mesin digeber terus kunci langsung dimatiin, oli belum sempat melumasi komponen yang lagi muter kencang.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "gauge",
+     "title": [
+      "DIGEBER",
+      "LANGSUNG MATI"
+     ],
+     "value": [
+      0.5,
+      0.95
+     ],
+     "gauge_text": "KENCANG",
+     "gauge_color": "red",
+     "icon": "warn"
+    },
+    {
+     "at": 0.5,
+     "scene": "icons",
+     "title": [
+      "OLI BELUM",
+      "SEMPAT MELUMASI"
+     ],
+     "color": "yellow",
+     "items": [
+      {
+       "icon": "oil",
+       "x": 540,
+       "y": 1050,
+       "size": 230
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "klep",
+   "vo": "Kasus terparahnya, klep bisa membentur piston. Mesin jebol, ongkos benerinnya mahal.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "piston",
+     "title": [
+      "KLEP BISA",
+      "BENTUR PISTON"
+     ],
+     "color": "red"
+    },
+    {
+     "at": 0.5,
+     "scene": "bigtext",
+     "text": "MESIN JEBOL",
+     "sub": "ONGKOS BENERIN MAHAL",
+     "color": "red",
+     "shake": true
+    }
+   ]
+  },
+  {
+   "id": "benar",
+   "vo": "Jadi biasain matiin mesin tanpa digeber, santai aja. Kalau mau cek aki, lihat indikator di panel, atau minta dicek di bengkel.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "YANG BENAR"
+     ],
+     "items": [
+      {
+       "text": "Matiin tanpa\ndigeber",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Cek indikator\naki di panel",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Ragu? Cek aki\ndi bengkel",
+       "mark": "!",
+       "color": "orange"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Follow, besok kita bedah cara kerja karburator CB.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "badge": "SERI MITOS MOTOR",
+     "next": "Besok: cara kerja karburator CB",
+     "refs": "kumparanOTO"
+    }
+   ]
+  }
+ ]
+}

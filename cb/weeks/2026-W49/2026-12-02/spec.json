@@ -1,0 +1,207 @@
+{
+ "date": "2026-12-02",
+ "no": 10,
+ "tag": "#TipsMotor",
+ "thumb_title": [
+  "KARBURATOR",
+  "KERJANYA GIMANA?"
+ ],
+ "yt_title": "Cara Kerja Karburator Motor CB Lawas, Gampang Dipahami! #shorts",
+ "caption": "CB lawas masih pakai karburator. Isinya ada mangkuk dan pelampung, pilot jet buat langsam, skep, main jet buat putaran tinggi, sampai choke. Kalau karbu bermasalah, setel di bengkel ya, jangan asal putar sekrup. Bagian karbu mana yang paling bikin kamu bingung? 👇\n\n#hondacb #cbjadul #motorklasik #karburator #edukasimotor #shorts",
+ "refs": "detikOto, GridOto",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "CB lawas masih pakai karburator. Tapi tahu nggak, kerjanya gimana?",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "KARBURATOR",
+      "KERJANYA GIMANA?"
+     ],
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "bigtext",
+     "text": "KARBURATOR",
+     "sub": "UDARA + BENSIN",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "tugas",
+   "vo": "Tugas karburator simpel: nyampur udara sama bensin, terus kirim campurannya ke ruang bakar.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "icons",
+     "title": [
+      "UDARA + BENSIN"
+     ],
+     "color": "orange",
+     "items": [
+      {
+       "icon": "fuel",
+       "x": 330,
+       "y": 1000,
+       "size": 170
+      },
+      {
+       "icon": "drop",
+       "x": 750,
+       "y": 1000,
+       "size": 140
+      }
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "piston",
+     "title": [
+      "MASUK",
+      "RUANG BAKAR"
+     ],
+     "stage": 0,
+     "color": "blue"
+    }
+   ]
+  },
+  {
+   "id": "pelampung",
+   "vo": "Bensin ditampung di mangkuk. Di dalamnya ada pelampung, yang nutup jalur bensin kalau isinya udah cukup, biar nggak banjir.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "MANGKUK",
+     "sub": "TEMPAT BENSIN DITAMPUNG",
+     "color": "blue"
+    },
+    {
+     "at": 0.5,
+     "scene": "bigtext",
+     "text": "PELAMPUNG",
+     "sub": "NUTUP JALUR BIAR NGGAK BANJIR",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "pilot",
+   "vo": "Waktu langsam, pilot jet yang kerja. Dia ngatur bensin pas gas belum dibuka.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "gauge",
+     "title": [
+      "LANGSAM"
+     ],
+     "value": 0.12,
+     "gauge_text": "PILOT JET",
+     "gauge_color": "blue"
+    },
+    {
+     "at": 0.5,
+     "scene": "bigtext",
+     "text": "PILOT JET",
+     "sub": "BENSIN SAAT GAS TERTUTUP",
+     "color": "blue"
+    }
+   ]
+  },
+  {
+   "id": "main",
+   "vo": "Gas dibuka, skep naik, jarum gas ikut naik. Main jet yang nyuplai bensin buat putaran menengah sampai tinggi.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "SKEP NAIK",
+     "sub": "JARUM GAS IKUT NAIK",
+     "color": "orange"
+    },
+    {
+     "at": 0.45,
+     "scene": "gauge",
+     "title": [
+      "GAS DIBUKA"
+     ],
+     "value": [
+      0.3,
+      0.9
+     ],
+     "gauge_text": "MAIN JET",
+     "gauge_color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "choke",
+   "vo": "Ada juga choke, buat bikin campuran lebih kaya pas mesin dingin. Kalau karbu bermasalah, setel di bengkel, jangan asal putar sekrup.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "icons",
+     "title": [
+      "CHOKE"
+     ],
+     "color": "white",
+     "pill": "CAMPURAN KAYA SAAT DINGIN",
+     "pill_color": "blue",
+     "items": [
+      {
+       "icon": "clock",
+       "x": 540,
+       "y": 1050,
+       "size": 200
+      }
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "icons",
+     "title": [
+      "SETEL DI BENGKEL"
+     ],
+     "color": "green",
+     "pill": "JANGAN ASAL PUTAR SEKRUP",
+     "pill_color": "red",
+     "items": [
+      {
+       "icon": "garage",
+       "x": 540,
+       "y": 1050,
+       "size": 300
+      },
+      {
+       "icon": "wrench",
+       "x": 800,
+       "y": 1340,
+       "size": 150
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Follow, besok nostalgia: bedain CB100 K nol, K satu, sama K dua.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "badge": "SERI EDUKASI CB",
+     "next": "Besok: beda CB100 K0, K1, dan K2",
+     "refs": "detikOto, GridOto"
+    }
+   ]
+  }
+ ]
+}

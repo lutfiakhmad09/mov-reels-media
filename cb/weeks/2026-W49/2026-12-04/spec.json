@@ -1,0 +1,191 @@
+{
+ "date": "2026-12-04",
+ "no": 12,
+ "tag": "#TipsMotor",
+ "thumb_title": [
+  "BENSIN FULL",
+  "TANGKI AWET?"
+ ],
+ "yt_title": "Isi Bensin Full Tank Bikin Tangki Awet? Mitos atau Fakta? #shorts",
+ "caption": "Tangki yang sering kosong di udara lembap gampang mengembun, lama-lama muncul karat dan kotoran yang bisa bikin saringan bensin buntu. Biasain isi setengah tangki atau lebih, apalagi kalau motor sering diparkir lama. Kamu biasanya isi full atau ngecer? 👇\n\n#tipsmotor #rawatmotor #mitosmotor #motorklasik #hondacb #shorts",
+ "refs": "detikOto",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Isi bensin full tank bikin tangki awet? Mitos atau fakta?",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "BENSIN FULL",
+      "TANGKI AWET?"
+     ],
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "bigtext",
+     "text": "MITOS / FAKTA?",
+     "color": "yellow",
+     "icon": "fuel"
+    }
+   ]
+  },
+  {
+   "id": "jawab",
+   "vo": "Ternyata ada benarnya, apalagi buat motor yang sering diparkir lama. Motor yang sering cuma diisi seliter, malah lebih rawan karat.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "ADA BENARNYA!",
+     "sub": "APALAGI MOTOR JARANG DIPAKAI",
+     "color": "green",
+     "icon": "check"
+    },
+    {
+     "at": 0.5,
+     "scene": "bigtext",
+     "text": "ISI SELITER?",
+     "sub": "LEBIH RAWAN KARAT",
+     "color": "orange",
+     "icon": "fuel"
+    }
+   ]
+  },
+  {
+   "id": "embun",
+   "vo": "Tangki yang sering kosong, di udara tropis yang lembap, gampang terjadi pengembunan. Apalagi pas malam yang dingin.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "icons",
+     "title": [
+      "TANGKI",
+      "SERING KOSONG"
+     ],
+     "color": "white",
+     "items": [
+      {
+       "icon": "fuel",
+       "x": 540,
+       "y": 1050,
+       "size": 260
+      }
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "icons",
+     "title": [
+      "UDARA LEMBAP",
+      "= MENGEMBUN"
+     ],
+     "color": "blue",
+     "rain": true,
+     "items": [
+      {
+       "icon": "drop",
+       "x": 400,
+       "y": 1000,
+       "size": 130
+      },
+      {
+       "icon": "drop",
+       "x": 680,
+       "y": 1100,
+       "size": 110
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "karat",
+   "vo": "Embun itu jadi air di dalam tangki. Lama-lama muncul karat dan kotoran.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "mythfact",
+     "myth": "Tangki kosong\naman-aman aja",
+     "fact": "Rawan embun,\nkarat & kotoran"
+    }
+   ]
+  },
+  {
+   "id": "buntu",
+   "vo": "Kotoran itu bisa bikin saringan bensin buntu, dan bikin komponen lain rusak.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "SARINGAN BUNTU",
+     "sub": "KOMPONEN LAIN IKUT RUSAK",
+     "color": "red",
+     "icon": "warn"
+    }
+   ]
+  },
+  {
+   "id": "tips",
+   "vo": "Jadi biasain isi setengah tangki atau lebih. Kalau bensin sering tersendat atau ada karat di tangki, cek ke bengkel.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "gauge",
+     "title": [
+      "ISI MINIMAL",
+      "SETENGAH"
+     ],
+     "value": [
+      0.2,
+      0.75
+     ],
+     "gauge_text": "1/2 ATAU LEBIH",
+     "gauge_color": "green"
+    },
+    {
+     "at": 0.5,
+     "scene": "checklist",
+     "title": [
+      "TANDA BAHAYA"
+     ],
+     "items": [
+      {
+       "text": "Bensin sering\ntersendat",
+       "mark": "!",
+       "color": "orange"
+      },
+      {
+       "text": "Ada karat\ndi tangki",
+       "mark": "!",
+       "color": "red"
+      },
+      {
+       "text": "Cek ke bengkel",
+       "mark": "v",
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Follow, besok cara pakai choke yang benar biar motor gampang nyala.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "badge": "SERI MITOS MOTOR",
+     "next": "Besok: cara pakai choke yang benar",
+     "refs": "detikOto"
+    }
+   ]
+  }
+ ]
+}

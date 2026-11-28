@@ -1,0 +1,219 @@
+{
+ "date": "2026-11-30",
+ "no": 8,
+ "tag": "#TipsMotor",
+ "thumb_title": [
+  "BOX FILTER",
+  "DICOPOT?"
+ ],
+ "yt_title": "Box Filter CB Dicopot, Pas Hujan Mesin Bisa Rusak Berat! #shorts",
+ "caption": "Copot box filter biar tarikan enteng? Pas musim hujan, air bisa kesedot ke karburator dan bikin mesin rusak berat. Mending box filter tetap terpasang, dan kalau filter basah, ganti lalu cek ke bengkel. Kamu tim box filter standar atau open filter? Tulis di komen 👇\n\n#hondacb #motorklasik #tipsmotor #musimhujan #karburator #shorts",
+ "hero_prompt": "Photorealistic close-up of a classic 1970s small motorcycle engine and carburetor area in heavy rain, water droplets splashing, moody dusk light, Indonesian street, no logos, no text, no license plate",
+ "refs": "Otomotifnet, GridOto",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Box filter CB dicopot biar enteng? Pas hujan, ini bahayanya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "BOX FILTER",
+      "DICOPOT?"
+     ],
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "hero_alert",
+     "text": "AWAS AIR!",
+     "icon": "drop"
+    }
+   ]
+  },
+  {
+   "id": "fungsi",
+   "vo": "Box filter tugasnya nyaring udara sebelum masuk karburator. Debu sama air ketahan di situ.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "icons",
+     "title": [
+      "FUNGSI",
+      "BOX FILTER"
+     ],
+     "color": "orange",
+     "items": [
+      {
+       "icon": "motor",
+       "x": 540,
+       "y": 1000,
+       "size": 300
+      }
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "icons",
+     "title": [
+      "NYARING",
+      "DEBU & AIR"
+     ],
+     "color": "blue",
+     "rain": true,
+     "items": [
+      {
+       "icon": "drop",
+       "x": 360,
+       "y": 1000,
+       "size": 140
+      },
+      {
+       "icon": "check",
+       "x": 720,
+       "y": 1000,
+       "size": 120
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "masalah",
+   "vo": "Kalau box-nya dicopot, pas hujan air bisa kesedot langsung ke karbu, terus masuk ke ruang bakar.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "icons",
+     "title": [
+      "TANPA BOX"
+     ],
+     "color": "red",
+     "rain": true,
+     "pill": "AIR KESEDOT KE KARBU",
+     "pill_color": "red",
+     "items": [
+      {
+       "icon": "drop",
+       "x": 540,
+       "y": 1050,
+       "size": 200
+      }
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "piston",
+     "title": [
+      "MASUK",
+      "RUANG BAKAR"
+     ],
+     "stage": 0,
+     "color": "blue"
+    }
+   ]
+  },
+  {
+   "id": "hammer",
+   "vo": "Air itu nggak bisa dimampatkan. Pas dikompresi piston, bisa kejadian water hammer. Mesin bisa rusak berat.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "piston",
+     "title": [
+      "AIR NGGAK BISA",
+      "DIMAMPATKAN"
+     ],
+     "stage": 1,
+     "color": "yellow"
+    },
+    {
+     "at": 0.5,
+     "scene": "bigtext",
+     "text": "WATER HAMMER",
+     "sub": "MESIN BISA RUSAK BERAT",
+     "color": "red",
+     "shake": true,
+     "icon": "warn"
+    }
+   ]
+  },
+  {
+   "id": "tenaga",
+   "vo": "Kata mekanik, tenaga yang naik dari copot box di motor standar nggak terlalu signifikan. Nggak sebanding sama risikonya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "gauge",
+     "title": [
+      "TENAGA NAIK?"
+     ],
+     "value": [
+      0.45,
+      0.52
+     ],
+     "gauge_text": "TIPIS",
+     "gauge_color": "yellow"
+    },
+    {
+     "at": 0.5,
+     "scene": "bigtext",
+     "text": "NGGAK SEBANDING",
+     "sub": "SAMA RISIKONYA",
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "basah",
+   "vo": "Satu lagi, filter kertas bawaan pabrik nggak bisa dicuci air. Kalau basah kena banjir, ganti baru, terus bawa ke bengkel buat dicek.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "mythfact",
+     "myth": "Filter kertas basah\ntinggal dicuci",
+     "fact": "Nggak bisa dicuci,\nharus ganti baru"
+    },
+    {
+     "at": 0.55,
+     "scene": "icons",
+     "title": [
+      "CEK KE BENGKEL"
+     ],
+     "color": "green",
+     "items": [
+      {
+       "icon": "garage",
+       "x": 540,
+       "y": 1000,
+       "size": 320
+      },
+      {
+       "icon": "wrench",
+       "x": 800,
+       "y": 1320,
+       "size": 160
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Follow, besok kita bongkar mitos geber gas sebelum matiin motor.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "badge": "SERI MUSIM HUJAN",
+     "next": "Besok: mitos geber gas sebelum matiin motor",
+     "refs": "Otomotifnet, GridOto"
+    }
+   ]
+  }
+ ]
+}

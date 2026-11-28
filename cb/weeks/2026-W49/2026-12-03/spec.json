@@ -1,0 +1,188 @@
+{
+ "date": "2026-12-03",
+ "no": 11,
+ "tag": "#TipsMotor",
+ "thumb_title": [
+  "CB100 K0, K1, K2",
+  "BEDANYA APA?"
+ ],
+ "yt_title": "Honda CB100 K0, K1, K2: Begini Cara Bedainnya dari Tangki #shorts",
+ "caption": "CB100 tertua di Indonesia keluaran 1970 (K0), lalu K1 (1971) dan K2 (1972–1975). Salah satu cara bedainnya lihat tangki dan kunci tutup tangkinya. Iklan tahun 1981 bilang 'diciptakan untuk selamanya', dan sampai sekarang CB masih dicari. CB kamu atau CB bapakmu seri apa? 👇\n\n#hondacb #cb100 #cbjadul #motorklasik #nostalgia #shorts",
+ "hero_prompt": "Photorealistic photo of a restored classic 1970s small naked motorcycle with a chrome-accented fuel tank and round headlight, parked in front of an old Indonesian shophouse in warm afternoon light, vintage nostalgic mood, no logos, no emblem, no text, no license plate",
+ "refs": "GridOto, Otomotifnet",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "CB100 jadul itu ada seri K nol, K satu, sama K dua. Bedanya di mana?",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "CB100 JADUL",
+      "ADA 3 SERI"
+     ],
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "bigtext",
+     "text": "K0 • K1 • K2",
+     "sub": "BEDANYA DI MANA?",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "tahun",
+   "vo": "Menurut GridOto, CB100 tertua di Indonesia keluaran tahun tujuh puluh, kode K nol. Tahun tujuh satu K satu, terus tujuh dua sampai tujuh lima K dua.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "1970 = K0",
+     "sub": "CB100 TERTUA DI INDONESIA",
+     "color": "yellow"
+    },
+    {
+     "at": 0.5,
+     "scene": "checklist",
+     "title": [
+      "URUTANNYA"
+     ],
+     "items": [
+      {
+       "text": "1970",
+       "mark": "K0",
+       "color": "orange"
+      },
+      {
+       "text": "1971",
+       "mark": "K1",
+       "color": "blue"
+      },
+      {
+       "text": "1972 - 1975",
+       "mark": "K2",
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sama",
+   "vo": "Ciri yang sama: emblem sayap dan tulisan Honda di dua sisi tangki, ada lipatan memanjang di atas tangki, dan tutup tangkinya di kanan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "CIRI YANG SAMA"
+     ],
+     "items": [
+      {
+       "text": "Emblem sayap di\ndua sisi tangki",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Lipatan memanjang\ndi atas tangki",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Tutup tangki\ndi sisi kanan",
+       "mark": "v",
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k0",
+   "vo": "K nol, tangkinya kelihatan sedikit lebih besar, dan kunci tutup tangkinya mendatar.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "K0",
+     "sub": "TANGKI SEDIKIT LEBIH BESAR",
+     "color": "orange"
+    },
+    {
+     "at": 0.5,
+     "scene": "bigtext",
+     "text": "KUNCI TUTUP",
+     "sub": "MENDATAR",
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "k1k2",
+   "vo": "K satu, bentuk tutupnya sama kayak K nol, tapi dudukan tangkinya lebih panjang. K dua, kunci tutup tangkinya berdiri kalau dilihat dari atas.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "K1",
+     "sub": "DUDUKAN TANGKI LEBIH PANJANG",
+     "color": "blue"
+    },
+    {
+     "at": 0.5,
+     "scene": "bigtext",
+     "text": "K2",
+     "sub": "KUNCI TUTUP BERDIRI",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "id": "iklan",
+   "vo": "Iklan koran tahun delapan satu sampai bilang: diciptakan untuk selamanya. Dan sampai sekarang, CB masih dicari.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "IKLAN 1981:"
+     ],
+     "color": "yellow",
+     "rain": false,
+     "zoom": [
+      1.05,
+      1.2
+     ],
+     "pill": "DICIPTAKAN UNTUK SELAMANYA",
+     "pill_color": "yellow"
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "MASIH DICARI",
+     "sub": "SAMPAI SEKARANG",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "CB kamu seri apa? Follow, besok kita bahas mitos isi bensin full tank.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "badge": "SERI NOSTALGIA CB",
+     "next": "Besok: mitos isi bensin full tank",
+     "refs": "GridOto, Otomotifnet"
+    }
+   ]
+  }
+ ]
+}
