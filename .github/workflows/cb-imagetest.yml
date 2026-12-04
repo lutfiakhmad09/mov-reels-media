@@ -6,7 +6,13 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - run: python3 cb/engine/imagetest.py
-        env: { GEMINI_KEYS: "${{ secrets.GEMINI_KEYS }}" }
-      - uses: actions/upload-artifact@v4
-        with: { name: imgtest, path: /tmp/imgtest/, if-no-files-found: ignore, retention-days: 3 }
+      - run: |
+          mkdir -p /tmp/imgtest && python3 - <<'PY'
+          import json
+          s=json.load(open("cb/weeks/2026-W49/2026-12-06/spec_b.json"))
+          s["segments"]=s["segments"][:3]; s.pop("hero_prompt",None)
+          json.dump(s,open("/tmp/imgtest/spec.json","w"))
+          PY
+          python3 cb/engine/images.py /tmp/imgtest/spec.json /tmp/imgtest
+          python3 -c "from PIL import Image;import glob;[print(f,Image.open(f).size) for f in glob.glob('/tmp/imgtest/*.jpg')]" || true
+        env: { CF_ACCOUNT_ID: "${{ secrets.CF_ACCOUNT_ID }}", CF_API_TOKEN: "${{ secrets.CF_API_TOKEN }}" }
