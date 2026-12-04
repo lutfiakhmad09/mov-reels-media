@@ -22,7 +22,7 @@ def git_push(paths, msg):
 def first_run():
     return dt.datetime.now(dt.timezone(dt.timedelta(hours=7))).hour < 6
 
-SLOTS = [("spec.json", "", os.environ.get("CB_POST_TIME_A", "12:00")), ("spec_b.json", "-b", os.environ.get("CB_POST_TIME_B", "18:00"))]
+SLOTS = [("spec.json", "", os.environ.get("CB_POST_TIME_A", "11:45")), ("spec_b.json", "-b", os.environ.get("CB_POST_TIME_B", "18:00"))]
 WIB = dt.timezone(dt.timedelta(hours=7))
 
 def due_time(today, hhmm):
