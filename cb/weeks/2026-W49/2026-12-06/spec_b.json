@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-06",
+ "no": "14B",
+ "tag": "#TipsMotor",
+ "post_time": "18:00",
+ "thumb_title": [
+  "BAN KURANG",
+  "ANGIN?"
+ ],
+ "yt_title": "Ban Kurang Angin Bikin Boros dan Bahaya, Kok Bisa? #shorts",
+ "caption": "Ban kurang angin bikin motor berat, bensin lebih boros, ban cepat aus di pinggir, dan handling jadi nggak stabil, apalagi pas jalan basah. Tekanan yang pas lihat di stiker motor atau buku manual, dan ceknya pas ban masih dingin. Terakhir cek angin kapan? 👇\n\n#banmotor #tipsmotor #safetyriding #hondacb #motorklasik #shorts",
+ "hero_prompt": "Photorealistic close-up of a slightly flat underinflated motorcycle tire on a classic small motorcycle parked on wet asphalt, low angle, moody light, no logos, no text, no license plate",
+ "refs": "Saran umum produsen ban & buku manual motor",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Motor kerasa berat dan bensin cepet abis? Coba cek ini dulu.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "BAN KURANG",
+      "ANGIN?"
+     ],
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "CEK BAN!",
+     "sub": "SEBELUM JALAN",
+     "color": "yellow",
+     "icon": "wheel"
+    }
+   ]
+  },
+  {
+   "id": "boros",
+   "vo": "Ban kurang angin bikin permukaan ban yang nempel ke aspal makin lebar. Mesin kerja lebih berat, bensin lebih boros.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "low angle close-up of an underinflated motorcycle tire bulging on asphalt, detailed rubber texture",
+     "fallback": {
+      "scene": "wheel",
+      "title": [
+       "BAN NGEMPES"
+      ]
+     },
+     "title": [
+      "MESIN KERJA",
+      "LEBIH BERAT"
+     ],
+     "color": "orange"
+    },
+    {
+     "at": 0.55,
+     "scene": "icons",
+     "title": [
+      "BENSIN BOROS"
+     ],
+     "color": "red",
+     "items": [
+      {
+       "icon": "fuel",
+       "x": 540,
+       "y": 1050,
+       "size": 240
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aus",
+   "vo": "Ban juga cepet aus di bagian pinggir, jadi harus ganti lebih cepet.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "close-up of a worn motorcycle tire with uneven wear on the edges of the tread",
+     "fallback": {
+      "scene": "icons",
+      "title": [
+       "CEPET AUS"
+      ],
+      "items": [
+       {
+        "icon": "wheel",
+        "x": 540,
+        "y": 1050,
+        "size": 240
+       }
+      ]
+     },
+     "title": [
+      "PINGGIR BAN",
+      "CEPET AUS"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "bahaya",
+   "vo": "Yang paling bahaya, handling jadi nggak stabil. Apalagi pas jalan basah dan ngerem mendadak.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "classic motorcycle riding carefully on a wet road in the rain at dusk, headlight on, reflections, rider face not visible",
+     "fallback": {
+      "scene": "hero_alert"
+     },
+     "title": [
+      "HANDLING",
+      "NGGAK STABIL"
+     ],
+     "color": "red",
+     "rain": true,
+     "pill": "BAHAYA DI JALAN BASAH",
+     "pill_color": "red"
+    }
+   ]
+  },
+  {
+   "id": "cara",
+   "vo": "Tekanan yang pas lihat di stiker motor atau buku manual. Ceknya pas ban masih dingin, minimal seminggu sekali.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "hand holding a tire pressure gauge on the valve of a motorcycle tire at a gas station air pump, close-up",
+     "fallback": {
+      "scene": "gauge",
+      "title": [
+       "CEK TEKANAN"
+      ],
+      "value": [
+       0.3,
+       0.7
+      ]
+     },
+     "title": [
+      "LIHAT STIKER",
+      "/ BUKU MANUAL"
+     ],
+     "color": "green"
+    },
+    {
+     "at": 0.55,
+     "scene": "checklist",
+     "title": [
+      "CARA CEK"
+     ],
+     "items": [
+      {
+       "text": "Ban masih dingin",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Seminggu sekali",
+       "mark": "v",
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu terakhir cek angin ban kapan? Jawab jujur di komen, dan follow buat tips motor lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "title": [
+      "TERAKHIR CEK",
+      "ANGIN KAPAN?"
+     ]
+    }
+   ]
+  }
+ ]
+}

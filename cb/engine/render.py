@@ -490,7 +490,33 @@ def sc_cta(p, lt, bd, t, wimg, h):
     if p.get("refs"): text_c(h, (W // 2, 1880), "Referensi: " + p["refs"], F(28, False), fill=(170, 180, 200))
     return (1.0, W / 2, H / 2)
 
-SCENES = {"hero": sc_hero, "hero_alert": sc_hero_alert, "wheel": sc_wheel, "drum": sc_drum, "plug": sc_plug, "chain": sc_chain,
+PHOTOS = {}
+def load_photo(name):
+    if name not in PHOTOS:
+        fp = os.path.join(SPEC_DIR, name)
+        if not os.path.exists(fp): PHOTOS[name] = None
+        else:
+            im = Image.open(fp).convert("RGB"); sc = max(W * 1.18 / im.width, H * 1.18 / im.height)
+            PHOTOS[name] = im.resize((int(im.width * sc) + 1, int(im.height * sc) + 1), Image.LANCZOS).convert("RGBA")
+    return PHOTOS[name]
+
+def sc_photo(p, lt, bd, t, wimg, h):
+    """Foto realistis (AI) full-screen + Ken Burns. p: img, title, color, pill, pill_color, pan (dx,dy -1..1), zoom, fallback{scene..}"""
+    im = load_photo(p.get("img", ""))
+    if im is None:
+        fb = dict(p.get("fallback") or {"scene": "hero", "title": p.get("title")}); return SCENES[fb.get("scene", "hero")](fb, lt, bd, t, wimg, h)
+    f = ease(lt / max(bd, 0.3)) * 0.6 + (lt / max(bd, 0.3)) * 0.4
+    dx, dy = p.get("pan", [0.3, -0.2]); mx, my = im.width - W, im.height - H
+    x0 = int(mx / 2 + dx * mx / 2 * (f - 0.5) * 2 * 0.9); y0 = int(my / 2 + dy * my / 2 * (f - 0.5) * 2 * 0.9)
+    wimg.alpha_composite(im.crop((x0, y0, x0 + W, y0 + H)))
+    wimg.alpha_composite(grad)
+    if p.get("rain"): rain(ImageDraw.Draw(wimg), t, 110)
+    if p.get("title"): title(h, p["title"], lt, p.get("color", "white"), y=p.get("y", 290), size=p.get("size", 96))
+    if p.get("pill"): pill(h, (W // 2, p.get("pill_y", 1360)), p["pill"], p.get("pill_color", "orange"), size=52, k=pop((lt - 0.35) / 0.3))
+    if p.get("label"): pill(h, (W // 2, p.get("label_y", 1180)), p["label"], p.get("label_color", "yellow"), size=46, k=pop((lt - 0.6) / 0.3))
+    return (rng2(p.get("zoom", [1.0, 1.06]), lt / max(bd, 0.3)), W / 2, H / 2)
+
+SCENES = {"photo": sc_photo, "hero": sc_hero, "hero_alert": sc_hero_alert, "wheel": sc_wheel, "drum": sc_drum, "plug": sc_plug, "chain": sc_chain,
           "piston": sc_piston, "gauge": sc_gauge, "lever": sc_lever, "icons": sc_icons, "checklist": sc_checklist,
           "mythfact": sc_mythfact, "bigtext": sc_bigtext, "cta": sc_cta}
 
@@ -501,12 +527,12 @@ def apply_cam(img, z, cx, cy):
     return img.transform((W, H), Image.AFFINE, (1 / z, 0, x0, 0, 1 / z, y0), resample=Image.BILINEAR)
 
 def main():
-    global HERO, HERO_BLUR
+    global HERO, HERO_BLUR, SPEC_DIR
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     stills = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--stills=")), None)
     spec = json.load(open(args[0], encoding="utf-8")); OUT = args[1]
     AUDIO = args[2] if len(args) > 2 else None; SFX = args[3] if len(args) > 3 else None
-    hp = os.path.join(os.path.dirname(os.path.abspath(args[0])), "hero.png")
+    SPEC_DIR = os.path.dirname(os.path.abspath(args[0])); hp = os.path.join(SPEC_DIR, "hero.png")
     if os.path.exists(hp):
         im = Image.open(hp).convert("RGB"); sc = max(W / im.width, H / im.height)
         im = im.resize((int(im.width * sc) + 1, int(im.height * sc) + 1), Image.LANCZOS)

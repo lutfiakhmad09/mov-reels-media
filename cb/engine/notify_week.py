@@ -8,8 +8,9 @@ HARI = ["Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu", "Minggu"]
 def fetch_heroes():
     """Spec boleh berisi hero_url (link ekspor Canva, berlaku ~24 jam) -> unduh jadi hero.png."""
     import urllib.request
-    for sp in glob.glob(os.path.join(ROOT, "weeks", "*", "*", "spec.json")):
-        s = json.load(open(sp, encoding="utf-8")); hp = os.path.join(os.path.dirname(sp), "hero.png")
+    for sp in glob.glob(os.path.join(ROOT, "weeks", "*", "*", "spec*.json")):
+        sfx = "-b" if sp.endswith("spec_b.json") else ""
+        s = json.load(open(sp, encoding="utf-8")); hp = os.path.join(os.path.dirname(sp), f"hero{sfx}.png")
         if s.get("hero_url") and not os.path.exists(hp):
             try:
                 data = urllib.request.urlopen(s["hero_url"], timeout=120).read()
@@ -22,11 +23,11 @@ def main():
     fetch_heroes()
     for w in sorted(glob.glob(os.path.join(ROOT, "weeks", "*"))):
         if os.path.exists(os.path.join(w, "NOTIFIED")) or not os.path.exists(os.path.join(w, "READY")): continue
-        lines = [f"🏍️ Naskah CB Shorts minggu {os.path.basename(w)} (tayang 18.00 WIB)\n"]
+        lines = [f"🏍️ Naskah CB Shorts minggu {os.path.basename(w)} (2 video/hari: 12.00 & 18.00 WIB)\n"]
         note = os.path.join(w, "research.md")
-        for sp in sorted(glob.glob(os.path.join(w, "*", "spec.json"))):
+        for sp in sorted(glob.glob(os.path.join(w, "*", "spec*.json"))):
             s = json.load(open(sp, encoding="utf-8")); d = dt.date.fromisoformat(s["date"])
-            lines.append(f"#{s.get('no', '')} {HARI[d.weekday()]} {d.strftime('%d/%m')} — {s['yt_title']}")
+            lines.append(f"#{s.get('no', '')} {HARI[d.weekday()]} {d.strftime('%d/%m')} {s.get('post_time', '18:00' if sp.endswith('_b.json') else '12:00')} — {s['yt_title']}")
             lines.append("   Hook: " + s["segments"][0]["vo"])
             lines.append("   Isi: " + " ".join(seg["vo"] for seg in s["segments"][1:-1])[:300] + "\n")
         if os.path.exists(note): lines.append("📈 Riset tren:\n" + open(note, encoding="utf-8").read()[:900] + "\n")

@@ -41,27 +41,37 @@
    "beats": [
     {
      "at": 0,
-     "scene": "checklist",
+     "scene": "photo",
+     "img": "a1.jpg",
+     "prompt": "rider checking the front brake and tire of a classic motorcycle before riding in the rain, close-up",
+     "fallback": {
+      "scene": "checklist",
+      "title": [
+       "CEK MOTOR"
+      ],
+      "items": [
+       {
+        "text": "Rem pakem",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Ban nggak gundul",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Lampu nyala semua",
+        "mark": "v",
+        "color": "green"
+       }
+      ]
+     },
      "title": [
       "CEK MOTOR"
      ],
-     "items": [
-      {
-       "text": "Rem pakem",
-       "mark": "v",
-       "color": "green"
-      },
-      {
-       "text": "Ban nggak gundul",
-       "mark": "v",
-       "color": "green"
-      },
-      {
-       "text": "Lampu nyala semua",
-       "mark": "v",
-       "color": "green"
-      }
-     ]
+     "color": "white",
+     "rain": false
     }
    ]
   },
@@ -101,16 +111,26 @@
    "beats": [
     {
      "at": 0,
-     "scene": "gauge",
+     "scene": "photo",
+     "img": "a2.jpg",
+     "prompt": "classic motorcycle slowly crossing a shallow puddle on a rainy Indonesian street, splash, headlight on, rider face not visible",
+     "fallback": {
+      "scene": "gauge",
+      "title": [
+       "LEWAT GENANGAN"
+      ],
+      "value": [
+       0.8,
+       0.25
+      ],
+      "gauge_text": "PELAN",
+      "gauge_color": "green"
+     },
      "title": [
       "LEWAT GENANGAN"
      ],
-     "value": [
-      0.8,
-      0.25
-     ],
-     "gauge_text": "PELAN",
-     "gauge_color": "green"
+     "color": "white",
+     "rain": false
     },
     {
      "at": 0.5,
@@ -139,9 +159,19 @@
    "beats": [
     {
      "at": 0,
-     "scene": "bigtext",
-     "text": "JAGA JARAK",
-     "sub": "LEBIH JAUH DARI BIASANYA",
+     "scene": "photo",
+     "img": "a3.jpg",
+     "prompt": "view from behind of motorcycles keeping distance on a wet road in heavy rain, tail lights reflecting on asphalt",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "JAGA JARAK",
+      "sub": "LEBIH JAUH DARI BIASANYA",
+      "color": "yellow",
+      "rain": true
+     },
+     "title": [
+      "JAGA JARAK"
+     ],
      "color": "yellow",
      "rain": true
     },
@@ -237,5 +267,6 @@
     }
    ]
   }
- ]
+ ],
+ "post_time": "12:00"
 }

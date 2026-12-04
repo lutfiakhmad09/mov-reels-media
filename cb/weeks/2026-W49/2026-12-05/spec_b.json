@@ -1,0 +1,218 @@
+{
+ "date": "2026-12-05",
+ "no": "13B",
+ "tag": "#PerawatanMotor",
+ "post_time": "18:00",
+ "thumb_title": [
+  "CUCI MOTOR",
+  "BIKIN MOGOK?"
+ ],
+ "yt_title": "Cuci Motor Pakai Semprotan Kencang, Bisa Bikin Mogok? #shorts",
+ "caption": "Semprotan air bertekanan tinggi enak buat ngilangin lumpur, tapi jangan diarahkan langsung ke soket kelistrikan, karburator/filter udara, panel speedometer, dan bearing roda. Air bisa masuk dan bikin brebet atau karat. Kamu biasanya cuci sendiri atau di steam? 👇\n\n#cucimotor #perawatanmotor #hondacb #tipsmotor #motorklasik #shorts",
+ "hero_prompt": "Photorealistic photo of a high pressure water jet spraying directly at the engine of a classic small motorcycle at an Indonesian motorcycle wash, water mist, dramatic light, no logos, no text, no license plate",
+ "refs": "Saran umum perawatan bengkel resmi",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Habis dicuci, motor malah susah hidup? Bisa jadi gara-gara ini.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "CUCI MOTOR",
+      "BIKIN MOGOK?"
+     ],
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "SEMPROTAN KENCANG",
+     "sub": "SALAH ARAH",
+     "color": "red",
+     "icon": "warn"
+    }
+   ]
+  },
+  {
+   "id": "kenapa",
+   "vo": "Semprotan air yang kencang bisa nembus ke celah-celah, padahal ada bagian yang nggak boleh kemasukan air.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "close-up of high pressure water spray hitting the side of a motorcycle engine and wiring, water droplets frozen in motion",
+     "fallback": {
+      "scene": "icons",
+      "title": [
+       "AIR NEMBUS CELAH"
+      ],
+      "color": "blue",
+      "items": [
+       {
+        "icon": "drop",
+        "x": 540,
+        "y": 1050,
+        "size": 240
+       }
+      ]
+     },
+     "title": [
+      "AIR NEMBUS",
+      "KE CELAH"
+     ],
+     "pill": "AWAS BAGIAN SENSITIF",
+     "pill_color": "red"
+    }
+   ]
+  },
+  {
+   "id": "listrik",
+   "vo": "Pertama, soket kelistrikan dan kunci kontak. Kalau kemasukan air, bisa korslet atau brebet.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "macro photo of a wet motorcycle electrical connector and wiring harness under the seat, water drops",
+     "fallback": {
+      "scene": "icons",
+      "title": [
+       "KELISTRIKAN"
+      ],
+      "color": "yellow",
+      "items": [
+       {
+        "icon": "battery",
+        "x": 540,
+        "y": 1050,
+        "size": 240
+       }
+      ]
+     },
+     "title": [
+      "1. KELISTRIKAN"
+     ],
+     "color": "yellow",
+     "label": "BISA KORSLET"
+    }
+   ]
+  },
+  {
+   "id": "karbu",
+   "vo": "Kedua, karburator dan filter udara. Air masuk ke sini, mesin bisa susah hidup.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "close-up of a classic motorcycle carburetor and air filter box, slightly wet, workshop lighting",
+     "fallback": {
+      "scene": "piston",
+      "title": [
+       "KARBU & FILTER"
+      ]
+     },
+     "title": [
+      "2. KARBU",
+      "& FILTER UDARA"
+     ],
+     "color": "orange",
+     "label": "SUSAH HIDUP"
+    }
+   ]
+  },
+  {
+   "id": "bearing",
+   "vo": "Ketiga, panel speedometer dan bearing roda. Air yang ngendap bikin karat dan bunyi.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "close-up of a classic round motorcycle speedometer with water droplets on the glass",
+     "fallback": {
+      "scene": "gauge",
+      "title": [
+       "SPEEDOMETER"
+      ],
+      "value": [
+       0.2,
+       0.6
+      ]
+     },
+     "title": [
+      "3. SPEEDOMETER"
+     ],
+     "color": "white"
+    },
+    {
+     "at": 0.5,
+     "scene": "photo",
+     "img": "p5.jpg",
+     "prompt": "close-up of a motorcycle wheel hub and bearing area covered in water and dirt",
+     "fallback": {
+      "scene": "wheel",
+      "title": [
+       "BEARING RODA"
+      ]
+     },
+     "title": [
+      "& BEARING RODA"
+     ],
+     "label": "BISA KARATAN",
+     "label_color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "solusi",
+   "vo": "Solusinya, semprot dari jarak agak jauh, hindari bagian tadi, terus lap dan panasin mesin sebentar biar kering.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "CARA AMAN"
+     ],
+     "items": [
+      {
+       "text": "Semprot dari jauh",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Hindari bagian sensitif",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Lap & keringkan",
+       "mark": "v",
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu biasanya cuci sendiri atau di steam? Tulis di komen, dan follow buat tips motor lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "title": [
+      "CUCI SENDIRI",
+      "ATAU STEAM?"
+     ]
+    }
+   ]
+  }
+ ]
+}

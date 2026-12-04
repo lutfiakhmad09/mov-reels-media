@@ -42,21 +42,31 @@
    "beats": [
     {
      "at": 0,
-     "scene": "icons",
+     "scene": "photo",
+     "img": "a1.jpg",
+     "prompt": "close-up of a classic motorcycle choke lever on the handlebar being pulled by a finger, cold morning light",
+     "fallback": {
+      "scene": "icons",
+      "title": [
+       "FUNGSI CHOKE"
+      ],
+      "color": "orange",
+      "pill": "CAMPURAN LEBIH KAYA",
+      "pill_color": "orange",
+      "items": [
+       {
+        "icon": "clock",
+        "x": 540,
+        "y": 1050,
+        "size": 200
+       }
+      ]
+     },
      "title": [
       "FUNGSI CHOKE"
      ],
      "color": "orange",
-     "pill": "CAMPURAN LEBIH KAYA",
-     "pill_color": "orange",
-     "items": [
-      {
-       "icon": "clock",
-       "x": 540,
-       "y": 1050,
-       "size": 200
-      }
-     ]
+     "rain": false
     },
     {
      "at": 0.5,
@@ -184,5 +194,6 @@
     }
    ]
   }
- ]
+ ],
+ "post_time": "12:00"
 }
