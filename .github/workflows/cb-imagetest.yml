@@ -1,0 +1,12 @@
+name: CB Shorts - tes model gambar
+on: { workflow_dispatch: {} }
+jobs:
+  tes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 cb/engine/imagetest.py
+        env: { GEMINI_KEYS: "${{ secrets.GEMINI_KEYS }}" }
+      - uses: actions/upload-artifact@v4
+        with: { name: imgtest, path: /tmp/imgtest/, if-no-files-found: ignore, retention-days: 3 }
