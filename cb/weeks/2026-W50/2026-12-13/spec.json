@@ -1,0 +1,179 @@
+{
+ "date": "2026-12-13",
+ "no": 21,
+ "tag": "#MusimHujan",
+ "post_time": "11:45",
+ "thumb_title": [
+  "JAS HUJAN PONCO",
+  "BAHAYA?"
+ ],
+ "yt_title": "Jas Hujan Ponco Praktis, Tapi Bahaya Buat Naik Motor. Kok Bisa? #shorts",
+ "caption": "Jas hujan ponco tidak didesain untuk naik motor: bagian bawahnya menjuntai dan bisa nyangkut di rantai atau jari-jari roda. Pakai jas hujan setelan warna cerah, dan bilas rantai pakai air bersih setelah sampai. Kamu masih pakai ponco atau udah setelan? 👇\n\n#jashujan #safetyriding #musimhujan #tipsmotor #hondacb #shorts",
+ "refs": "CNN Indonesia",
+ "hero_prompt": "Rider wearing a loose flapping rain poncho on a classic motorcycle in heavy rain on an Indonesian street, poncho fabric near the rear wheel, face hidden by helmet, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Jas hujan ponco emang praktis. Tapi buat naik motor, bisa bahaya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "JAS HUJAN PONCO",
+      "BAHAYA?"
+     ],
+     "rain": true,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "hero_alert",
+     "text": "BAHAYA!",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "id": "desain",
+   "vo": "Ponco nggak didesain buat berkendara. Bagian bawahnya menjuntai, gampang berkibar.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "loose plastic rain poncho fabric flapping near the rear wheel of a moving motorcycle in the rain, low angle, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "MENJUNTAI",
+      "sub": "GAMPANG BERKIBAR",
+      "color": "orange",
+      "rain": true
+     },
+     "title": [
+      "BAGIAN BAWAH",
+      "MENJUNTAI"
+     ],
+     "color": "orange",
+     "rain": true
+    }
+   ]
+  },
+  {
+   "id": "nyangkut",
+   "vo": "Kalau nyangkut di rantai atau jari-jari roda, badan bisa ketarik, motor nggak stabil, bahkan jatuh.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "chain",
+     "title": [
+      "NYANGKUT RANTAI?"
+     ],
+     "rain": true
+    },
+    {
+     "at": 0.5,
+     "scene": "hero_alert",
+     "text": "KETARIK!",
+     "color": "red",
+     "icon": "warn"
+    }
+   ]
+  },
+  {
+   "id": "setelan",
+   "vo": "Mending pakai jas hujan setelan, atasan dan celana. Lebih rapat, nggak ada bagian yang menjuntai.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "two-piece motorcycle rain suit, jacket and trousers, hanging on a wall hook next to a helmet, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "checklist",
+      "title": [
+       "PILIH INI"
+      ],
+      "items": [
+       {
+        "text": "Jas hujan setelan",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Ponco",
+        "mark": "x",
+        "color": "red"
+       }
+      ]
+     },
+     "title": [
+      "PAKAI",
+      "SETELAN"
+     ],
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "id": "warna",
+   "vo": "Pilih warna cerah kayak kuning, hijau, atau merah, biar pengendara lain gampang lihat kamu di tengah hujan. Hindari hitam atau warna gelap.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "WARNA CERAH",
+     "sub": "BIAR GAMPANG KELIHATAN",
+     "color": "yellow",
+     "rain": true
+    }
+   ]
+  },
+  {
+   "id": "rantai",
+   "vo": "Sampai tujuan, siram rantai pakai air bersih. Air hujan bisa bikin rantai korosi.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "hand pouring clean water over a motorcycle chain and rear sprocket, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "chain",
+      "title": [
+       "SIRAM RANTAI"
+      ],
+      "rust": [
+       0.5,
+       0
+      ]
+     },
+     "title": [
+      "SIRAM",
+      "RANTAI"
+     ],
+     "color": "blue"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu masih pakai ponco atau udah setelan? Komen jujur, terus follow.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "CNN Indonesia",
+     "badge": "SERI MUSIM HUJAN",
+     "next": "Nanti sore: CB pertama di dunia bukan CB100"
+    }
+   ]
+  }
+ ]
+}

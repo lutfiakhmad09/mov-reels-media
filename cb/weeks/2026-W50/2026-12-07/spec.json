@@ -1,0 +1,242 @@
+{
+ "date": "2026-12-07",
+ "no": 15,
+ "tag": "#TipsMotor",
+ "post_time": "11:45",
+ "thumb_title": [
+  "CEK OLI",
+  "UDAH BENER?"
+ ],
+ "yt_title": "Cek Oli Motor Pakai Dipstick, Jangan Asal Cabut! Begini yang Benar #shorts",
+ "caption": "Cek oli pakai dipstick ada urutannya: mesin langsam dulu, motor tegak di lantai datar, tunggu sebentar, baru dicek. Level yang pas ada di antara batas atas dan bawah. Kamu biasa cek oli sendiri atau nunggu servis? 👇\n\n#olimotor #tipsmotor #hondacb #motorklasik #rawatmotor #shorts",
+ "refs": "GridOto",
+ "hero_prompt": "Close-up of a hand pulling an engine oil dipstick out of a classic single-cylinder motorcycle engine in a home garage, oil glistening on the stick, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Cek oli langsung pas mesin baru dimatiin? Hasilnya bisa nipu.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "CEK OLI",
+      "UDAH BENER?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "BISA NIPU!",
+     "sub": "KALAU CARANYA SALAH",
+     "color": "yellow",
+     "icon": "oil"
+    }
+   ]
+  },
+  {
+   "id": "langsam",
+   "vo": "Pertama, nyalain mesin, biarin langsam tiga sampai lima menit. Nggak usah dibawa jalan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "classic motorcycle engine idling in a home garage, slight heat haze, close-up of cylinder fins, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "title": [
+       "LANGSAM",
+       "3-5 MENIT"
+      ],
+      "color": "white",
+      "items": [
+       {
+        "icon": "clock",
+        "x": 540,
+        "y": 1050,
+        "size": 240
+       }
+      ]
+     },
+     "title": [
+      "LANGSAM",
+      "3-5 MENIT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "datar",
+   "vo": "Terus parkir di lantai datar. Kalau cuma ada standar samping, ganjal dulu biar motor tegak.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "classic motorcycle standing upright on a flat concrete garage floor, side view of the lower engine, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "title": [
+       "LANTAI DATAR"
+      ],
+      "color": "green",
+      "items": [
+       {
+        "icon": "motor",
+        "x": 540,
+        "y": 1050,
+        "size": 240
+       }
+      ]
+     },
+     "title": [
+      "MOTOR",
+      "HARUS TEGAK"
+     ],
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "id": "tunggu",
+   "vo": "Matiin mesin, tunggu dua sampai tiga menit, baru dicek.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "TUNGGU 2-3 MENIT",
+     "sub": "MESIN MATI DULU",
+     "color": "yellow",
+     "icon": "clock"
+    }
+   ]
+  },
+  {
+   "id": "celup",
+   "vo": "Cabut tutup oli yang ada dipstick-nya, lap sampai bersih. Masukin lagi sampai nyentuh dudukannya, terus cabut.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "hand wiping a motorcycle engine oil dipstick with a clean cloth, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "checklist",
+      "title": [
+       "CARA CEK"
+      ],
+      "items": [
+       {
+        "text": "Lap dipstick",
+        "mark": "1",
+        "color": "blue"
+       },
+       {
+        "text": "Masukin sampai\nnyentuh dudukan",
+        "mark": "2",
+        "color": "blue"
+       },
+       {
+        "text": "Cabut & lihat",
+        "mark": "3",
+        "color": "blue"
+       }
+      ]
+     },
+     "title": [
+      "LAP BERSIH",
+      "DULU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "baca",
+   "vo": "Lihat garis olinya. Harus di antara batas atas dan bawah. Kurang, tambah. Kelebihan, kurangi.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "extreme close-up of an engine oil dipstick showing golden oil level between the upper and lower marks, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "gauge",
+      "title": [
+       "LEVEL OLI"
+      ],
+      "value": [
+       0.15,
+       0.6
+      ],
+      "gauge_text": "DI TENGAH",
+      "gauge_color": "green"
+     },
+     "title": [
+      "ANTARA BATAS",
+      "ATAS & BAWAH"
+     ],
+     "color": "yellow"
+    },
+    {
+     "at": 0.55,
+     "scene": "checklist",
+     "title": [
+      "HASILNYA"
+     ],
+     "items": [
+      {
+       "text": "Kurang: tambah",
+       "mark": "+",
+       "color": "orange"
+      },
+      {
+       "text": "Lebih: kurangi",
+       "mark": "-",
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pasang",
+   "vo": "Abis itu kencengin lagi tutupnya biar oli nggak rembes. Ragu? Cek buku manual atau tanya bengkel.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "KENCENGIN",
+     "sub": "BIAR OLI NGGAK REMBES",
+     "color": "green",
+     "icon": "wrench"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu biasa cek oli sendiri atau nunggu servis? Tulis di komen, terus follow ya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "GridOto",
+     "title": [
+      "CEK SENDIRI",
+      "ATAU BENGKEL?"
+     ],
+     "next": "Nanti sore: motor kerendam banjir, jangan distarter!"
+    }
+   ]
+  }
+ ]
+}

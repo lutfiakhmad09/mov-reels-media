@@ -1,0 +1,165 @@
+{
+ "date": "2026-12-09",
+ "no": 17,
+ "tag": "#MitosFakta",
+ "post_time": "11:45",
+ "thumb_title": [
+  "MOTOR BARU",
+  "NGGAK BOLEH DIGAS?"
+ ],
+ "yt_title": "Motor Baru Inreyen Nggak Boleh Digas Sama Sekali? Mitos atau Fakta #shorts",
+ "caption": "Inreyen bukan berarti pelan terus: beberapa produsen justru menyarankan putaran mesin sesekali dinaikkan. Yang wajib dihindari: buka gas mendadak. Batas jarak dan kecepatan inreyen tiap motor beda, ikuti buku manual. Dulu kamu inreyen motor gimana? 👇\n\n#mitosmotor #inreyen #tipsmotor #motorbaru #hondacb #shorts",
+ "refs": "CNN Indonesia",
+ "hero_prompt": "Brand new shiny motorcycle engine close-up in a showroom, soft light, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Katanya motor baru nggak boleh digas sama sekali. Bener nggak sih? Ini jawabannya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "MOTOR BARU",
+      "NGGAK BOLEH DIGAS?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "MITOS?",
+     "sub": "ATAU FAKTA?",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "apa",
+   "vo": "Inreyen itu masa awal pemakaian motor baru. Komponen mesin lagi saling nyesuaiin, makanya cara pakainya di awal penting.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "brand new motorcycle engine close-up, clean shiny cylinder and cases, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "piston",
+      "title": [
+       "INREYEN"
+      ]
+     },
+     "title": [
+      "MASA INREYEN"
+     ],
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "fakta",
+   "vo": "Faktanya, beberapa produsen justru nyaranin putaran mesin sesekali dinaikin, bukan pelan terus.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "mythfact",
+     "myth": "Inreyen harus\npelan terus",
+     "fact": "Putaran sesekali\nboleh dinaikin"
+    }
+   ]
+  },
+  {
+   "id": "bejek",
+   "vo": "Yang harus dihindari, buka gas mendadak alias bejek. Mesin bisa kaget, komponen cepat aus atau nggak presisi.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "gloved hand on a motorcycle throttle grip, close-up, dramatic light, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "JANGAN BEJEK",
+      "sub": "BUKA GAS MENDADAK",
+      "color": "red",
+      "icon": "cross"
+     },
+     "title": [
+      "JANGAN",
+      "BEJEK GAS"
+     ],
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "id": "aman",
+   "vo": "Naikin putaran tetap di jalan yang aman, dan patuhi batas kecepatan ya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "TETAP AMAN",
+     "sub": "PATUHI BATAS KECEPATAN",
+     "color": "green",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "id": "manual",
+   "vo": "Batas jarak dan kecepatan inreyen tiap motor beda. Ikutin buku manual atau tanya bengkel resmi.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "hand holding an open motorcycle owner's manual booklet next to a new motorcycle, pages blurred, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "title": [
+       "CEK BUKU",
+       "MANUAL"
+      ],
+      "color": "white",
+      "items": [
+       {
+        "icon": "wrench",
+        "x": 540,
+        "y": 1050,
+        "size": 240
+       }
+      ]
+     },
+     "title": [
+      "CEK BUKU",
+      "MANUAL"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu dulu inreyen motor gimana? Komen, terus follow.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "CNN Indonesia",
+     "title": [
+      "INREYEN",
+      "KAMU GIMANA?"
+     ],
+     "next": "Nanti sore: engine brake di turunan panjang"
+    }
+   ]
+  }
+ ]
+}

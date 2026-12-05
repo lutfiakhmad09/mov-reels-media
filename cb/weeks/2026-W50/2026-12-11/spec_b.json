@@ -1,0 +1,230 @@
+{
+ "date": "2026-12-11",
+ "no": "19B",
+ "tag": "#SafetyRiding",
+ "post_time": "18:00",
+ "thumb_title": [
+  "MAU TOURING",
+  "AKHIR TAHUN?"
+ ],
+ "yt_title": "Mau Touring Libur Akhir Tahun? Cek 5 Hal Ini di Motor Dulu #shorts",
+ "caption": "Sebelum touring libur Natal dan Tahun Baru: cek oli, rem, ban, aki dan lampu. Badan juga harus fit, pakai riding gear lengkap, bawa jas hujan, pelajari rute, dan patuhi aturan lalu lintas. Libur akhir tahun ini mau touring ke mana? 👇\n\n#touringmotor #libursekolah #safetyriding #hondacb #tipsmotor #shorts",
+ "refs": "detikOto",
+ "hero_prompt": "Rider in full riding gear and helmet preparing a classic motorcycle with a small bag for a road trip at dawn, Indonesian countryside road, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Libur akhir tahun mau touring naik motor? Jangan berangkat sebelum cek ini.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "MAU TOURING",
+      "AKHIR TAHUN?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "CEK 5 HAL",
+     "sub": "SEBELUM BERANGKAT",
+     "color": "yellow",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "id": "oli",
+   "vo": "Satu, oli. Kalau udah waktunya ganti, ganti dulu sebelum jalan jauh.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "icons",
+     "title": [
+      "1. OLI"
+     ],
+     "color": "yellow",
+     "items": [
+      {
+       "icon": "oil",
+       "x": 540,
+       "y": 1050,
+       "size": 240
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rem",
+   "vo": "Dua, rem. Cek ketebalan kampas, minyak rem, dan ada suara aneh atau nggak.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "close-up of a motorcycle front brake and wheel hub in a home garage, mechanic hand inspecting, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "drum",
+      "title": [
+       "2. REM"
+      ],
+      "expand": [
+       0,
+       0.9
+      ]
+     },
+     "title": [
+      "2. REM"
+     ],
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "ban",
+   "vo": "Tiga, ban. Tekanan angin sesuai buku manual, alurnya masih ada, dan nggak ada sobek atau retak.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "fingers checking the tread depth of a motorcycle tire, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "wheel",
+      "title": [
+       "3. BAN"
+      ],
+      "label": "ALUR & TEKANAN"
+     },
+     "title": [
+      "3. BAN"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "aki",
+   "vo": "Empat, aki. Susah distarter bisa jadi tanda aki lemah. Lima, lampu. Utama, rem, sein, semua harus nyala.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "icons",
+     "title": [
+      "4. AKI"
+     ],
+     "color": "green",
+     "items": [
+      {
+       "icon": "battery",
+       "x": 540,
+       "y": 1050,
+       "size": 240
+      }
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "checklist",
+     "title": [
+      "5. LAMPU"
+     ],
+     "items": [
+      {
+       "text": "Lampu utama",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Lampu rem",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Sein",
+       "mark": "v",
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rider",
+   "vo": "Yang nggak kalah penting, badan fit, istirahat cukup, pakai gear lengkap, dan bawa jas hujan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "motorcycle rider putting on gloves next to a full-face helmet and riding jacket, hands and torso only, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "checklist",
+      "title": [
+       "RIDER"
+      ],
+      "items": [
+       {
+        "text": "Badan fit",
+        "mark": "v",
+        "color": "blue"
+       },
+       {
+        "text": "Gear lengkap",
+        "mark": "v",
+        "color": "blue"
+       },
+       {
+        "text": "Jas hujan",
+        "mark": "v",
+        "color": "blue"
+       }
+      ]
+     },
+     "title": [
+      "BADAN FIT,",
+      "GEAR LENGKAP"
+     ],
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "id": "rute",
+   "vo": "Pelajari rute sebelum jalan, dan patuhi aturan lalu lintas.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "PELAJARI RUTE",
+     "sub": "PATUHI ATURAN",
+     "color": "yellow",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Libur akhir tahun ini mau touring ke mana? Komen ya, dan follow.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "detikOto",
+     "badge": "SPESIAL AKHIR TAHUN",
+     "next": "Besok: motor mau ditinggal liburan? Lakuin ini"
+    }
+   ]
+  }
+ ]
+}

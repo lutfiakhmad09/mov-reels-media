@@ -1,0 +1,187 @@
+{
+ "date": "2026-12-13",
+ "no": "21B",
+ "tag": "#SejarahCB",
+ "post_time": "18:00",
+ "thumb_title": [
+  "CB PERTAMA",
+  "BUKAN CB100"
+ ],
+ "yt_title": "Motor CB Pertama di Dunia Bukan CB100, Tapi Ini! #shorts",
+ "caption": "Seri CB Honda dimulai tahun 1959 lewat Benly CB92 Super Sport: 124 cc dua silinder OHC, 15 PS, dan menang balap Clubman di kaki Gunung Asama. Soal arti \"CB\", Honda sendiri menyebut ada beberapa teori. Menurut kamu CB singkatan apa? 👇\n\n#sejarahmotor #hondacb #motorklasik #cb100 #motorjadul #shorts",
+ "refs": "global.honda (CB Stories)",
+ "hero_prompt": "Vintage 1950s small sport motorcycle with silver and black paint displayed under soft museum lighting, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Banyak yang ngira CB pertama itu CB100. Ternyata bukan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "CB PERTAMA",
+      "BUKAN CB100"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "BUKAN CB100!",
+     "color": "red",
+     "icon": "cross"
+    }
+   ]
+  },
+  {
+   "id": "1959",
+   "vo": "Seri CB dimulai tahun seribu sembilan ratus lima puluh sembilan, lewat Benly CB92 Super Sport.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "vintage 1950s small sport motorcycle with silver tank and black frame in a museum, side view, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "1959",
+      "sub": "BENLY CB92 SUPER SPORT",
+      "color": "yellow"
+     },
+     "title": [
+      "1959:",
+      "CB92"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "mesin",
+   "vo": "Mesinnya dua silinder, seratus dua puluh empat cc, OHC, tenaganya lima belas PS.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "piston",
+     "title": [
+      "2 SILINDER",
+      "124 CC"
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "gauge",
+     "title": [
+      "TENAGA"
+     ],
+     "value": [
+      0.1,
+      0.85
+     ],
+     "gauge_text": "15 PS",
+     "gauge_color": "green"
+    }
+   ]
+  },
+  {
+   "id": "dna",
+   "vo": "Ukuran diameter dan langkah pistonnya sama kayak motor balap pabrikan yang turun di Isle of Man TT tahun itu.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "DNA BALAP",
+     "sub": "SAMA DENGAN MOTOR BALAP",
+     "color": "orange",
+     "icon": "speed"
+    }
+   ]
+  },
+  {
+   "id": "asama",
+   "vo": "Agustus seribu sembilan ratus lima puluh sembilan, CB92 menang balap Clubman kelas 125 cc di kaki Gunung Asama, Jepang. Terus menang lagi lawan pembalap pabrikan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "volcanic mountain in Japan with a winding gravel road in the foreground, vintage film look, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "GUNUNG ASAMA",
+      "sub": "AGUSTUS 1959",
+      "color": "yellow"
+     },
+     "title": [
+      "MENANG DI",
+      "GUNUNG ASAMA"
+     ],
+     "color": "yellow"
+    },
+    {
+     "at": 0.55,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "vintage trophy cup on a wooden shelf with old black and white photos blurred, warm light, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "title": [
+       "JUARA"
+      ],
+      "color": "green",
+      "items": [
+       {
+        "icon": "check",
+        "x": 540,
+        "y": 1050,
+        "size": 160
+       }
+      ]
+     },
+     "title": [
+      "JUARA"
+     ],
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "id": "arti",
+   "vo": "Terus CB itu singkatan apa? Honda sendiri bilang ada beberapa teori. Salah satunya, B dari club man racer.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "C... B... ?",
+     "sub": "SALAH SATU TEORI: CLUB MAN RACER",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Menurut kamu CB singkatan apa? Komen, dan follow buat sejarah CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "global.honda",
+     "title": [
+      "CB ITU",
+      "SINGKATAN APA?"
+     ],
+     "badge": "SEJARAH CB",
+     "next": "Minggu depan: seri baru tips CB"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+{
+ "date": "2026-12-10",
+ "no": "18B",
+ "tag": "#RawatCB",
+ "post_time": "18:00",
+ "thumb_title": [
+  "KROM CB",
+  "MULAI KARATAN?"
+ ],
+ "yt_title": "Krom dan Jari-Jari CB Lawas Gampang Karatan Habis Hujan, Ini Cara Rawatnya #shorts",
+ "caption": "Air hujan bersifat asam dan bawa kotoran jalan, jadi krom dan pelek jari-jari CB lawas sebaiknya dibilas air bersih setelah kehujanan, lalu dilap kering. Sekalian cek kekencangan jeruji dan tekanan angin ban. Bagian krom mana di motormu yang paling cepat kusam? 👇\n\n#hondacb #motorklasik #rawatmotor #musimhujan #cb100 #shorts",
+ "refs": "GridOto",
+ "hero_prompt": "Close-up of water droplets and early rust spots on a chrome fender and spoked wheel of a classic motorcycle after rain, moody light, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Motor lawas penuh krom, tapi abis hujan langsung muncul bintik karat?",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "KROM CB",
+      "MULAI KARATAN?"
+     ],
+     "rain": true,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "hero_alert",
+     "text": "KARAT!",
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "kenapa",
+   "vo": "Air hujan itu sifatnya asam, ditambah cipratan kotoran jalan. Kalau didiemin, krom bisa kusam terus karatan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "macro close-up of small rust spots on a chrome motorcycle fender with rain droplets, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "AIR HUJAN ASAM",
+      "sub": "+ KOTORAN JALAN",
+      "color": "orange",
+      "rain": true
+     },
+     "title": [
+      "AIR HUJAN",
+      "ITU ASAM"
+     ],
+     "color": "orange",
+     "rain": true
+    }
+   ]
+  },
+  {
+   "id": "bilas",
+   "vo": "Jadi abis kehujanan, minimal bilas krom pakai air bersih. Jangan ditunda.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "hand rinsing chrome motorcycle parts with a gentle stream of clean water in a home yard, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "title": [
+       "BILAS",
+       "AIR BERSIH"
+      ],
+      "color": "blue",
+      "items": [
+       {
+        "icon": "bucket",
+        "x": 540,
+        "y": 1050,
+        "size": 240
+       }
+      ]
+     },
+     "title": [
+      "BILAS",
+      "AIR BERSIH"
+     ],
+     "color": "blue"
+    }
+   ]
+  },
+  {
+   "id": "jari",
+   "vo": "Pelek jari-jari juga sama. Cuci pakai sabun dan air bersih, dari ring pelek, jeruji, sampai tromol.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "hand washing a spoked motorcycle wheel with a soapy sponge, close-up of spokes and drum hub, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "wheel",
+      "title": [
+       "PELEK JARI-JARI"
+      ],
+      "label": "CUCI SAMPAI TROMOL"
+     },
+     "title": [
+      "RING, JERUJI,",
+      "TROMOL"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lap",
+   "vo": "Abis itu lap sampai kering, biar karat nggak muncul di sela jari-jari.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "LAP KERING",
+     "sub": "SAMPAI SELA JARI-JARI",
+     "color": "green",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "id": "jeruji",
+   "vo": "Sekalian cek jeruji. Putar beberapa batang, kalau ada yang goyang, setel ulang. Belum biasa? Minta tolong bengkel.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "wheel",
+     "title": [
+      "CEK JERUJI"
+     ],
+     "label": "ADA YANG GOYANG?"
+    },
+    {
+     "at": 0.6,
+     "scene": "bigtext",
+     "text": "6 BULAN SEKALI",
+     "sub": "MINIMAL CEK JERUJI",
+     "color": "yellow",
+     "icon": "clock"
+    }
+   ]
+  },
+  {
+   "id": "angin",
+   "vo": "Terus jaga tekanan angin ban. Ban kurang angin bikin jeruji gampang kendor.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "gauge",
+     "title": [
+      "TEKANAN BAN"
+     ],
+     "value": [
+      0.2,
+      0.65
+     ],
+     "gauge_text": "JANGAN KURANG",
+     "gauge_color": "green"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Bagian krom mana di motor kamu yang paling cepat kusam? Komen, terus follow.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "GridOto",
+     "badge": "RAWAT CB LAWAS",
+     "next": "Besok: knalpot motor karbu nembak-nembak?"
+    }
+   ]
+  }
+ ]
+}

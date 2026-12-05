@@ -1,0 +1,174 @@
+{
+ "date": "2026-12-10",
+ "no": 18,
+ "tag": "#TipsMotor",
+ "post_time": "11:45",
+ "thumb_title": [
+  "SUKA SETENGAH",
+  "KOPLING?"
+ ],
+ "yt_title": "Kebiasaan Setengah Kopling Bikin Kampas Kopling Cepat Habis! #shorts",
+ "caption": "Setengah kopling bikin kampas nggak lepas sempurna dan terus bergesekan. Nahan tuas di lampu merah sambil masuk gigi dan setelan tuas terlalu dekat juga bikin kampas cepat tipis. Kamu tim netral atau tim nahan kopling? 👇\n\n#koplingmotor #tipsmotor #hondacb #motorlawas #rawatmotor #shorts",
+ "refs": "detikOto",
+ "hero_prompt": "Close-up of a gloved hand half-pulling the clutch lever of a classic motorcycle in city traffic, bokeh lights, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Suka setengah kopling pas macet? Kampas koplingmu bisa cepat habis.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "SUKA SETENGAH",
+      "KOPLING?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "AWAS!",
+     "sub": "KAMPAS CEPAT HABIS",
+     "color": "red",
+     "icon": "warn"
+    }
+   ]
+  },
+  {
+   "id": "kenapa",
+   "vo": "Tuas ditekan setengah bikin kampas nggak lepas sempurna. Kampas terus gesekan sama plat kopling, lama-lama tipis.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "close-up of worn motorcycle clutch friction plates laid on a workbench, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "KAMPAS TIPIS",
+      "sub": "GESEKAN TERUS",
+      "color": "orange"
+     },
+     "title": [
+      "KAMPAS",
+      "GESEKAN TERUS"
+     ],
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "nahan",
+   "vo": "Kebiasaan kedua, nahan tuas kopling lama di lampu merah sambil masuk gigi. Mending netral aja.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "gloved hand pulling the clutch lever of a motorcycle while stopped at a red traffic light, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "NETRAL AJA",
+      "sub": "PAS BERHENTI LAMA",
+      "color": "green",
+      "icon": "check"
+     },
+     "title": [
+      "BERHENTI LAMA?",
+      "NETRAL AJA"
+     ],
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "id": "setelan",
+   "vo": "Ketiga, setelan tuas terlalu deket. Jarak main bebasnya disaranin satu setengah sampai dua senti.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "close-up of a motorcycle clutch lever and cable adjuster on the handlebar, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "1,5-2 CM",
+      "sub": "JARAK MAIN BEBAS TUAS",
+      "color": "yellow"
+     },
+     "title": [
+      "JARAK BEBAS",
+      "1,5-2 CM"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "umur",
+   "vo": "Kata mekanik, rata-rata kampas kopling bisa tahan lima belas sampai dua puluh ribu kilometer, atau kira-kira dua tahun.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "gauge",
+     "title": [
+      "UMUR KAMPAS"
+     ],
+     "value": [
+      0.9,
+      0.3
+     ],
+     "gauge_text": "15-20 RIBU KM",
+     "gauge_color": "yellow",
+     "icon": "clock"
+    }
+   ]
+  },
+  {
+   "id": "bengkel",
+   "vo": "Kalau kopling mulai terasa aneh, cek ke bengkel. Jangan bongkar sendiri kalau belum paham.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "icons",
+     "title": [
+      "CEK KE",
+      "BENGKEL"
+     ],
+     "items": [
+      {
+       "icon": "garage",
+       "x": 540,
+       "y": 1050,
+       "size": 220
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu tim netral atau tim nahan kopling? Komen, terus follow.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "detikOto",
+     "title": [
+      "TIM NETRAL",
+      "ATAU NAHAN?"
+     ],
+     "next": "Nanti sore: krom CB lawas karatan habis hujan"
+    }
+   ]
+  }
+ ]
+}

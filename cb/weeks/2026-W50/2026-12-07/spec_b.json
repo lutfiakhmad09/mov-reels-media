@@ -1,0 +1,261 @@
+{
+ "date": "2026-12-07",
+ "no": "15B",
+ "tag": "#MusimHujan",
+ "post_time": "18:00",
+ "thumb_title": [
+  "KEBANJIRAN?",
+  "JANGAN DISTARTER!"
+ ],
+ "yt_title": "Motor Terendam Banjir? Jangan Langsung Distarter, Ini Langkah Amannya #shorts",
+ "caption": "Motor kerendam banjir jangan langsung distarter atau diengkol, air bisa masuk ruang bakar dan bikin water hammer. Pindahkan, keringkan filter, busi dan knalpot, lalu segera ganti oli. Nggak yakin? Langsung ke bengkel. Pernah ngalamin motor kebanjiran? 👇\n\n#musimhujan #banjir #tipsmotor #hondacb #rawatmotor #shorts",
+ "refs": "detikOto",
+ "hero_prompt": "Classic motorcycle parked on a flooded Indonesian residential street, muddy water up to the engine, overcast after heavy rain, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Motor kerendam banjir? Jangan buru-buru distarter, apalagi diengkol!",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "KEBANJIRAN?",
+      "JANGAN DISTARTER!"
+     ],
+     "rain": true,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "hero_alert",
+     "text": "STOP!",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "id": "kenapa",
+   "vo": "Air bisa masuk ke ruang bakar lewat lubang udara atau knalpot. Kalau dipaksa nyala, mesin bisa kena water hammer.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "piston",
+     "title": [
+      "AIR MASUK",
+      "RUANG BAKAR"
+     ],
+     "stage": 1
+    },
+    {
+     "at": 0.5,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "motorcycle engine half submerged in brown flood water on a street, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "WATER HAMMER",
+      "sub": "MESIN BISA JEBOL",
+      "color": "red",
+      "shake": true
+     },
+     "title": [
+      "WATER HAMMER"
+     ],
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "id": "pindah",
+   "vo": "Langkah pertama, dorong motor ke tempat yang lebih tinggi dan kering.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "person pushing a motorcycle out of flood water onto a dry higher sidewalk, legs and hands only, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "title": [
+       "CARI TEMPAT",
+       "KERING"
+      ],
+      "color": "white",
+      "items": [
+       {
+        "icon": "house",
+        "x": 540,
+        "y": 1050,
+        "size": 240
+       }
+      ]
+     },
+     "title": [
+      "PINDAH KE",
+      "TEMPAT KERING"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "buka",
+   "vo": "Kalau bisa, buka filter udara dan keringin kotaknya. Lepas busi, lap sampai kering. Lepas leher knalpot biar airnya keluar.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "KERINGIN"
+     ],
+     "items": [
+      {
+       "text": "Filter udara",
+       "mark": "1",
+       "color": "blue"
+      },
+      {
+       "text": "Busi",
+       "mark": "2",
+       "color": "blue"
+      },
+      {
+       "text": "Leher knalpot",
+       "mark": "3",
+       "color": "blue"
+      }
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "mechanic hands removing a wet spark plug from a motorcycle engine with a spark plug wrench, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "plug",
+      "title": [
+       "LEPAS BUSI"
+      ],
+      "water": [
+       0,
+       1
+      ],
+      "spark": 0,
+      "flow": 0,
+      "labels": [
+       {
+        "text": "LAP KERING",
+        "at": "busi"
+       }
+      ]
+     },
+     "title": [
+      "LEPAS BUSI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "buang",
+   "vo": "Putar mesin dulu tanpa busi biar sisa air kedorong keluar. Udah kering, baru pasang lagi dan coba nyalain.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "piston",
+     "title": [
+      "BUANG SISA AIR"
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "KERING DULU",
+     "sub": "BARU DINYALAIN",
+     "color": "green",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "id": "oli",
+   "vo": "Terus segera ganti oli. Oli yang kecampur air bikin mesin cepat rusak.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "milky contaminated motorcycle engine oil draining into a metal pan, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "title": [
+       "GANTI OLI"
+      ],
+      "color": "yellow",
+      "items": [
+       {
+        "icon": "oil",
+        "x": 540,
+        "y": 1050,
+        "size": 240
+       }
+      ]
+     },
+     "title": [
+      "GANTI OLI",
+      "SEGERA"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "bengkel",
+   "vo": "Nggak yakin bisa sendiri? Langsung bawa ke bengkel, lebih aman.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "icons",
+     "title": [
+      "RAGU?",
+      "KE BENGKEL"
+     ],
+     "color": "white",
+     "items": [
+      {
+       "icon": "garage",
+       "x": 360,
+       "y": 1050,
+       "size": 180
+      },
+      {
+       "icon": "wrench",
+       "x": 720,
+       "y": 1050,
+       "size": 160
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Simpan video ini buat jaga-jaga, dan follow buat tips musim hujan lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "detikOto",
+     "badge": "SERI MUSIM HUJAN",
+     "next": "Besok: motor CB susah nyala pagi hari?"
+    }
+   ]
+  }
+ ]
+}

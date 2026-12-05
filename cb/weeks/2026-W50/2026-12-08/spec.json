@@ -1,0 +1,203 @@
+{
+ "date": "2026-12-08",
+ "no": 16,
+ "tag": "#TipsMotor",
+ "post_time": "11:45",
+ "thumb_title": [
+  "PAGI-PAGI",
+  "SUSAH NYALA?"
+ ],
+ "yt_title": "Motor CB Susah Nyala Pagi Hari? Cek 3 Biang Keroknya #shorts",
+ "caption": "Motor karbu susah nyala pagi hari biasanya karena tiga hal: campuran bahan bakar saat mesin dingin, busi yang sudah lemah, dan celah klep yang jarang disetel. Setel klep butuh alat, jadi serahkan ke mekanik kalau belum biasa. Motor kamu sekali engkol langsung nyala? 👇\n\n#motorlawas #hondacb #tipsmotor #karburator #motorklasik #shorts",
+ "refs": "Otomotifnet",
+ "hero_prompt": "Classic motorcycle parked outside a village house in early misty morning, dew on the fuel tank, soft sunrise light, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Tiap pagi motor harus diengkol berkali-kali? Jangan buru-buru ganti part, cek tiga hal ini dulu.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "PAGI-PAGI",
+      "SUSAH NYALA?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "3 PENYEBAB",
+     "sub": "CEK SATU-SATU",
+     "color": "yellow",
+     "icon": "warn"
+    }
+   ]
+  },
+  {
+   "id": "karbu",
+   "vo": "Pertama, karburator. Udara pagi yang dingin bikin campuran bensin dan udara susah pas.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "close-up of a vintage motorcycle carburetor in cold morning light with dew droplets, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "gauge",
+      "title": [
+       "1. KARBURATOR"
+      ],
+      "value": [
+       0.2,
+       0.35
+      ],
+      "gauge_text": "CAMPURAN KURANG PAS",
+      "gauge_color": "yellow"
+     },
+     "title": [
+      "1. KARBURATOR"
+     ],
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "choke",
+   "vo": "Solusinya, pakai choke pas nyalain, biar suplai bensinnya lebih banyak. Mesin udah anget, choke balikin lagi.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "PAKAI CHOKE",
+     "sub": "PAS MESIN MASIH DINGIN",
+     "color": "green",
+     "icon": "fuel"
+    }
+   ]
+  },
+  {
+   "id": "busi",
+   "vo": "Kedua, busi. Kalau udah hitam legam dan celahnya renggang, waktunya ganti.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "plug",
+     "title": [
+      "2. BUSI"
+     ],
+     "labels": [
+      {
+       "text": "HITAM LEGAM?",
+       "at": "busi",
+       "color": "red"
+      }
+     ],
+     "broken": true
+    },
+    {
+     "at": 0.5,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "fingers holding an old blackened motorcycle spark plug next to a new clean one, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "GANTI BUSI",
+      "sub": "KALAU HITAM & RENGGANG",
+      "color": "orange"
+     },
+     "title": [
+      "HITAM LEGAM?",
+      "GANTI"
+     ],
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "klep",
+   "vo": "Ketiga, celah klep. Kalau jarang disetel dan kerenggangan, mesin juga bisa susah hidup.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "piston",
+     "title": [
+      "3. CELAH KLEP"
+     ],
+     "stage": 0
+    },
+    {
+     "at": 0.5,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "mechanic adjusting valve clearance with a feeler gauge on a classic single cylinder motorcycle engine head, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "title": [
+       "SETEL KLEP"
+      ],
+      "color": "white",
+      "items": [
+       {
+        "icon": "wrench",
+        "x": 540,
+        "y": 1050,
+        "size": 240
+       }
+      ]
+     },
+     "title": [
+      "SETEL KLEP",
+      "BERKALA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bengkel",
+   "vo": "Setel klep butuh alat dan pengalaman. Kalau belum biasa, serahin ke mekanik.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "icons",
+     "title": [
+      "SERAHIN KE",
+      "MEKANIK"
+     ],
+     "items": [
+      {
+       "icon": "garage",
+       "x": 540,
+       "y": 1050,
+       "size": 220
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Motor kamu biasanya sekali engkol langsung nyala? Komen ya, terus follow.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "Otomotifnet",
+     "title": [
+      "SEKALI ENGKOL",
+      "NYALA?"
+     ],
+     "next": "Nanti sore: spek asli CB100 tahun 1970"
+    }
+   ]
+  }
+ ]
+}

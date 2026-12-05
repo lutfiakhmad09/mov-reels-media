@@ -1,0 +1,224 @@
+{
+ "date": "2026-12-11",
+ "no": 19,
+ "tag": "#TipsMotor",
+ "post_time": "11:45",
+ "thumb_title": [
+  "KNALPOT",
+  "NEMBAK-NEMBAK?"
+ ],
+ "yt_title": "Knalpot Motor Karbu Nembak-Nembak? Ini 5 Hal yang Perlu Dicek #shorts",
+ "caption": "Suara nembak di motor karbu bisa datang dari setelan karburator, choke, busi, filter udara yang kotor, sampai selang bensin atau knalpot yang bocor. Paling aman dicek di bengkel, dan knalpot tetap standar ya. Motor kamu pernah nembak? Penyebabnya apa? 👇\n\n#karburator #tipsmotor #hondacb #motorlawas #motorklasik #shorts",
+ "refs": "ANTARA",
+ "hero_prompt": "Close-up of the chrome exhaust pipe and carburetor side of a classic motorcycle in a workshop, warm tungsten light, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Knalpot motor karbu tiba-tiba nembak? Itu tandanya ada yang nggak beres.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "KNALPOT",
+      "NEMBAK-NEMBAK?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "icons",
+     "title": [
+      "DOR! DOR!"
+     ],
+     "color": "red",
+     "shake": 1,
+     "items": [
+      {
+       "icon": "soundwave",
+       "x": 540,
+       "y": 1050,
+       "size": 260
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "karbu",
+   "vo": "Pertama, setelan karburator, apalagi kalau pernah disetel sendiri. Paling aman disetel ulang di bengkel.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "mechanic's screwdriver adjusting a small screw on a classic motorcycle carburetor, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "title": [
+       "1. SETELAN",
+       "KARBURATOR"
+      ],
+      "color": "orange",
+      "items": [
+       {
+        "icon": "wrench",
+        "x": 540,
+        "y": 1050,
+        "size": 240
+       }
+      ]
+     },
+     "title": [
+      "1. SETELAN",
+      "KARBURATOR"
+     ],
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "choke",
+   "vo": "Kedua, choke juga bisa jadi penyebabnya. Cek posisinya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "2. CHOKE",
+     "sub": "CEK POSISINYA",
+     "color": "yellow",
+     "icon": "fuel"
+    }
+   ]
+  },
+  {
+   "id": "busi",
+   "vo": "Ketiga, busi. Keempat, filter udara. Filter kotor bikin suplai udara ke karbu keganggu.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "plug",
+     "title": [
+      "3. BUSI"
+     ],
+     "labels": [
+      {
+       "text": "MASIH BAGUS?",
+       "at": "busi"
+      }
+     ]
+    },
+    {
+     "at": 0.45,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "dirty clogged motorcycle air filter element held in a hand, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "4. FILTER UDARA",
+      "sub": "JANGAN SAMPAI KOTOR",
+      "color": "orange"
+     },
+     "title": [
+      "4. FILTER UDARA"
+     ],
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "selang",
+   "vo": "Kelima, cek selang bensin dan knalpot. Ada yang bocor atau salah pasang, bisa jadi biangnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "close-up of a motorcycle exhaust header pipe joint at the engine, slightly sooty, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "checklist",
+      "title": [
+       "5. CEK JUGA"
+      ],
+      "items": [
+       {
+        "text": "Selang bensin",
+        "mark": "v",
+        "color": "blue"
+       },
+       {
+        "text": "Knalpot bocor",
+        "mark": "v",
+        "color": "blue"
+       }
+      ]
+     },
+     "title": [
+      "5. SELANG &",
+      "KNALPOT"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "standar",
+   "vo": "Dan inget, knalpot tetap standar ya. Lebih aman, dan nggak ganggu orang lain.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "KNALPOT STANDAR",
+     "sub": "AMAN & NGGAK BERISIK",
+     "color": "green",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "id": "bengkel",
+   "vo": "Bingung? Bawa ke bengkel, jangan asal puter-puter setelan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "icons",
+     "title": [
+      "BINGUNG?",
+      "KE BENGKEL"
+     ],
+     "items": [
+      {
+       "icon": "garage",
+       "x": 540,
+       "y": 1050,
+       "size": 220
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Motor kamu pernah nembak? Penyebabnya apa? Komen, terus follow.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "ANTARA",
+     "title": [
+      "PERNAH",
+      "NEMBAK?"
+     ],
+     "next": "Nanti sore: cek ini sebelum touring akhir tahun"
+    }
+   ]
+  }
+ ]
+}

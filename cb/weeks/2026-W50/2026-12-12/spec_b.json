@@ -1,0 +1,215 @@
+{
+ "date": "2026-12-12",
+ "no": "20B",
+ "tag": "#SejarahCB",
+ "post_time": "18:00",
+ "thumb_title": [
+  "14 TAHUN LALU",
+  "CB150R LAHIR"
+ ],
+ "yt_title": "Tepat 14 Tahun Lalu, Honda CB150R Generasi Pertama Meluncur di Sentul #shorts",
+ "caption": "12 Desember 2012, CB150R generasi pertama diluncurkan di Sirkuit Sentul dengan mesin turunan CBR150R: 150 cc DOHC 4 katup, 16,8 dk. Lalu berganti desain di 2015, facelift 2018, dan generasi keempat 2021 yang sudah tanpa kick starter. Kamu tim CB lawas atau CB150R? 👇\n\n#hondacb150r #cb150r #sejarahmotor #hondacb #motorsport #shorts",
+ "refs": "Otomotifnet",
+ "hero_prompt": "Modern naked sport motorcycle parked on an empty race circuit pit lane at sunset, dramatic sky, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Tepat empat belas tahun lalu, dua belas Desember dua ribu dua belas, CB150R pertama meluncur di Indonesia.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "14 TAHUN LALU",
+      "CB150R LAHIR"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "12.12.2012",
+     "sub": "CB150R GENERASI 1",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "sentul",
+   "vo": "Peluncurannya di Sirkuit Sentul. Mesinnya turunan CBR150R versi awal.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "empty asphalt race circuit straight with grandstand, overcast tropical sky, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "title": [
+       "SIRKUIT SENTUL"
+      ],
+      "color": "orange",
+      "items": [
+       {
+        "icon": "speed",
+        "x": 540,
+        "y": 1050,
+        "size": 240
+       }
+      ]
+     },
+     "title": [
+      "DILUNCURKAN",
+      "DI SENTUL"
+     ],
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "mesin",
+   "vo": "Seratus lima puluh cc, DOHC, empat katup, tenaganya enam belas koma delapan dk.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "piston",
+     "title": [
+      "150 CC DOHC"
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "gauge",
+     "title": [
+      "TENAGA"
+     ],
+     "value": [
+      0.1,
+      0.85
+     ],
+     "gauge_text": "16,8 DK",
+     "gauge_color": "green"
+    }
+   ]
+  },
+  {
+   "id": "sasis",
+   "vo": "Uniknya, generasi pertama pakai sasis teralis. Beda sama CBR150R waktu itu yang pakai deltabox.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "close-up of red steel trellis motorcycle frame tubes, studio light, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "SASIS TERALIS",
+      "sub": "BUKAN DELTABOX",
+      "color": "red"
+     },
+     "title": [
+      "SASIS",
+      "TERALIS"
+     ],
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "id": "2015",
+   "vo": "Tahun dua ribu lima belas, desainnya berubah total. Lampu LED, spidometer full digital.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "modern motorcycle LED headlight glowing at night, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "2015",
+      "sub": "LAMPU LED, FULL DIGITAL",
+      "color": "blue"
+     },
+     "title": [
+      "2015:",
+      "LAMPU LED"
+     ],
+     "color": "blue"
+    }
+   ]
+  },
+  {
+   "id": "2021",
+   "vo": "Terus generasi keempat tahun dua ribu dua puluh satu pakai suspensi upside down, dan kick starter-nya hilang.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "GENERASI 4 (2021)"
+     ],
+     "items": [
+      {
+       "text": "Suspensi upside down",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Kick starter hilang",
+       "mark": "x",
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "awet",
+   "vo": "Dari CB lawas sampai CB150R, nama CB masih awet sampai sekarang.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "classic vintage motorcycle and a modern naked sport motorcycle parked side by side at golden hour, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "NAMA CB",
+      "sub": "MASIH AWET",
+      "color": "yellow"
+     },
+     "title": [
+      "LAWAS VS",
+      "MODERN"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu tim CB lawas atau tim CB150R? Komen, dan follow.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "Otomotifnet",
+     "title": [
+      "TIM LAWAS",
+      "ATAU 150R?"
+     ],
+     "badge": "SEJARAH CB",
+     "next": "Besok: CB pertama di dunia ternyata..."
+    }
+   ]
+  }
+ ]
+}

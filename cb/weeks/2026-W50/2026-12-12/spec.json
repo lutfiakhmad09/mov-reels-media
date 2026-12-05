@@ -1,0 +1,214 @@
+{
+ "date": "2026-12-12",
+ "no": 20,
+ "tag": "#TipsMotor",
+ "post_time": "11:45",
+ "thumb_title": [
+  "MOTOR DITINGGAL",
+  "LIBURAN?"
+ ],
+ "yt_title": "Motor Mau Ditinggal Lama Pas Libur Akhir Tahun? Lakuin Ini Dulu #shorts",
+ "caption": "Motor mau ditinggal lama: cuci dan keringkan, lumasi rantai, pakai standar tengah, isi bensin penuh, lepas kabel aki kalau lebih dari seminggu, pasang kunci tambahan dan simpan di dalam rumah. Motor kamu ikut liburan atau jaga rumah? 👇\n\n#rawatmotor #liburakhirtahun #tipsmotor #hondacb #motorklasik #shorts",
+ "refs": "Zigwheels",
+ "hero_prompt": "Classic motorcycle under a fitted cover parked inside a tidy Indonesian house garage, soft window light, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Liburan, motor ditinggal di rumah berhari-hari? Siapin dulu biar pas balik nggak rewel.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "MOTOR DITINGGAL",
+      "LIBURAN?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "SIAPIN DULU",
+     "sub": "BIAR NGGAK REWEL",
+     "color": "yellow",
+     "icon": "house"
+    }
+   ]
+  },
+  {
+   "id": "cuci",
+   "vo": "Cuci dan keringin motor. Rantai kasih pelumas, dan pastiin kelistrikan nggak basah.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "hand spraying lubricant on a clean motorcycle chain, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "chain",
+      "title": [
+       "PELUMAS RANTAI"
+      ],
+      "oil": [
+       0,
+       1
+      ]
+     },
+     "title": [
+      "CUCI & LUMASI",
+      "RANTAI"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "standar",
+   "vo": "Parkir pakai standar tengah kalau ada, biar tekanan ban dan rangka tetap aman. Standar samping cukup buat parkir sebentar.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "classic motorcycle parked on its center stand on a garage floor, side view, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "title": [
+       "STANDAR",
+       "TENGAH"
+      ],
+      "color": "orange",
+      "items": [
+       {
+        "icon": "motor",
+        "x": 540,
+        "y": 1050,
+        "size": 260
+       }
+      ]
+     },
+     "title": [
+      "PAKAI STANDAR",
+      "TENGAH"
+     ],
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "bensin",
+   "vo": "Bensin diisi penuh, biar tangki nggak berembun dan karatan. Soal ini udah pernah kita bahas di video mitos isi bensin full.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "icons",
+     "title": [
+      "BENSIN PENUH"
+     ],
+     "color": "red",
+     "items": [
+      {
+       "icon": "fuel",
+       "x": 540,
+       "y": 1050,
+       "size": 240
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aki",
+   "vo": "Kalau ditinggal lebih dari seminggu, lepas kabel aki biar setrumnya nggak terbuang.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "icons",
+     "title": [
+      "LEPAS",
+      "KABEL AKI"
+     ],
+     "color": "green",
+     "items": [
+      {
+       "icon": "battery",
+       "x": 540,
+       "y": 1050,
+       "size": 240
+      }
+     ]
+    },
+    {
+     "at": 0.6,
+     "scene": "bigtext",
+     "text": "> 1 MINGGU",
+     "sub": "LEPAS KABEL AKI",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "aman",
+   "vo": "Pasang kunci tambahan, simpan di dalam rumah, dan kasih sarung motor.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "classic motorcycle covered with a fitted motorcycle cover inside a house, a disc lock on the wheel, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "checklist",
+      "title": [
+       "AMANKAN"
+      ],
+      "items": [
+       {
+        "text": "Kunci tambahan",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Simpan di rumah",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Sarung motor",
+        "mark": "v",
+        "color": "green"
+       }
+      ]
+     },
+     "title": [
+      "KUNCI TAMBAHAN",
+      "+ SARUNG"
+     ],
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Motor kamu biasanya ikut liburan atau jaga rumah? Komen, terus follow.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "Zigwheels",
+     "title": [
+      "IKUT LIBURAN",
+      "ATAU JAGA RUMAH?"
+     ],
+     "next": "Nanti sore: 14 tahun lalu CB150R lahir"
+    }
+   ]
+  }
+ ]
+}

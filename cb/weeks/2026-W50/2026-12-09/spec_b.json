@@ -1,0 +1,197 @@
+{
+ "date": "2026-12-09",
+ "no": "17B",
+ "tag": "#SafetyRiding",
+ "post_time": "18:00",
+ "thumb_title": [
+  "TURUNAN PANJANG",
+  "REM DOANG?"
+ ],
+ "yt_title": "Turunan Panjang Cuma Ngandelin Rem? Pahami Engine Brake di Motor Manual #shorts",
+ "caption": "Engine brake = memperlambat motor dengan bantuan mesin lewat turun gigi bertahap, khusus motor manual. Kata mekanik, pakai saat turunan panjang atau darurat saja, karena kalau keseringan bisa bikin gir transmisi, gir set dan rantai cepat aus. Biasa lewat turunan panjang di mana? 👇\n\n#safetyriding #enginebrake #hondacb #motorlawas #tipsmotor #shorts",
+ "refs": "GridOto",
+ "hero_prompt": "Classic motorcycle riding carefully down a long winding mountain road in Indonesia, green hills, rider face hidden by helmet, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Lewat turunan panjang cuma ngandelin rem? Ini yang perlu kamu tahu biar laju motor tetap terkendali.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "TURUNAN PANJANG",
+      "REM DOANG?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "hero_alert",
+     "text": "HATI-HATI!",
+     "color": "yellow",
+     "rain": false
+    }
+   ]
+  },
+  {
+   "id": "apa",
+   "vo": "Engine brake itu memperlambat motor pakai bantuan mesin. Caranya, turun gigi bertahap.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "long winding downhill mountain road in Indonesia with a single motorcycle descending, aerial view, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "gauge",
+      "title": [
+       "ENGINE BRAKE"
+      ],
+      "value": [
+       0.8,
+       0.4
+      ],
+      "gauge_text": "TURUN GIGI",
+      "gauge_color": "yellow"
+     },
+     "title": [
+      "ENGINE BRAKE"
+     ],
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "manual",
+   "vo": "Ini cuma bisa di motor transmisi manual, kayak CB, bebek, atau sport. Motor matic beda caranya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "icons",
+     "title": [
+      "KHUSUS",
+      "MOTOR MANUAL"
+     ],
+     "color": "orange",
+     "items": [
+      {
+       "icon": "motor",
+       "x": 540,
+       "y": 1050,
+       "size": 260
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kapan",
+   "vo": "Kata mekanik, pakai engine brake pas turunan panjang atau kondisi darurat aja.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "steep downhill road curve with guardrail in the hills, overcast, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "TURUNAN PANJANG",
+      "sub": "ATAU DARURAT",
+      "color": "yellow"
+     },
+     "title": [
+      "TURUNAN PANJANG",
+      "/ DARURAT"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "bertahap",
+   "vo": "Turunnya satu-satu, jangan dipaksa. Rem tetap dipakai, engine brake cuma bantu.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "CARANYA"
+     ],
+     "items": [
+      {
+       "text": "Turun gigi bertahap",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Jangan dipaksa",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Rem tetap dipakai",
+       "mark": "v",
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aus",
+   "vo": "Tapi jangan keseringan. Kalau dipaksa terus, gir transmisi, gir set, sama rantai bisa cepat aus.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "chain",
+     "title": [
+      "KESERINGAN?"
+     ],
+     "pill": "GIR & RANTAI AUS",
+     "pill_color": "red",
+     "rust": [
+      0,
+      0.6
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "close-up of a worn motorcycle rear sprocket with sharp teeth and a chain, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "CEPAT AUS",
+      "sub": "GIR & RANTAI",
+      "color": "red"
+     },
+     "title": [
+      "GIR CEPAT AUS"
+     ],
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu biasa lewat turunan panjang di mana? Komen, dan follow buat tips riding aman.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "GridOto",
+     "badge": "SAFETY RIDING",
+     "next": "Besok: kebiasaan setengah kopling"
+    }
+   ]
+  }
+ ]
+}

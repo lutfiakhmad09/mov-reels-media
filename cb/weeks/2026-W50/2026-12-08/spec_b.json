@@ -1,0 +1,206 @@
+{
+ "date": "2026-12-08",
+ "no": "16B",
+ "tag": "#SejarahCB",
+ "post_time": "18:00",
+ "thumb_title": [
+  "CB100 TAHUN 1970",
+  "SEGINI SPEKNYA"
+ ],
+ "yt_title": "Spek Asli Honda CB100 Tahun 1970, Mesin 99 cc Tenaganya Segini! #shorts",
+ "caption": "Honda CB100 generasi pertama (K0) lahir tahun 1970: mesin 99 cc satu silinder 4 tak, tenaga 11,5 hp, transmisi 5 percepatan, rem tromol depan-belakang, ban 18 inci. Kamu pernah naik CB100 asli? Cerita di komen 👇\n\n#hondacb100 #cb100 #motorklasik #sejarahmotor #hondacb #shorts",
+ "refs": "webBikeWorld, OLX News",
+ "hero_prompt": "Vintage 1970s small classic motorcycle with candy red fuel tank and chrome fenders parked in front of an old Indonesian house, warm afternoon light, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Motor umurnya lebih dari lima puluh tahun, tapi speknya masih bikin kaget.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "CB100 TAHUN 1970",
+      "SEGINI SPEKNYA"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "1970",
+     "sub": "HONDA CB100 K0",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "lahir",
+   "vo": "Honda CB100 generasi pertama, alias K0, muncul tahun seribu sembilan ratus tujuh puluh.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "vintage 1970s small classic motorcycle with chrome fenders and candy colored tank, side view, old street, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "title": [
+       "CB100 K0",
+       "1970"
+      ],
+      "color": "orange",
+      "items": [
+       {
+        "icon": "motor",
+        "x": 540,
+        "y": 1050,
+        "size": 260
+       }
+      ]
+     },
+     "title": [
+      "CB100 K0",
+      "1970"
+     ],
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "mesin",
+   "vo": "Mesinnya satu silinder, empat tak, kapasitasnya sembilan puluh sembilan cc.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "piston",
+     "title": [
+      "1 SILINDER",
+      "4 TAK"
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "99 CC",
+     "sub": "SATU SILINDER",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "tenaga",
+   "vo": "Tenaganya sebelas koma lima hp. Buat mesin sembilan puluh sembilan cc, angka segitu lumayan banget.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "gauge",
+     "title": [
+      "TENAGA"
+     ],
+     "value": [
+      0.1,
+      0.8
+     ],
+     "gauge_text": "11,5 HP",
+     "gauge_color": "green"
+    }
+   ]
+  },
+  {
+   "id": "fitur",
+   "vo": "Transmisinya udah lima percepatan, rem tromol depan belakang, ban delapan belas inci.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "FITURNYA"
+     ],
+     "items": [
+      {
+       "text": "5 percepatan",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Rem tromol\ndepan-belakang",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Ban 18 inci",
+       "mark": "v",
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "warna",
+   "vo": "Versi awalnya pakai warna candy, spakbor krom, dan batok lampu sewarna bodi.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "close-up of a shiny chrome front fender and candy red painted headlight shell on a vintage motorcycle, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "WARNA CANDY",
+      "sub": "SPAKBOR KROM",
+      "color": "red"
+     },
+     "title": [
+      "WARNA CANDY",
+      "+ KROM"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "indo",
+   "vo": "Di Indonesia, CB100 beredar dari awal tujuh puluhan sampai awal delapan puluhan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "a row of vintage classic motorcycles parked at a community meetup in Indonesia, warm light, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "1970-1982",
+      "sub": "BEREDAR DI INDONESIA",
+      "color": "yellow"
+     },
+     "title": [
+      "1970-AN SAMPAI",
+      "AWAL 80-AN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu pernah naik CB100 asli? Cerita di komen, dan follow buat sejarah CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "webBikeWorld, OLX News",
+     "badge": "SEJARAH CB",
+     "next": "Besok: motor baru nggak boleh digas?"
+    }
+   ]
+  }
+ ]
+}
