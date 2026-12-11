@@ -1,0 +1,19 @@
+name: CB Shorts - kirim ulang video ke Telegram
+on:
+  workflow_dispatch:
+    inputs:
+      video: { description: "Nama video di cb/videos tanpa .mp4 (mis. 2026-12-11-b)", required: true }
+permissions:
+  contents: read
+jobs:
+  kirim:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - name: Kirim ke Telegram
+        env:
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          VIDEO: ${{ github.event.inputs.video }}
+        run: python3 cb/engine/resend_tg.py "$VIDEO"

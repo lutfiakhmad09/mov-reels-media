@@ -57,7 +57,8 @@ def make(ep, specname, sfx, default_time, today, dry):
     post = buffer_post(S, REPO_RAW + vid_rel, due.isoformat())
     open(os.path.join(ep, tag), "w").write(json.dumps(post))
     git_push([os.path.relpath(os.path.join(ep, tag), os.path.join(ROOT, ".."))], f"cb: done {today}{sfx}")
-    tg_video(out, f"✅ Video {today}{sfx} sudah dijadwalkan di Buffer → YouTube Budak Online jam {due.strftime('%H:%M')} WIB\n\n{S['yt_title']}\n\nVO: {model} · gambar AI: {imgs}\nKalau ada yang salah, hapus/ubah postingannya di Buffer sebelum jam tayang. Balas STOP untuk menghentikan otomatisasi.")
+    try: tg_video(out, f"✅ Video {today}{sfx} sudah dijadwalkan di Buffer → YouTube Budak Online jam {due.strftime('%H:%M')} WIB\n\n{S['yt_title']}\n\nVO: {model} · gambar AI: {imgs}\nKalau ada yang salah, hapus/ubah postingannya di Buffer sebelum jam tayang. Balas STOP untuk menghentikan otomatisasi.")
+    except Exception as e: print("Video sudah dijadwalkan, tapi kirim ke Telegram gagal:", e)  # jangan bikin run failed
 
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]; dry = "--dry" in sys.argv

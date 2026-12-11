@@ -2,7 +2,7 @@
   publish.py buffer <spec.json> <video_url> <dueAt ISO> [--draft]   (env BUFFER_TOKEN)
   publish.py tg-video <video.mp4> <caption text>                    (env TG_TOKEN)
   publish.py tg-msg <text>"""
-import json, os, sys, urllib.request, uuid
+import json, os, sys, time, urllib.error, urllib.request, uuid
 
 CHANNEL_ID = os.environ.get("CB_BUFFER_CHANNEL", "6b02eb028541f09ecb63b2d6")  # YouTube Budak Online
 TG_CHAT = os.environ.get("CB_TG_CHAT", "1336137580")
@@ -40,6 +40,16 @@ def _multipart(fields, files):
         out += f"--{b}\r\nContent-Disposition: form-data; name=\"{k}\"; filename=\"{fn}\"\r\nContent-Type: {ct}\r\n\r\n".encode() + data + b"\r\n"
     return out + f"--{b}--\r\n".encode(), "multipart/form-data; boundary=" + b
 
+def open_retry(req, timeout, tries=3):
+    """urlopen dengan coba ulang (koneksi putus / 429 / 5xx), jeda 5 dan 20 detik."""
+    for i in range(tries):
+        try: return urllib.request.urlopen(req, timeout=timeout)
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 504) or i == tries - 1: raise
+        except (urllib.error.URLError, ConnectionError, TimeoutError):
+            if i == tries - 1: raise
+        print(f"koneksi gagal, coba lagi ({i + 2}/{tries})"); time.sleep((5, 20)[min(i, 1)])
+
 def tg(method, fields, files=None):
     url = f"https://api.telegram.org/bot{os.environ['TG_TOKEN']}/{method}"
     if files:
@@ -47,7 +57,7 @@ def tg(method, fields, files=None):
         req = urllib.request.Request(url, body, {"Content-Type": ct})
     else:
         req = urllib.request.Request(url, json.dumps(fields).encode(), {"Content-Type": "application/json"})
-    r = json.load(urllib.request.urlopen(req, timeout=300))
+    r = json.load(open_retry(req, 300))
     if not r.get("ok"): raise SystemExit("TELEGRAM GAGAL: " + json.dumps(r)[:300])
     return r
 

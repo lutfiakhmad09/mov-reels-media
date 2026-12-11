@@ -3,7 +3,7 @@
 "LANJUT" -> hapus cb/PAUSED. "STATUS" -> daftar video 7 hari. "SKIP 25/11" -> lewati tanggal itu. Offset Telegram disimpan di cb/state/tg_offset.txt."""
 import json, os, glob, sys, urllib.request
 sys.path.insert(0, os.path.dirname(__file__))
-from publish import tg_msg, TG_CHAT
+from publish import tg_msg, TG_CHAT, open_retry
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 STATE = os.path.join(ROOT, "state", "tg_offset.txt")
@@ -17,7 +17,9 @@ def pending_week():
 def main():
     off = int(open(STATE).read().strip()) if os.path.exists(STATE) else 0
     url = f"https://api.telegram.org/bot{os.environ['TG_TOKEN']}/getUpdates?timeout=0&offset={off}&allowed_updates=%5B%22message%22%5D"
-    r = json.load(urllib.request.urlopen(url, timeout=60)); changed = False
+    try: r = json.load(open_retry(url, 60))
+    except Exception as e: print("Telegram tidak bisa dihubungi, dicek lagi di run berikutnya:", e); return
+    changed = False
     for u in r.get("result", []):
         off = max(off, u["update_id"] + 1); changed = True
         m = u.get("message") or {}
