@@ -1,0 +1,198 @@
+{
+ "date": "2026-12-18",
+ "no": "26B",
+ "tag": "#SafetyRiding",
+ "post_time": "18:00",
+ "thumb_title": [
+  "HARI INI",
+  "PUNCAK MUDIK"
+ ],
+ "yt_title": "Hari Ini Puncak Mudik Nataru, 14,8 Juta Orang Naik Motor. Ini Bekal Amannya #shorts",
+ "caption": "Kemenhub memprediksi 127,78 juta orang bepergian saat Nataru 2026/2027, 14,80 juta di antaranya naik sepeda motor. Puncak mudik diprediksi Jumat 18 Desember dan Kamis 24 Desember. Istirahat cukup, jangan buru-buru, patuhi rambu dan petugas. Kamu mudik naik motor juga? 👇\n\n#mudiknataru #mudikmotor #safetyriding #libursekolah #motorindonesia #shorts",
+ "refs": "IDX Channel (data Kemenhub), detikOto (IMI)",
+ "hero_prompt": "Long line of motorcycles riding on a highway during holiday travel season at dusk, rear view, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Hari ini diprediksi jadi salah satu puncak mudik Nataru. Kamu ikut naik motor?",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "HARI INI",
+      "PUNCAK MUDIK"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "18 DESEMBER",
+     "color": "yellow",
+     "icon": "clock"
+    }
+   ]
+  },
+  {
+   "id": "data",
+   "vo": "Kemenhub memprediksi seratus dua puluh tujuh koma tujuh delapan juta orang bepergian. Empat belas koma delapan juta di antaranya naik motor.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "14,8 JUTA",
+     "sub": "PEMUDIK NAIK MOTOR",
+     "color": "yellow"
+    },
+    {
+     "at": 0.55,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "many motorcycles in heavy holiday traffic on an Indonesian road, rear view, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "127,78 JUTA",
+      "sub": "ORANG BEPERGIAN",
+      "color": "orange"
+     },
+     "title": [
+      "127,78 JUTA",
+      "BEPERGIAN"
+     ],
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "puncak",
+   "vo": "Puncak mudiknya diprediksi Jumat delapan belas dan Kamis dua puluh empat Desember. Arus baliknya tiga dan lima Januari.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "PUNCAK ARUS"
+     ],
+     "items": [
+      {
+       "text": "Mudik: 18 & 24 Des",
+       "mark": "1"
+      },
+      {
+       "text": "Balik: 3 & 5 Jan",
+       "mark": "2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "istirahat",
+   "vo": "Bekal pertama, istirahat cukup sebelum jalan. Jangan maksa nyetir pas ngantuk.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "motorcycle parked at a roadside rest area with a cup of coffee on a bench, evening, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "title": [
+       "ISTIRAHAT",
+       "CUKUP"
+      ],
+      "items": [
+       {
+        "icon": "clock",
+        "x": 540,
+        "y": 1050,
+        "size": 170
+       }
+      ]
+     },
+     "title": [
+      "ISTIRAHAT",
+      "CUKUP"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "santai",
+   "vo": "Kedua, jangan buru-buru. Siapin waktu lebih, patuhi rambu dan arahan petugas.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "DI JALAN"
+     ],
+     "items": [
+      {
+       "text": "Nggak buru-buru",
+       "mark": "v"
+      },
+      {
+       "text": "Patuhi rambu",
+       "mark": "v"
+      },
+      {
+       "text": "Ikuti petugas",
+       "mark": "v"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cuaca",
+   "vo": "Ketiga, kalau cuaca buruk atau jalan padat banget, pertimbangin neduh dulu atau cari alternatif.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "motorcycles sheltering under a bridge during heavy rain on a highway, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "NEDUH DULU",
+      "sub": "KALAU CUACA BURUK",
+      "color": "blue",
+      "rain": true
+     },
+     "title": [
+      "CUACA BURUK?",
+      "NEDUH DULU"
+     ],
+     "rain": true
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu mudik naik motor juga? Komen tujuanmu, dan follow. Hati-hati di jalan ya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "IDX Channel/Kemenhub, detikOto",
+     "title": [
+      "MUDIK",
+      "KE MANA?"
+     ],
+     "badge": "SAFETY RIDING",
+     "next": "Besok: asap putih di knalpot CB"
+    }
+   ]
+  }
+ ]
+}

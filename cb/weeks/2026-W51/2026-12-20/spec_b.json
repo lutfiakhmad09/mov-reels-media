@@ -1,0 +1,181 @@
+{
+ "date": "2026-12-20",
+ "no": "28B",
+ "tag": "#SafetyRiding",
+ "post_time": "18:00",
+ "thumb_title": [
+  "MINYAK REM",
+  "UDAH PEKAT?"
+ ],
+ "yt_title": "Mau Jalan Jauh Libur Nataru? Cek Minyak Rem dan Kampas Dulu, Jangan Sampai Blong #shorts",
+ "caption": "Sebelum jalan jauh pas libur, cek kampas rem dan minyak rem. Kampas yang tipis bikin gaya gesek berkurang, sedangkan minyak rem yang warnanya sudah pekat harus diganti dengan standar sesuai motor, DOT 3 atau DOT 4. Untuk CB lawas dengan rem tromol, cek kampas dan setelannya di bengkel. Minyak rem motormu kapan terakhir diganti? 👇\n\n#remmotor #minyakrem #safetyriding #mudikmotor #tipsmotor #shorts",
+ "refs": "Otomotifnet",
+ "hero_prompt": "Close-up of a motorcycle front disc brake caliper and brake fluid reservoir on the handlebar, workshop light, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Mau jalan jauh pas libur? Cek rem dulu, jangan sampai blong di jalan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "CEK REM",
+      "SEBELUM LIBUR"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "hero_alert",
+     "text": "REM BLONG?",
+     "icon": "warn"
+    }
+   ]
+  },
+  {
+   "id": "kampas",
+   "vo": "Pertama, kampas rem. Kalau udah tipis, gaya geseknya berkurang dan motor susah berhenti.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "close-up of worn thin motorcycle brake pads next to new ones on a workbench, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "drum",
+      "title": [
+       "KAMPAS",
+       "TIPIS"
+      ],
+      "pill": "SUSAH BERHENTI"
+     },
+     "title": [
+      "KAMPAS TIPIS?"
+     ],
+     "color": "red",
+     "pill": "SUSAH BERHENTI",
+     "pill_color": "red"
+    }
+   ]
+  },
+  {
+   "id": "minyak",
+   "vo": "Kedua, minyak rem. Buat motor rem cakram, lihat warnanya di tabung minyak rem.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "motorcycle handlebar brake fluid reservoir with a small inspection window, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "MINYAK REM",
+      "sub": "CEK WARNANYA",
+      "color": "yellow",
+      "icon": "drop"
+     },
+     "title": [
+      "CEK WARNA",
+      "MINYAK REM"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "pekat",
+   "vo": "Kalau udah berubah pekat, wajib diganti. Kalau dibiarin, pengereman terganggu dan bisa blong.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "mythfact",
+     "myth": "Minyak rem\nnggak habis = aman",
+     "fact": "Udah pekat\nwajib ganti"
+    }
+   ]
+  },
+  {
+   "id": "dot",
+   "vo": "Pakai minyak rem sesuai standar motormu, DOT tiga atau DOT empat. Lihat di tutup tabung atau buku manual.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "SESUAI MOTOR"
+     ],
+     "items": [
+      {
+       "text": "DOT 3",
+       "mark": "1"
+      },
+      {
+       "text": "DOT 4",
+       "mark": "2"
+      },
+      {
+       "text": "Cek buku manual",
+       "mark": "v"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tromol",
+   "vo": "Buat CB lawas yang rem tromol, cek kampas dan setelannya. Nggak yakin, serahin ke bengkel sebelum berangkat.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "mechanic adjusting the rear drum brake of a classic motorcycle in a workshop, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "title": [
+       "KE BENGKEL",
+       "DULU"
+      ],
+      "items": [
+       {
+        "icon": "garage",
+        "x": 540,
+        "y": 1050,
+        "size": 170
+       }
+      ]
+     },
+     "title": [
+      "REM TROMOL?",
+      "CEK SETELAN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Minyak rem motormu kapan terakhir diganti? Komen, dan follow. Hati-hati di jalan!",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "Otomotifnet",
+     "title": [
+      "KAPAN TERAKHIR",
+      "GANTI?"
+     ],
+     "badge": "SAFETY RIDING",
+     "next": "Minggu depan: seri baru tips CB"
+    }
+   ]
+  }
+ ]
+}

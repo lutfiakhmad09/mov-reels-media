@@ -1,0 +1,167 @@
+{
+ "date": "2026-12-14",
+ "no": "22B",
+ "tag": "#SejarahCB",
+ "post_time": "18:00",
+ "thumb_title": [
+  "CB VS CG",
+  "MESINNYA BEDA"
+ ],
+ "yt_title": "Mesin Honda CB dan CG Ternyata Beda Jauh, Satu Pakai Rantai Keteng Satu Lagi Nggak #shorts",
+ "caption": "Honda CB100 dan CB125 pakai mesin OHC dengan rantai keteng, sistem yang sekarang dipakai hampir semua motor modern. Sementara CG110 dan CG125 pakai OHV dengan push rod, jadi nggak punya rantai keteng. Kamu tim CB atau tim CG? 👇\n\n#hondacb #hondacg #motorklasik #sejarahmotor #motorjadul #shorts",
+ "refs": "GridOto",
+ "hero_prompt": "Two classic small motorcycles parked side by side on an old city street at golden hour, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Sama-sama Honda lawas, tapi mesin CB sama CG itu beda jauh.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "CB VS CG",
+      "BEDA MESIN"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "CB VS CG",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "ohc",
+   "vo": "CB100 dan CB125 pakai mesin OHC. Noken asnya ada di atas, di kepala silinder.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "close-up of the cylinder head of a classic single cylinder motorcycle engine with cooling fins, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "piston",
+      "title": [
+       "CB = OHC"
+      ]
+     },
+     "title": [
+      "CB = OHC"
+     ],
+     "color": "yellow",
+     "pill": "NOKEN AS DI ATAS"
+    }
+   ]
+  },
+  {
+   "id": "keteng",
+   "vo": "Buat muterin noken as itu, CB pakai rantai keteng yang nyambung ke kruk as.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "chain",
+     "title": [
+      "RANTAI",
+      "KETENG"
+     ],
+     "speed": 1.5
+    }
+   ]
+  },
+  {
+   "id": "ohv",
+   "vo": "Nah, CG110 dan CG125 pakai OHV. Gerakannya diterusin lewat batang push rod, jadi nggak ada rantai keteng.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "disassembled vintage motorcycle engine parts on a workbench showing thin metal push rods, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "CG = OHV",
+      "sub": "PAKAI PUSH ROD",
+      "color": "orange"
+     },
+     "title": [
+      "CG = OHV"
+     ],
+     "color": "orange",
+     "pill": "PAKAI PUSH ROD"
+    }
+   ]
+  },
+  {
+   "id": "modern",
+   "vo": "Sistem OHC dengan rantai keteng kayak di CB ini yang sekarang dipakai hampir semua motor modern.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "OHC",
+     "sub": "DIPAKAI MOTOR MODERN",
+     "color": "green",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "id": "rawat",
+   "vo": "Konsekuensinya, pemilik CB wajib peka sama bunyi rantai keteng. Kalau mulai tek-tek, jangan dicuekin.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "mechanic listening closely to a running classic motorcycle engine in a small garage, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "title": [
+       "DENGERIN",
+       "MESINNYA"
+      ],
+      "items": [
+       {
+        "icon": "soundwave",
+        "x": 540,
+        "y": 1050,
+        "size": 170
+       }
+      ]
+     },
+     "title": [
+      "PEKA SAMA",
+      "BUNYI MESIN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu tim CB atau tim CG? Komen, dan follow. Rabu sore kita bahas tanda rantai keteng kendur.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "GridOto",
+     "title": [
+      "TIM CB ATAU",
+      "TIM CG?"
+     ],
+     "badge": "SEJARAH CB",
+     "next": "Rabu: tanda rantai keteng kendur"
+    }
+   ]
+  }
+ ]
+}

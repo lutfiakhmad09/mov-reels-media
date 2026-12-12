@@ -1,0 +1,169 @@
+{
+ "date": "2026-12-15",
+ "no": "23",
+ "tag": "#MitosFakta",
+ "post_time": "11:45",
+ "thumb_title": [
+  "OKTAN TINGGI",
+  "PASTI KENCANG?"
+ ],
+ "yt_title": "Isi Bensin Oktan Tinggi Bikin Motor Lebih Kencang? Mitos atau Fakta #shorts",
+ "caption": "Oktan tinggi itu artinya bensin lebih tahan kompresi dan lebih susah terbakar, bukan bensin yang lebih bertenaga. Di mesin standar, tenaga nggak otomatis naik. Paling aman pakai bensin sesuai anjuran pabrikan di buku manual. Kamu biasa isi apa? 👇\n\n#mitosmotor #bensin #tipsmotor #oktan #motorindonesia #shorts",
+ "refs": "Otomotifnet",
+ "hero_prompt": "Motorcycle at a fuel station pump at night, fuel nozzle in the tank, neon reflections, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Katanya isi bensin oktan tinggi, motor langsung makin kencang. Bener nggak?",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "OKTAN TINGGI",
+      "PASTI KENCANG?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "MITOS?",
+     "color": "red",
+     "icon": "fuel"
+    }
+   ]
+  },
+  {
+   "id": "arti",
+   "vo": "Oktan itu ukuran ketahanan bensin terhadap kompresi. Makin tinggi oktan, makin susah terbakar.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "close-up of a fuel nozzle filling a motorcycle tank with gasoline, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "OKTAN",
+      "sub": "TAHAN KOMPRESI",
+      "color": "yellow",
+      "icon": "fuel"
+     },
+     "title": [
+      "OKTAN ITU",
+      "APA SIH?"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "kompresi",
+   "vo": "Jadi oktan harus cocok sama kompresi mesin. Contohnya, oktan sembilan puluh cocok buat kompresi sembilan sampai sepuluh banding satu.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "piston",
+     "title": [
+      "SESUAI",
+      "KOMPRESI"
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "RON 90",
+     "sub": "KOMPRESI 9-10 : 1",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "loyo",
+   "vo": "Kalau mesin standar dikasih oktan jauh lebih tinggi, tenaga nggak otomatis naik. Bisa malah cenderung loyo.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "gauge",
+     "title": [
+      "TENAGA",
+      "NAIK?"
+     ],
+     "value": [
+      0.6,
+      0.45
+     ],
+     "gauge_text": "NGGAK NAIK",
+     "gauge_color": "red"
+    }
+   ]
+  },
+  {
+   "id": "modif",
+   "vo": "Tenaga baru bisa naik kalau mesinnya memang dimodif, misalnya kompresi dinaikin. Itu pun harus disetel orang yang paham.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "mechanic working on a motorcycle engine in a tidy workshop, tools on the bench, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "title": [
+       "HARUS",
+       "DISETEL"
+      ],
+      "items": [
+       {
+        "icon": "wrench",
+        "x": 540,
+        "y": 1050,
+        "size": 170
+       }
+      ]
+     },
+     "title": [
+      "KALAU MODIF",
+      "HARUS DISETEL"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fakta",
+   "vo": "Jadi faktanya, pakai bensin sesuai anjuran pabrikan di buku manual. Itu yang paling pas.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "mythfact",
+     "myth": "Oktan tinggi\n= pasti kencang",
+     "fact": "Pakai sesuai\nanjuran pabrikan"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu biasa isi bensin apa? Komen ya, dan follow biar nggak ketipu mitos motor.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "Otomotifnet",
+     "title": [
+      "KAMU ISI",
+      "BENSIN APA?"
+     ],
+     "badge": "MITOS VS FAKTA",
+     "next": "Nanti sore: CB100 K3 dan K5"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "date": "2026-12-19",
+ "no": "27",
+ "tag": "#RawatCB",
+ "post_time": "11:45",
+ "thumb_title": [
+  "KNALPOT CB",
+  "NGEBUL PUTIH?"
+ ],
+ "yt_title": "Knalpot CB Ngebul Asap Putih? Bedain Seal Klep atau Ring Piston #shorts",
+ "caption": "Asap putih dari knalpot motor 4 tak biasanya tanda oli ikut kebakar. Kalau asapnya muncul pas mesin dingin lalu hilang setelah panas, biasanya seal klep. Kalau ring piston yang lemah, mesin juga terasa kasar. Volume oli jadi cepat berkurang, jadi rajin cek oli dan segera ke bengkel. CB kamu pernah ngebul? 👇\n\n#hondacb #knalpotngebul #motorlawas #perawatanmotor #tipsmotor #shorts",
+ "refs": "GridOto",
+ "hero_prompt": "Classic motorcycle exhaust pipe emitting light white smoke in the early morning, close-up, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Knalpot CB ngebul asap putih? Itu tandanya oli ikut kebakar.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "KNALPOT",
+      "NGEBUL PUTIH?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "OLI KEBAKAR?",
+     "color": "red",
+     "icon": "oil"
+    }
+   ]
+  },
+  {
+   "id": "seal",
+   "vo": "Kalau asapnya muncul pas mesin masih dingin, terus hilang setelah panas, biasanya seal klep udah aus.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "white smoke from a motorcycle exhaust on a cold morning in front of a house, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "checklist",
+      "title": [
+       "SEAL KLEP"
+      ],
+      "items": [
+       {
+        "text": "Ngebul pas dingin",
+        "mark": "1"
+       },
+       {
+        "text": "Hilang pas panas",
+        "mark": "2"
+       }
+      ]
+     },
+     "title": [
+      "SEAL KLEP?"
+     ],
+     "color": "yellow",
+     "pill": "NGEBUL PAS DINGIN"
+    }
+   ]
+  },
+  {
+   "id": "seal2",
+   "vo": "Olinya turun dari kepala silinder dan masuk ke ruang bakar.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "piston",
+     "title": [
+      "OLI MASUK",
+      "RUANG BAKAR"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ring",
+   "vo": "Kalau ring piston yang lemah, oli naik ke ruang bakar dari bawah. Biasanya mesin juga kerasa kasar.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "close-up of a worn piston with oily residue on the workbench of a motorcycle workshop, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "RING PISTON",
+      "sub": "MESIN KASAR",
+      "color": "orange"
+     },
+     "title": [
+      "RING PISTON?"
+     ],
+     "color": "orange",
+     "pill": "MESIN KASAR"
+    }
+   ]
+  },
+  {
+   "id": "oli",
+   "vo": "Dua-duanya bikin oli cepat berkurang. Jadi rajin cek oli, jangan sampai kurang.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "mechanic checking engine oil level on a classic motorcycle with a dipstick, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "gauge",
+      "title": [
+       "OLI CEPAT",
+       "BERKURANG"
+      ],
+      "value": [
+       0.8,
+       0.25
+      ],
+      "gauge_text": "CEK OLI",
+      "gauge_color": "red",
+      "icon": "oil"
+     },
+     "title": [
+      "RAJIN CEK OLI"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "bengkel",
+   "vo": "Jangan ditunda. Bawa ke bengkel biar ruang bakarnya dicek, sebelum kerusakan merembet ke part lain.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "icons",
+     "title": [
+      "SEGERA",
+      "KE BENGKEL"
+     ],
+     "items": [
+      {
+       "icon": "garage",
+       "x": 540,
+       "y": 1050,
+       "size": 170
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "CB kamu pernah ngebul putih? Komen, dan follow buat tips CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "GridOto",
+     "title": [
+      "PERNAH",
+      "NGEBUL?"
+     ],
+     "badge": "TIPS CB",
+     "next": "Nanti sore: tangki CB150R kemasukan air"
+    }
+   ]
+  }
+ ]
+}

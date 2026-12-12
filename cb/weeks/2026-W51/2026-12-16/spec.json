@@ -1,0 +1,173 @@
+{
+ "date": "2026-12-16",
+ "no": "24",
+ "tag": "#MitosFakta",
+ "post_time": "11:45",
+ "thumb_title": [
+  "MOTOR LAWAS",
+  "WAJIB OLI KENTAL?"
+ ],
+ "yt_title": "Motor Lawas Kayak CB Wajib Pakai Oli Kental? Ini Penjelasan Mekanik #shorts",
+ "caption": "Kata mekanik, motor lawas umumnya punya celah antarkomponen yang lebih renggang, jadi oli yang lebih kental, misalnya 20W-40 sampai 20W-50, bisa membantu. Tapi oli kental bukan pengganti ganti oli rutin. Tetap cek buku manual dan kondisi mesinmu. CB kamu pakai oli apa? 👇\n\n#olimotor #hondacb #motorlawas #mitosmotor #perawatanmotor #shorts",
+ "refs": "Otomotifnet",
+ "hero_prompt": "Golden motor oil being poured into the engine of a classic motorcycle, close-up, workshop light, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Katanya motor lawas kayak CB wajib pakai oli kental. Mitos atau fakta?",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "OLI KENTAL",
+      "BUAT CB LAWAS?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "MITOS?",
+     "color": "yellow",
+     "icon": "oil"
+    }
+   ]
+  },
+  {
+   "id": "celah",
+   "vo": "Kata mekanik, ada benarnya. Mesin lawas celah antarkomponennya rata-rata lebih renggang. Contohnya celah klep dan ring piston.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "worn piston with piston rings on a mechanic's workbench, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "piston",
+      "title": [
+       "CELAH",
+       "LEBIH RENGGANG"
+      ]
+     },
+     "title": [
+      "CELAH LEBIH",
+      "RENGGANG"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "fungsi",
+   "vo": "Oli yang lebih kental bantu jaga kompresi, dan ngurangin oli yang lolos ke ruang bakar.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "gauge",
+     "title": [
+      "KOMPRESI",
+      "TERJAGA"
+     ],
+     "value": [
+      0.4,
+      0.8
+     ],
+     "gauge_text": "KOMPRESI",
+     "gauge_color": "green"
+    }
+   ]
+  },
+  {
+   "id": "sae",
+   "vo": "Contoh yang disebut mekanik, dua puluh W empat puluh sampai dua puluh W lima puluh. Bandingin sama oli modern yang lebih encer.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "two unlabeled motor oil bottles on a garage shelf next to a funnel, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "20W-40",
+      "sub": "SAMPAI 20W-50",
+      "color": "yellow",
+      "icon": "oil"
+     },
+     "title": [
+      "20W-40",
+      "S/D 20W-50"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "tapi",
+   "vo": "Tapi oli kental bukan pengganti ganti oli rutin. Oli tetap turun kualitasnya walau motor jarang dipakai.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "mythfact",
+     "myth": "Oli kental\n= nggak usah ganti",
+     "fact": "Tetap ganti\noli rutin"
+    }
+   ]
+  },
+  {
+   "id": "manual",
+   "vo": "Paling aman, cek buku manual dan kondisi mesin. Kalau ragu, tanya mekanik langganan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "mechanic checking oil level window on a classic motorcycle engine with a flashlight, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "title": [
+       "CEK MANUAL",
+       "& MEKANIK"
+      ],
+      "items": [
+       {
+        "icon": "wrench",
+        "x": 540,
+        "y": 1050,
+        "size": 170
+       }
+      ]
+     },
+     "title": [
+      "CEK MANUAL"
+     ],
+     "pill": "TANYA MEKANIK"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "CB kamu pakai oli apa? Komen, dan follow buat tips CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "Otomotifnet",
+     "title": [
+      "CB KAMU",
+      "PAKAI OLI APA?"
+     ],
+     "badge": "MITOS VS FAKTA",
+     "next": "Nanti sore: tanda rantai keteng kendur"
+    }
+   ]
+  }
+ ]
+}

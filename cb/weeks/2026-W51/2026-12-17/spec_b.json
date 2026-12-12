@@ -1,0 +1,207 @@
+{
+ "date": "2026-12-17",
+ "no": "25B",
+ "tag": "#RawatCB",
+ "post_time": "18:00",
+ "thumb_title": [
+  "RADIATOR CB150R",
+  "ISI AIR BIASA?"
+ ],
+ "yt_title": "Radiator Honda CB150R Diisi Air Biasa, Aman Nggak? Ini Kata Instruktur Teknis #shorts",
+ "caption": "CB150R sudah pakai pendingin cairan alias radiator. Menurut instruktur teknis Astra Honda Motor, air biasa cuma boleh buat darurat. Cairan radiator khusus nggak mengandung mineral jadi cegah karat, plus titik didihnya lebih tinggi. Cek tabung reservoir rutin ya. Kamu pernah isi air biasa? 👇\n\n#hondacb150r #cb150r #radiatormotor #perawatanmotor #tipsmotor #shorts",
+ "refs": "kumparanOTO (narasumber AHM), Otomotifnet",
+ "hero_prompt": "Modern naked sport motorcycle engine side with radiator visible, parked in a clean garage, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Air radiator CB150R kurang, terus diisi air keran aja. Aman nggak?",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "RADIATOR",
+      "ISI AIR BIASA?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "AMAN?",
+     "color": "yellow",
+     "icon": "drop"
+    }
+   ]
+  },
+  {
+   "id": "radiator",
+   "vo": "CB150R itu udah pakai pendingin cairan. Jadi radiatornya wajib diperhatiin.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "close-up of a motorcycle radiator core with fins, side view, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "RADIATOR",
+      "sub": "PENDINGIN CAIRAN",
+      "color": "blue",
+      "icon": "drop"
+     },
+     "title": [
+      "PENDINGIN",
+      "CAIRAN"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "darurat",
+   "vo": "Kata instruktur teknis Astra Honda Motor, air bersih boleh, tapi cuma buat darurat. Jangan dipakai terus.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "mythfact",
+     "myth": "Air biasa\naman selamanya",
+     "fact": "Cuma buat\ndarurat"
+    }
+   ]
+  },
+  {
+   "id": "kenapa",
+   "vo": "Soalnya cairan radiator khusus nggak ada mineralnya, jadi cegah karat. Titik didihnya juga lebih tinggi dari air biasa.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "COOLANT"
+     ],
+     "items": [
+      {
+       "text": "Tanpa mineral",
+       "mark": "v"
+      },
+      {
+       "text": "Cegah karat",
+       "mark": "v"
+      },
+      {
+       "text": "Titik didih\nlebih tinggi",
+       "mark": "v"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cek",
+   "vo": "Rutin cek tabung reservoir. Pastiin cairannya di atas batas minimal.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "small translucent coolant reservoir tank on a motorcycle with level marks, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "gauge",
+      "title": [
+       "CEK",
+       "RESERVOIR"
+      ],
+      "value": [
+       0.2,
+       0.7
+      ],
+      "gauge_text": "DI ATAS MIN",
+      "gauge_color": "green"
+     },
+     "title": [
+      "CEK RESERVOIR"
+     ],
+     "color": "yellow",
+     "pill": "DI ATAS BATAS MIN"
+    }
+   ]
+  },
+  {
+   "id": "habis",
+   "vo": "Kalau sampai habis, mesin cepat panas, tenaga turun, dan piston bisa macet. Ujung-ujungnya turun mesin.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "gauge",
+     "title": [
+      "MESIN",
+      "OVERHEAT"
+     ],
+     "value": [
+      0.4,
+      0.97
+     ],
+     "gauge_text": "PANAS!",
+     "gauge_color": "red",
+     "icon": "warn"
+    }
+   ]
+  },
+  {
+   "id": "ganti",
+   "vo": "Jadi kalau tadi terpaksa pakai air, segera ganti cairan radiator di bengkel.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "mechanic pouring green coolant into a motorcycle radiator with a funnel, workshop, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "title": [
+       "GANTI",
+       "DI BENGKEL"
+      ],
+      "items": [
+       {
+        "icon": "garage",
+        "x": 540,
+        "y": 1050,
+        "size": 170
+       }
+      ]
+     },
+     "title": [
+      "SEGERA",
+      "GANTI COOLANT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Pernah isi radiator pakai air biasa? Komen, dan follow buat tips CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "kumparanOTO, Otomotifnet",
+     "title": [
+      "PERNAH ISI",
+      "AIR BIASA?"
+     ],
+     "badge": "TIPS CB150R",
+     "next": "Besok: spion cuma satu bisa ditilang"
+    }
+   ]
+  }
+ ]
+}

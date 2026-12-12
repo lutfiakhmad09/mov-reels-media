@@ -1,0 +1,175 @@
+{
+ "date": "2026-12-18",
+ "no": "26",
+ "tag": "#AturanJalan",
+ "post_time": "11:45",
+ "thumb_title": [
+  "SPION CUMA 1?",
+  "BISA DITILANG"
+ ],
+ "yt_title": "Spion Motor Cuma Satu, Bisa Ditilang? Ini Aturan dan Dendanya #shorts",
+ "caption": "Motor wajib pakai spion kiri dan kanan. Kalau cuma satu atau dicopot, dianggap nggak memenuhi persyaratan teknis dan laik jalan, dengan sanksi Pasal 285 UU 22/2009: kurungan paling lama 1 bulan atau denda paling banyak Rp250 ribu. Lebih penting lagi, spion itu buat keselamatan. Spion motormu lengkap? 👇\n\n#spionmotor #aturanlalulintas #tilang #safetyriding #motorindonesia #shorts",
+ "refs": "detikOto",
+ "hero_prompt": "Close-up of a motorcycle side mirror reflecting a busy road behind, daylight, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Spion motor cuma dipasang satu, biar keren. Padahal bisa ditilang.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "SPION CUMA 1?",
+      "BISA DITILANG"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "hero_alert",
+     "text": "TILANG!",
+     "icon": "warn"
+    }
+   ]
+  },
+  {
+   "id": "wajib",
+   "vo": "Aturannya, spion motor wajib terpasang kiri dan kanan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "motorcycle handlebar with two side mirrors, rear view from rider position, road ahead, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "checklist",
+      "title": [
+       "WAJIB"
+      ],
+      "items": [
+       {
+        "text": "Spion kiri",
+        "mark": "v"
+       },
+       {
+        "text": "Spion kanan",
+        "mark": "v"
+       }
+      ]
+     },
+     "title": [
+      "KIRI & KANAN"
+     ],
+     "color": "yellow",
+     "pill": "WAJIB"
+    }
+   ]
+  },
+  {
+   "id": "pasal",
+   "vo": "Kalau cuma satu atau dicopot, dianggap nggak memenuhi syarat teknis dan laik jalan. Kena pasal dua ratus delapan puluh lima, Undang-Undang dua puluh dua tahun dua ribu sembilan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "PASAL 285",
+     "sub": "UU 22/2009",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "denda",
+   "vo": "Sanksinya kurungan paling lama satu bulan, atau denda paling banyak dua ratus lima puluh ribu rupiah.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "RP250 RIBU",
+     "sub": "ATAU KURUNGAN 1 BULAN",
+     "color": "red",
+     "icon": "warn"
+    }
+   ]
+  },
+  {
+   "id": "safety",
+   "vo": "Tapi yang lebih penting, spion itu mata kedua kamu. Mau belok, pindah jalur, atau berhenti, cek dulu belakang.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "motorcycle side mirror showing a car approaching from behind on a wet road, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "title": [
+       "MATA",
+       "KEDUA"
+      ],
+      "items": [
+       {
+        "icon": "check",
+        "x": 540,
+        "y": 1050,
+        "size": 160
+       }
+      ]
+     },
+     "title": [
+      "SPION =",
+      "MATA KEDUA"
+     ],
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "id": "cek",
+   "vo": "Apalagi musim libur gini, jalanan lagi ramai. Pastiin dua spion terpasang dan diatur posisinya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "busy holiday traffic with many motorcycles on an Indonesian road, rear view, daytime, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "JALAN RAMAI",
+      "sub": "CEK SPION DULU",
+      "color": "orange"
+     },
+     "title": [
+      "LIBURAN",
+      "JALAN RAMAI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Spion motor kamu lengkap dua? Komen, dan follow buat info aturan jalan lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "detikOto",
+     "title": [
+      "SPION KAMU",
+      "LENGKAP?"
+     ],
+     "badge": "ATURAN JALAN",
+     "next": "Nanti sore: hari ini puncak mudik Nataru"
+    }
+   ]
+  }
+ ]
+}

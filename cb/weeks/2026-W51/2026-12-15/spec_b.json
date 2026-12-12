@@ -1,0 +1,208 @@
+{
+ "date": "2026-12-15",
+ "no": "23B",
+ "tag": "#SejarahCB",
+ "post_time": "18:00",
+ "thumb_title": [
+  "CB100 K3 & K5",
+  "BEDANYA APA?"
+ ],
+ "yt_title": "Honda CB100 Gelatik, K3, Sampai K5: Ini Ciri yang Bikin Beda #shorts",
+ "caption": "Lanjutan seri beda generasi CB100. Menurut catatan OLX News, Gelatik dikenal dari striping tangki dan cover shock krom, K3 mengubah head silinder dan logo tangki, sedangkan K5 sebagai generasi terakhir punya tangki lebih besar dan behel belakang bentuk U. CB100 kamu versi apa? 👇\n\n#hondacb100 #cb100 #motorklasik #motorjadul #sejarahmotor #shorts",
+ "refs": "OLX News",
+ "hero_prompt": "Classic 1970s small motorcycle with chrome details parked in front of an old house, warm afternoon light, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Kemarin kita udah bahas CB100 K0 sampai K2. Sekarang lanjut, generasi berikutnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "CB100 K3",
+      "SAMPAI K5"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "PART 2",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "gelatik",
+   "vo": "Ada yang namanya CB Gelatik. Cirinya, striping di tangki dan cover shock belakang berlapis krom.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "close-up of a vintage motorcycle fuel tank with painted pinstripe lines and chrome, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "GELATIK",
+      "sub": "STRIPING TANGKI",
+      "color": "orange"
+     },
+     "title": [
+      "CB GELATIK"
+     ],
+     "color": "orange",
+     "pill": "STRIPING TANGKI"
+    },
+    {
+     "at": 0.55,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "chrome covered rear shock absorber of a classic motorcycle, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "checklist",
+      "title": [
+       "CIRI GELATIK"
+      ],
+      "items": [
+       {
+        "text": "Striping tangki",
+        "mark": "v"
+       },
+       {
+        "text": "Cover shock krom",
+        "mark": "v"
+       }
+      ]
+     },
+     "label": "COVER SHOCK KROM"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "vo": "Lalu K3. Di generasi ini head silindernya diubah, dan logo di tangkinya juga ganti.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "CB100 K3"
+     ],
+     "items": [
+      {
+       "text": "Head silinder\ndiubah",
+       "mark": "1"
+      },
+      {
+       "text": "Logo tangki\nganti",
+       "mark": "2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "vo": "Terus K5, yang disebut generasi terakhir. Tangkinya lebih besar, dan behel belakangnya bentuk U.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "rear grab rail of a classic motorcycle seat shaped like a U, chrome, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "checklist",
+      "title": [
+       "CB100 K5"
+      ],
+      "items": [
+       {
+        "text": "Tangki lebih\nbesar",
+        "mark": "1"
+       },
+       {
+        "text": "Behel bentuk U",
+        "mark": "2"
+       }
+      ]
+     },
+     "title": [
+      "CB100 K5"
+     ],
+     "color": "yellow",
+     "pill": "BEHEL BENTUK U"
+    }
+   ]
+  },
+  {
+   "id": "mesin",
+   "vo": "Mesinnya sendiri tetap sama, sembilan puluh sembilan cc, satu silinder, OHC. Bedanya ada di detail bodi.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "MESIN SAMA",
+     "sub": "BEDANYA DI DETAIL BODI",
+     "color": "green",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "id": "restorasi",
+   "vo": "Jadi kalau mau restorasi, cek dulu generasinya, biar part yang dicari nggak salah.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "restoration workshop with a classic motorcycle frame on a stand and parts laid out, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "title": [
+       "CEK DULU",
+       "GENERASINYA"
+      ],
+      "items": [
+       {
+        "icon": "wrench",
+        "x": 540,
+        "y": 1050,
+        "size": 170
+       }
+      ]
+     },
+     "title": [
+      "MAU RESTORASI?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "CB100 kamu versi apa? Komen, dan follow buat seri sejarah CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "OLX News",
+     "title": [
+      "CB100 KAMU",
+      "VERSI APA?"
+     ],
+     "badge": "SEJARAH CB",
+     "next": "Besok: motor lawas wajib oli kental?"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+{
+ "date": "2026-12-16",
+ "no": "24B",
+ "tag": "#RawatCB",
+ "post_time": "18:00",
+ "thumb_title": [
+  "BUNYI TEK-TEK",
+  "DI MESIN CB?"
+ ],
+ "yt_title": "Mesin CB Bunyi Tek-Tek? Waspadai Rantai Keteng Kendur Sebelum Mesin Jebol #shorts",
+ "caption": "Rantai keteng kendur biasanya ketahuan dari bunyi tek-tek di area blok sampai head silinder, paling jelas saat mesin dingin dan stasioner. Kalau dibiarkan, rantai bisa loncat dari gigi sentrik dan klep bisa bentrok sama piston. Segera cek ke bengkel. Pernah ngalamin? 👇\n\n#hondacb #rantaiketeng #perawatanmotor #motorlawas #tipsmotor #shorts",
+ "refs": "GridOto",
+ "hero_prompt": "Classic motorcycle engine close-up in a dim garage, mechanic's hand near the cylinder head, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Mesin CB kamu bunyi tek-tek tek-tek? Hati-hati, bisa jadi rantai keteng kendur.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "BUNYI TEK-TEK",
+      "DI MESIN?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "hero_alert",
+     "text": "AWAS!",
+     "icon": "soundwave"
+    }
+   ]
+  },
+  {
+   "id": "cek",
+   "vo": "Cara ceknya gampang. Pas mesin masih dingin, nyalain dan biarin stasioner. Dengerin dari blok sampai kepala silinder.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "classic motorcycle idling in a quiet garage in the morning, engine close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "title": [
+       "CEK PAS",
+       "MESIN DINGIN"
+      ],
+      "items": [
+       {
+        "icon": "soundwave",
+        "x": 540,
+        "y": 1050,
+        "size": 170
+       }
+      ]
+     },
+     "title": [
+      "CEK PAS",
+      "MESIN DINGIN"
+     ],
+     "color": "yellow",
+     "pill": "STASIONER"
+    }
+   ]
+  },
+  {
+   "id": "makin",
+   "vo": "Kalau dibiarin, bunyinya makin keras dan mesin kerasa kasar.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "MAKIN KERAS",
+     "sub": "MESIN JADI KASAR",
+     "color": "orange",
+     "icon": "soundwave",
+     "shake": true
+    }
+   ]
+  },
+  {
+   "id": "bahaya",
+   "vo": "Bahayanya, rantai bisa loncat dari gigi sentrik. Klep berhenti gerak, terus bisa bentrok sama piston. Mesin jebol.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "chain",
+     "title": [
+      "RANTAI",
+      "LONCAT"
+     ],
+     "slack": [
+      0.2,
+      1.0
+     ],
+     "pill": "KLEP VS PISTON"
+    },
+    {
+     "at": 0.55,
+     "scene": "piston",
+     "title": [
+      "MESIN",
+      "BISA JEBOL"
+     ],
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "id": "sebab",
+   "vo": "Salah satu penyebabnya, gaya bawa motor yang suka gas dan rem mendadak.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "motorcycle rider's hand on the throttle grip on a city road, motion blur background, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "GAS-REM",
+      "sub": "MENDADAK",
+      "color": "red",
+      "icon": "warn"
+     },
+     "title": [
+      "GAS & REM",
+      "MENDADAK"
+     ],
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "id": "bengkel",
+   "vo": "Begitu ada bunyi tek-tek, jangan ditunda. Bawa ke bengkel, biar dicek rantai keteng sama tensionernya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "mechanic with open motorcycle engine cover inspecting timing chain area, workshop, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "checklist",
+      "title": [
+       "KE BENGKEL"
+      ],
+      "items": [
+       {
+        "text": "Rantai keteng",
+        "mark": "v"
+       },
+       {
+        "text": "Tensioner",
+        "mark": "v"
+       }
+      ]
+     },
+     "title": [
+      "SEGERA",
+      "KE BENGKEL"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Pernah ngalamin bunyi tek-tek di CB? Komen, dan follow buat tips CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "GridOto",
+     "title": [
+      "PERNAH",
+      "NGALAMIN?"
+     ],
+     "badge": "TIPS CB",
+     "next": "Besok: kabel gas seret, jangan pakai gemuk"
+    }
+   ]
+  }
+ ]
+}

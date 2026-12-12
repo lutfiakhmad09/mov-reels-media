@@ -1,0 +1,177 @@
+{
+ "date": "2026-12-20",
+ "no": "28",
+ "tag": "#SafetyRiding",
+ "post_time": "11:45",
+ "thumb_title": [
+  "TALI HELM",
+  "NGGAK DIKLIK?"
+ ],
+ "yt_title": "Pakai Helm Tapi Tali Dagu Nggak Diklik, Sama Aja Bohong? #shorts",
+ "caption": "Helm yang talinya nggak diikat bisa lepas saat jatuh, jadi kepala nggak terlindungi waktu membentur aspal. Instruktur keselamatan berkendara mengingatkan, helm memang nggak menjamin selamat, tapi mereduksi potensi cedera kepala. Klik talinya, termasuk buat pembonceng. Kamu suka lupa klik? 👇\n\n#helm #safetyriding #helmsni #pengendaramotor #tipsmotor #shorts",
+ "refs": "detikOto",
+ "hero_prompt": "Rider's hands fastening the chin strap buckle of a motorcycle helmet, close-up, face not visible, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Udah pakai helm, tapi talinya nggak diklik. Sama aja bohong.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "TALI HELM",
+      "NGGAK DIKLIK?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "hero_alert",
+     "text": "BAHAYA!",
+     "icon": "warn"
+    }
+   ]
+  },
+  {
+   "id": "lepas",
+   "vo": "Helm yang talinya nggak diikat bisa lepas pas kamu jatuh.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "motorcycle helmet lying on asphalt road with unfastened chin strap, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "HELM LEPAS",
+      "sub": "PAS JATUH",
+      "color": "red",
+      "icon": "cross"
+     },
+     "title": [
+      "HELM BISA",
+      "LEPAS"
+     ],
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "id": "benturan",
+   "vo": "Akhirnya kepala nggak terlindungi, padahal benturan ke aspal itu yang paling bahaya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "KEPALA",
+     "sub": "KENA ASPAL",
+     "color": "red",
+     "icon": "warn",
+     "shake": true
+    }
+   ]
+  },
+  {
+   "id": "kata",
+   "vo": "Kata instruktur keselamatan berkendara, helm memang nggak menjamin selamat. Tapi bisa mengurangi potensi cedera kepala.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "mythfact",
+     "myth": "Helm nggak diikat\nyang penting dipakai",
+     "fact": "Diklik, biar\ncedera berkurang"
+    }
+   ]
+  },
+  {
+   "id": "klik",
+   "vo": "Jadi biasain klik tali dagu tiap naik motor. Pastiin pas, nggak longgar.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "close-up of a helmet chin strap buckle being clicked shut under the chin, face not visible, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "checklist",
+      "title": [
+       "SEBELUM JALAN"
+      ],
+      "items": [
+       {
+        "text": "Klik tali dagu",
+        "mark": "v"
+       },
+       {
+        "text": "Pas, nggak longgar",
+        "mark": "v"
+       }
+      ]
+     },
+     "title": [
+      "KLIK!"
+     ],
+     "color": "green",
+     "pill": "PAS, NGGAK LONGGAR",
+     "pill_color": "green"
+    }
+   ]
+  },
+  {
+   "id": "bonceng",
+   "vo": "Pembonceng juga sama. Mau jarak dekat atau mudik jauh, helmnya wajib diikat.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "rider and passenger on a motorcycle both wearing helmets, rear view, city street, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "title": [
+       "PEMBONCENG",
+       "JUGA"
+      ],
+      "items": [
+       {
+        "icon": "check",
+        "x": 540,
+        "y": 1050,
+        "size": 160
+       }
+      ]
+     },
+     "title": [
+      "PEMBONCENG",
+      "JUGA WAJIB"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Jujur, kamu suka lupa klik tali helm? Komen, dan follow buat tips safety riding.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "detikOto",
+     "title": [
+      "SUKA LUPA",
+      "KLIK?"
+     ],
+     "badge": "SAFETY RIDING",
+     "next": "Nanti sore: minyak rem pekat, rem bisa blong"
+    }
+   ]
+  }
+ ]
+}

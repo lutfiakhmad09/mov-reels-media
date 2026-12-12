@@ -1,0 +1,192 @@
+{
+ "date": "2026-12-19",
+ "no": "27B",
+ "tag": "#MusimHujan",
+ "post_time": "18:00",
+ "thumb_title": [
+  "TANGKI CB150R",
+  "KEMASUKAN AIR"
+ ],
+ "yt_title": "Honda CB150R Brebet Pas Musim Hujan? Cek Tangki, Bisa Kemasukan Air #shorts",
+ "caption": "Pemilik CB150R 2014 cerita ke Otomotifnet: tarikan brebet, kadang normal lagi. Ternyata ada air di tangki. Air bisa ikut tersedot fuel pump sampai motor mogok, dan kalau mengendap tangki bisa keropos. Solusinya dikuras di bengkel. Musim hujan gini, kamu pernah ngalamin? 👇\n\n#hondacb150r #cb150r #musimhujan #perawatanmotor #tipsmotor #shorts",
+ "refs": "Otomotifnet",
+ "hero_prompt": "Rain drops on the fuel tank of a modern naked sport motorcycle parked outdoors, moody light, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "CB150R kamu brebet pas musim hujan, kadang normal lagi? Coba cek tangkinya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "CB150R",
+      "BREBET?"
+     ],
+     "rain": true,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "CEK TANGKI!",
+     "color": "yellow",
+     "icon": "drop",
+     "rain": true
+    }
+   ]
+  },
+  {
+   "id": "cerita",
+   "vo": "Ada pemilik CB150R tahun dua ribu empat belas yang ngalamin ini. Tarikan brebet, kadang lancar lagi.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "motorcycle rider on a wet city road in the rain, rear view, evening lights, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "gauge",
+      "title": [
+       "TARIKAN",
+       "BREBET"
+      ],
+      "value": [
+       0.6,
+       0.3
+      ],
+      "gauge_text": "BREBET",
+      "gauge_color": "orange"
+     },
+     "title": [
+      "TARIKAN",
+      "BREBET"
+     ],
+     "color": "orange",
+     "rain": true
+    }
+   ]
+  },
+  {
+   "id": "air",
+   "vo": "Pas dicek, ternyata ada air di dalam tangki.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "ADA AIR!",
+     "sub": "DI DALAM TANGKI",
+     "color": "blue",
+     "icon": "drop",
+     "rain": true
+    }
+   ]
+  },
+  {
+   "id": "bahaya",
+   "vo": "Air bisa ikut kesedot pompa bensin, terus motor mogok. Kalau ngendap lama, tangki bisa keropos.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "BAHAYANYA"
+     ],
+     "items": [
+      {
+       "text": "Kesedot fuel pump",
+       "mark": "x"
+      },
+      {
+       "text": "Motor mogok",
+       "mark": "x"
+      },
+      {
+       "text": "Tangki keropos",
+       "mark": "x"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kuras",
+   "vo": "Solusinya, tangki dikuras di bengkel. Jangan bongkar sendiri kalau nggak paham sistem bensin injeksi.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "mechanic draining fuel from a motorcycle tank into a clear container in a workshop, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "title": [
+       "KURAS",
+       "DI BENGKEL"
+      ],
+      "items": [
+       {
+        "icon": "garage",
+        "x": 540,
+        "y": 1050,
+        "size": 170
+       }
+      ]
+     },
+     "title": [
+      "KURAS",
+      "DI BENGKEL"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "cegah",
+   "vo": "Biar aman, pastiin tutup tangki rapat, apalagi pas parkir di luar atau habis dicuci.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "close-up of a motorcycle fuel cap with water droplets after rain, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "TUTUP RAPAT",
+      "sub": "PAS HUJAN & CUCI",
+      "color": "green",
+      "icon": "check"
+     },
+     "title": [
+      "TUTUP TANGKI",
+      "RAPAT"
+     ],
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Musim hujan gini, motormu pernah brebet? Komen, dan follow buat tips musim hujan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "Otomotifnet",
+     "title": [
+      "PERNAH",
+      "BREBET?"
+     ],
+     "badge": "MUSIM HUJAN",
+     "next": "Besok: tali helm nggak diklik"
+    }
+   ]
+  }
+ ]
+}

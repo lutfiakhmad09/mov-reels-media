@@ -1,0 +1,189 @@
+{
+ "date": "2026-12-17",
+ "no": "25",
+ "tag": "#RawatCB",
+ "post_time": "11:45",
+ "thumb_title": [
+  "GAS CB SERET?",
+  "JANGAN DIGEMUK"
+ ],
+ "yt_title": "Kabel Gas Motor CB Seret? Jangan Dilumasi Gemuk, Begini Cara yang Benar #shorts",
+ "caption": "Kabel gas yang seret biasanya karena kotoran numpuk di dalamnya. Bersihkan pakai solar sambil kabel ditarik-ulur, lalu lumasi sedikit oli baru. Hindari gemuk karena lengket dan narik debu, juga hindari oli bekas. Kalau kawatnya sudah berserabut, ganti baru di bengkel. Gas CB kamu enteng nggak? 👇\n\n#hondacb #kabelgas #perawatanmotor #motorlawas #tipsmotor #shorts",
+ "refs": "GridOto, Otomotifnet",
+ "hero_prompt": "Close-up of a motorcycle throttle grip and cable on a classic handlebar, garage light, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Gas CB kamu berat dan seret? Jangan langsung dikasih gemuk.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "GAS SERET?",
+      "JANGAN DIGEMUK"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "JANGAN GEMUK!",
+     "color": "red",
+     "icon": "cross"
+    }
+   ]
+  },
+  {
+   "id": "sebab",
+   "vo": "Biasanya gara-gara kotoran dan debu numpuk di dalam selongsong kabel.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "dirty motorcycle control cable housing end close-up with grime, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "KOTORAN",
+      "sub": "NUMPUK DI DALAM",
+      "color": "orange"
+     },
+     "title": [
+      "KOTORAN",
+      "NUMPUK"
+     ],
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "bahaya",
+   "vo": "Kalau dibiarin, kabel cepat aus dan bisa putus mendadak. Gas yang macet itu bahaya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero_alert",
+     "text": "BISA PUTUS!",
+     "icon": "warn"
+    }
+   ]
+  },
+  {
+   "id": "solar",
+   "vo": "Cara bersihinnya, masukin solar ke ujung kabel sambil kabelnya ditarik-ulur, sampai kotorannya keluar.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "mechanic hands cleaning a detached motorcycle cable with a small funnel over a tray, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "checklist",
+      "title": [
+       "BERSIHKAN"
+      ],
+      "items": [
+       {
+        "text": "Masukin solar",
+        "mark": "1"
+       },
+       {
+        "text": "Tarik-ulur kabel",
+        "mark": "2"
+       }
+      ]
+     },
+     "title": [
+      "BERSIHKAN",
+      "PAKAI SOLAR"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "lumas",
+   "vo": "Udah lancar, kasih sedikit oli baru. Jangan gemuk, karena lengket dan narik debu. Jangan juga oli bekas.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "PELUMASNYA"
+     ],
+     "items": [
+      {
+       "text": "Oli baru sedikit",
+       "mark": "v"
+      },
+      {
+       "text": "Gemuk",
+       "mark": "x"
+      },
+      {
+       "text": "Oli bekas",
+       "mark": "x"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ganti",
+   "vo": "Kalau kawatnya udah berserabut atau gas nggak balik sendiri, ganti kabel baru. Nggak yakin, serahin ke bengkel.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "frayed steel motorcycle cable wire strands close-up macro, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "title": [
+       "GANTI BARU"
+      ],
+      "items": [
+       {
+        "icon": "garage",
+        "x": 540,
+        "y": 1050,
+        "size": 170
+       }
+      ]
+     },
+     "title": [
+      "BERSERABUT?",
+      "GANTI BARU"
+     ],
+     "color": "red",
+     "pill": "KE BENGKEL"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Gas CB kamu enteng apa berat? Komen, dan follow buat tips CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "GridOto, Otomotifnet",
+     "title": [
+      "GAS KAMU",
+      "ENTENG?"
+     ],
+     "badge": "TIPS CB",
+     "next": "Nanti sore: radiator CB150R diisi air biasa?"
+    }
+   ]
+  }
+ ]
+}

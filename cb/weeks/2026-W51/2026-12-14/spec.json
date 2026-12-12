@@ -1,0 +1,188 @@
+{
+ "date": "2026-12-14",
+ "no": "22",
+ "tag": "#TipsMotor",
+ "post_time": "11:45",
+ "thumb_title": [
+  "BUSI CB-MU",
+  "WARNANYA APA?"
+ ],
+ "yt_title": "Warna Busi Motor CB Karbu Bisa Bocorin Kondisi Mesin, Ini Cara Bacanya #shorts",
+ "caption": "Di motor karburator kayak CB lawas, warna ujung busi bisa jadi petunjuk hasil pembakaran: cokelat kemerahan berarti oke, hitam berarti campuran nggak seimbang, putih berarti kebanyakan udara. Tapi trik ini nggak berlaku buat motor injeksi. Busi CB kamu warnanya apa? 👇\n\n#hondacb #busimotor #motorkarbu #tipsmotor #perawatanmotor #shorts",
+ "refs": "Otomotifnet (narasumber AHTC Astra Honda Motor)",
+ "hero_prompt": "Close-up of a used motorcycle spark plug held by a mechanic's gloved fingers above a classic motorcycle engine, workshop light, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Mesin CB kamu sehat apa nggak, bisa dibaca dari warna busi.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "BACA MESIN",
+      "DARI BUSI"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "WARNA BUSI?",
+     "color": "yellow",
+     "icon": "wrench"
+    }
+   ]
+  },
+  {
+   "id": "cabut",
+   "vo": "Cabut busi pas mesin udah dingin, pakai kunci busi. Lihat ujung elektrodenya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "mechanic hands removing a spark plug from a classic single cylinder motorcycle engine with a spark plug wrench, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "plug",
+      "title": [
+       "CABUT",
+       "PAS DINGIN"
+      ]
+     },
+     "title": [
+      "CABUT PAS",
+      "MESIN DINGIN"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "cokelat",
+   "vo": "Kalau warnanya cokelat kemerahan, kayak merah bata, berarti pembakaran udah pas.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "macro shot of a spark plug tip with light reddish brown deposits on the electrode, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "plug",
+      "title": [
+       "COKELAT",
+       "= PAS"
+      ],
+      "big": "OKE",
+      "big_color": "green"
+     },
+     "title": [
+      "COKELAT BATA"
+     ],
+     "color": "green",
+     "pill": "PEMBAKARAN PAS",
+     "pill_color": "green"
+    }
+   ]
+  },
+  {
+   "id": "hitam",
+   "vo": "Kalau hitam, campuran bensin dan udaranya nggak seimbang. Biasanya kebanyakan bensin, alias boros.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "macro shot of a sooty black carbon fouled spark plug tip on a workbench, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "plug",
+      "title": [
+       "HITAM"
+      ],
+      "big": "BOROS",
+      "big_color": "red"
+     },
+     "title": [
+      "HITAM"
+     ],
+     "color": "red",
+     "pill": "CAMPURAN BOROS",
+     "pill_color": "red"
+    }
+   ]
+  },
+  {
+   "id": "putih",
+   "vo": "Kalau putih, udaranya kebanyakan dibanding bensin. Campurannya terlalu kering.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "plug",
+     "title": [
+      "PUTIH"
+     ],
+     "big": "KERING",
+     "big_color": "blue"
+    }
+   ]
+  },
+  {
+   "id": "injeksi",
+   "vo": "Tapi ingat, cara ini cuma buat motor karbu. Motor injeksi diatur ECM dan sensor O2, jadi busi putih itu wajar.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "mythfact",
+     "myth": "Semua busi putih\n= mesin bermasalah",
+     "fact": "Di motor injeksi\nputih itu wajar"
+    }
+   ]
+  },
+  {
+   "id": "bengkel",
+   "vo": "Kalau warnanya aneh terus, jangan asal puter setelan karbu. Bawa ke bengkel buat dicek.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "icons",
+     "title": [
+      "RAGU?",
+      "KE BENGKEL"
+     ],
+     "items": [
+      {
+       "icon": "garage",
+       "x": 540,
+       "y": 1050,
+       "size": 170
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Busi CB kamu warnanya apa? Komen ya, dan follow buat tips CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "Otomotifnet",
+     "title": [
+      "BUSI KAMU",
+      "WARNA APA?"
+     ],
+     "badge": "TIPS CB",
+     "next": "Nanti sore: kenapa CB pakai rantai keteng"
+    }
+   ]
+  }
+ ]
+}
