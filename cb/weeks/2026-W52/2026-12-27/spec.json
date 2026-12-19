@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-27",
+ "no": "35",
+ "tag": "#TipsCB",
+ "post_time": "11:45",
+ "thumb_title": [
+  "BELI CB BEKAS?",
+  "CEK INI DULU"
+ ],
+ "yt_title": "Mau Beli Honda CB Bekas? Cek Nomor Rangka dan Mesin Dulu Biar Nggak Ketipu #shorts",
+ "caption": "Sebelum beli CB bekas, cocokkan nomor rangka dan nomor mesin dengan STNK dan BPKB, periksa fisiknya pakai senter (waspadai bekas las, goresan, atau kikisan), dan pastikan dokumen lengkap. Ada yang janggal? Cek lewat Samsat online. Kamu pernah hampir ketipu beli motor bekas? 👇\n\n#hondacb #motorbekas #cb100 #tipsmotor #belimotor #shorts",
+ "refs": "GridOto (via Kompas.com)",
+ "hero_prompt": "Close-up of a flashlight beam illuminating a stamped frame number on an old motorcycle frame, garage, dramatic light, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Mau beli CB bekas? Cek nomor rangka dan mesinnya dulu, jangan sampai dapat unit bermasalah.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "BELI CB",
+      "BEKAS?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "scene": "bigtext",
+     "text": "CEK DULU!",
+     "color": "yellow",
+     "icon": "warn",
+     "at": 0.55
+    }
+   ]
+  },
+  {
+   "id": "cocok",
+   "vo": "Pertama, cocokin nomor rangka dan nomor mesin dengan yang tertulis di STNK dan BPKB.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "vehicle registration documents on a table next to a motorcycle key, close-up, no readable text, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "checklist",
+      "title": [
+       "COCOKIN"
+      ],
+      "items": [
+       {
+        "text": "Nomor rangka",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Nomor mesin",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "STNK & BPKB",
+        "mark": "v",
+        "color": "green"
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "COCOKIN",
+      "SURAT"
+     ],
+     "color": "yellow",
+     "pill": "STNK & BPKB"
+    }
+   ]
+  },
+  {
+   "id": "senter",
+   "vo": "Kedua, periksa fisiknya pakai senter. Jangan cuma lihat bentuk angkanya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "flashlight shining on stamped numbers on a motorcycle engine crankcase, macro close-up, numbers blurred, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "PAKAI SENTER",
+      "sub": "CEK FISIK NOMOR",
+      "color": "yellow",
+      "at": 0
+     },
+     "title": [
+      "PAKAI SENTER"
+     ],
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "id": "waspada",
+   "vo": "Waspadai permukaan yang nggak rata, bekas las, goresan aneh, atau tanda dikikis.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "WASPADA"
+     ],
+     "items": [
+      {
+       "text": "Permukaan nggak rata",
+       "mark": "x",
+       "color": "red"
+      },
+      {
+       "text": "Bekas las",
+       "mark": "x",
+       "color": "red"
+      },
+      {
+       "text": "Goresan / kikisan",
+       "mark": "x",
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dokumen",
+   "vo": "Ketiga, pastikan dokumennya lengkap dan nggak janggal.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "hands flipping through vehicle ownership documents on a desk, shallow focus, no readable text, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "LENGKAP?",
+      "sub": "CEK DOKUMEN",
+      "color": "orange",
+      "at": 0
+     },
+     "title": [
+      "DOKUMEN",
+      "LENGKAP"
+     ],
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "id": "janggal",
+   "vo": "Kalau ada yang mencurigakan, cek riwayatnya lewat layanan Samsat online atau aplikasi resmi, dan konsultasi ke pihak berwajib atau mekanik terpercaya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero_alert",
+     "text": "MENCURIGAKAN?",
+     "icon": "warn"
+    },
+    {
+     "at": 0.45,
+     "scene": "checklist",
+     "title": [
+      "LANGKAH"
+     ],
+     "items": [
+      {
+       "text": "Samsat online",
+       "mark": "1"
+      },
+      {
+       "text": "Pihak berwajib",
+       "mark": "2"
+      },
+      {
+       "text": "Mekanik terpercaya",
+       "mark": "3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu pernah hampir ketipu beli motor bekas? Komen, dan follow buat tips CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "GridOto",
+     "title": [
+      "PERNAH",
+      "HAMPIR KETIPU?"
+     ],
+     "badge": "TIPS CB",
+     "next": "Nanti sore: kenapa marka jalan licin pas hujan"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "date": "2026-12-24",
+ "no": "32",
+ "tag": "#RawatCB",
+ "post_time": "11:45",
+ "thumb_title": [
+  "KARBU CB",
+  "NETES BENSIN?"
+ ],
+ "yt_title": "Karburator CB Netes Bensin? Itu Namanya Karbu Banjir, Ini Penyebabnya #shorts",
+ "caption": "Karburator banjir artinya bensin di mangkuk karbu kebanyakan sampai menetes atau merembes. Penyebabnya bisa jarum pelampung rusak, seal karbu yang sudah aus, atau karbu KW. Bensin menetes di dekat mesin panas itu berbahaya, jadi segera ke bengkel. Karbu CB kamu pernah banjir? 👇\n\n#hondacb #karburator #motorkarbu #rawatmotor #tipsmotor #shorts",
+ "refs": "GridOto",
+ "hero_prompt": "Close-up of a classic motorcycle carburetor with a drop of fuel dripping from its bottom, garage light, dramatic, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Karbu CB netes bensin? Itu namanya karburator banjir.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "KARBU",
+      "NETES BENSIN?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "scene": "bigtext",
+     "text": "KARBU BANJIR",
+     "color": "red",
+     "icon": "fuel",
+     "at": 0.55
+    }
+   ]
+  },
+  {
+   "id": "arti",
+   "vo": "Banjir di sini bukan kena air. Tapi bensin di mangkuk karbu kebanyakan, sampai menetes atau merembes.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "close-up of fuel seeping from the float bowl of a motorcycle carburetor, wet metal surface, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "icons",
+      "title": [
+       "BENSIN",
+       "KEBANYAKAN"
+      ],
+      "items": [
+       {
+        "icon": "fuel",
+        "x": 540,
+        "y": 1050,
+        "size": 160
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "BENSIN",
+      "KEBANYAKAN"
+     ],
+     "color": "yellow",
+     "pill": "BUKAN KENA AIR"
+    }
+   ]
+  },
+  {
+   "id": "normal",
+   "vo": "Normalnya, karburator nggak boleh netes sama sekali.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "mythfact",
+     "myth": "Netes dikit\nitu wajar?",
+     "fact": "Karbu normal\nnggak netes"
+    }
+   ]
+  },
+  {
+   "id": "jarum",
+   "vo": "Penyebab pertama, jarum pelampung rusak. Motor bisa mendadak boros dan susah hidup.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "disassembled motorcycle carburetor float and needle valve on a clean workbench, macro close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "gauge",
+      "title": [
+       "JARUM",
+       "PELAMPUNG"
+      ],
+      "value": [
+       0.8,
+       0.2
+      ],
+      "gauge_text": "BOROS",
+      "gauge_color": "red",
+      "at": 0
+     },
+     "title": [
+      "JARUM",
+      "PELAMPUNG"
+     ],
+     "color": "orange",
+     "pill": "BOROS & SUSAH HIDUP"
+    }
+   ]
+  },
+  {
+   "id": "seal",
+   "vo": "Kedua, seal karbu yang udah tua dan aus. Ketiga, karburator KW yang kualitasnya di bawah ori.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "PENYEBAB LAIN"
+     ],
+     "items": [
+      {
+       "text": "Seal tua & aus",
+       "mark": "2"
+      },
+      {
+       "text": "Karbu KW",
+       "mark": "3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aman",
+   "vo": "Bensin netes di dekat mesin panas itu bahaya. Tutup kran bensin, terus bawa ke bengkel buat ganti part yang aus.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "hand turning the fuel tap valve under the tank of a classic motorcycle, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "hero_alert",
+      "text": "BAHAYA!",
+      "icon": "fuel",
+      "at": 0
+     },
+     "title": [
+      "TUTUP KRAN",
+      "BENSIN"
+     ],
+     "color": "red"
+    },
+    {
+     "at": 0.55,
+     "scene": "icons",
+     "title": [
+      "LANGSUNG",
+      "KE BENGKEL"
+     ],
+     "items": [
+      {
+       "icon": "garage",
+       "x": 540,
+       "y": 1050,
+       "size": 170
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Karbu CB kamu pernah banjir? Komen, dan follow buat tips CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "GridOto",
+     "title": [
+      "PERNAH",
+      "BANJIR?"
+     ],
+     "badge": "TIPS CB",
+     "next": "Nanti sore: puncak libur Nataru, wajib istirahat"
+    }
+   ]
+  }
+ ]
+}

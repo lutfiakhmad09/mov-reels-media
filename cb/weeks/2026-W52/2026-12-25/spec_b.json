@@ -1,0 +1,205 @@
+{
+ "date": "2026-12-25",
+ "no": "33B",
+ "tag": "#SejarahCB",
+ "post_time": "18:00",
+ "thumb_title": [
+  "GL100",
+  "KLONINGAN CB?"
+ ],
+ "yt_title": "Honda GL100 Lahir Buat Nemenin CB100, Sampai Disebut Kloningannya #shorts",
+ "caption": "Honda GL100 dan GL125 meluncur di Indonesia tahun 1979 untuk mendampingi CB100 K5. Tangki, mesin, dan panel indikatornya mirip CB, makanya disebut kloningan. Tahun 1982 GL100 dapat versi CDI menggantikan platina, dan terus diproduksi sampai 1990-an. Di rumahmu dulu ada GL atau CB? 👇\n\n#hondagl100 #hondacb100 #sejarahmotor #motorklasik #motorjadul #shorts",
+ "refs": "GridOto",
+ "hero_prompt": "Two classic 1970s Honda style naked motorcycles parked side by side on a quiet old town street, warm nostalgic light, film grain, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Honda GL seratus ternyata lahir buat nemenin CB seratus. Sampai disebut kloningannya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "GL100",
+      "KLONINGAN CB?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "scene": "bigtext",
+     "text": "KLONINGAN?",
+     "color": "yellow",
+     "sub": "GL100 vs CB100",
+     "at": 0.55
+    }
+   ]
+  },
+  {
+   "id": "lahir",
+   "vo": "Tahun seribu sembilan ratus tujuh puluh sembilan, Honda GL seratus dan GL seratus dua puluh lima meluncur di Indonesia, mendampingi CB seratus K lima.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "1979",
+     "sub": "GL100 & GL125 MELUNCUR",
+     "color": "orange"
+    },
+    {
+     "at": 0.5,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "classic 1970s motorcycle parked beside a vintage dealership building facade, nostalgic warm tones, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "CB100 K5",
+      "sub": "DIDAMPINGI GL",
+      "color": "yellow",
+      "at": 0
+     },
+     "title": [
+      "DAMPINGI",
+      "CB100 K5"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "tangki",
+   "vo": "GL seratus generasi pertama dianggap penerus CB seratus K lima. Bentuk tangkinya mirip.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "close-up of a vintage motorcycle fuel tank with classic paint and chrome knee pads, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "TANGKI",
+      "sub": "MIRIP CB100 K5",
+      "color": "yellow",
+      "at": 0
+     },
+     "title": [
+      "TANGKI MIRIP"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "mesin",
+   "vo": "Mesin dan panel indikatornya juga mirip CB seratus dan CB seratus dua puluh lima. Makanya banyak yang bilang kloningan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "close-up of a classic single cylinder motorcycle engine with polished cooling fins, side view, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "checklist",
+      "title": [
+       "MIRIP CB"
+      ],
+      "items": [
+       {
+        "text": "Tangki",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Mesin",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Panel indikator",
+        "mark": "v",
+        "color": "green"
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "MESIN MIRIP"
+     ],
+     "color": "orange",
+     "pill": "KLONINGAN CB?"
+    }
+   ]
+  },
+  {
+   "id": "iklan",
+   "vo": "Iklannya dulu juga unik, katanya bisa bikin darah muda bergejolak.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "DARAH MUDA",
+     "sub": "BERGEJOLAK",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "id": "cdi",
+   "vo": "Tahun delapan puluh dua, GL seratus dapat versi CDI, gantiin pengapian platina. Dan GL seratus terus diproduksi sampai tahun sembilan puluhan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "plug",
+     "title": [
+      "1982:",
+      "PAKAI CDI"
+     ],
+     "labels": [
+      {
+       "text": "PLATINA KE CDI",
+       "at": "koil"
+      }
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "classic motorcycle riding on a village road in the 1990s style, warm film look, rear view, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "1990-AN",
+      "sub": "MASIH DIPRODUKSI",
+      "color": "yellow",
+      "at": 0
+     },
+     "title": [
+      "SAMPAI",
+      "1990-AN"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Di rumah kamu dulu ada GL atau CB? Komen, dan follow buat sejarah CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "GridOto",
+     "title": [
+      "GL ATAU",
+      "CB?"
+     ],
+     "badge": "SEJARAH CB",
+     "next": "Besok: rem depan vs rem belakang"
+    }
+   ]
+  }
+ ]
+}

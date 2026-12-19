@@ -1,0 +1,198 @@
+{
+ "date": "2026-12-23",
+ "no": "31B",
+ "tag": "#SafetyRiding",
+ "post_time": "18:00",
+ "thumb_title": [
+  "ANAK DIBONCENG",
+  "DI DEPAN?"
+ ],
+ "yt_title": "Libur Bareng Keluarga, Anak Dibonceng di Depan Motor? Ini Bahayanya #shorts",
+ "caption": "Membonceng anak di depan membatasi gerak pengendara, anak bisa tak sengaja menekan klakson, sein, atau gas, dan berisiko terbentur saat mengerem. Anak sebaiknya duduk di belakang, kakinya sampai footstep, dan berpegangan erat. Kamu biasa bonceng anak di mana? 👇\n\n#boncenganak #safetyriding #liburnataru #motorkeluarga #tipsmotor #shorts",
+ "refs": "detikOto (UU 22/2009 Ps. 106 & 292)",
+ "hero_prompt": "Parent and child wearing helmets sitting safely on a parked motorcycle, child seated on the rear seat holding on, suburban street, soft daylight, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Libur bareng keluarga, anak dibonceng di depan? Ini bahayanya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "ANAK",
+      "DI DEPAN?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "scene": "hero_alert",
+     "text": "BAHAYA!",
+     "icon": "warn",
+     "at": 0.55
+    }
+   ]
+  },
+  {
+   "id": "gerak",
+   "vo": "Pertama, ruang gerak kamu buat ngendaliin motor jadi terbatas.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "cramped motorcycle handlebar area with a small child's legs in front of the rider, close-up, street background, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "TERBATAS",
+      "sub": "RUANG GERAK",
+      "color": "orange",
+      "at": 0
+     },
+     "title": [
+      "RUANG GERAK",
+      "TERBATAS"
+     ],
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "pencet",
+   "vo": "Kedua, anak bisa nggak sengaja pencet klakson, lampu sein, bahkan muter gas.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "small child's hand reaching for a motorcycle handlebar switch and throttle grip, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "checklist",
+      "title": [
+       "NGGAK SENGAJA"
+      ],
+      "items": [
+       {
+        "text": "Klakson",
+        "mark": "x",
+        "color": "red"
+       },
+       {
+        "text": "Lampu sein",
+        "mark": "x",
+        "color": "red"
+       },
+       {
+        "text": "Muter gas",
+        "mark": "x",
+        "color": "red"
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "PENCET GAS?"
+     ],
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "id": "benturan",
+   "vo": "Ketiga, kalau ngerem mendadak, anak yang paling depan kena dorongan dan bisa terbentur.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "TERBENTUR",
+     "sub": "SAAT NGEREM MENDADAK",
+     "color": "red",
+     "shake": true
+    }
+   ]
+  },
+  {
+   "id": "benar",
+   "vo": "Yang bener, anak duduk di jok belakang, nggak dihimpit, dan pegangan erat. Syaratnya, kakinya udah sampai footstep.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "child wearing a helmet sitting on the rear seat of a motorcycle with feet resting on the passenger footpegs, close-up of feet, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "checklist",
+      "title": [
+       "YANG BENAR"
+      ],
+      "items": [
+       {
+        "text": "Jok belakang",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Kaki sampai footstep",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Pegangan erat",
+        "mark": "v",
+        "color": "green"
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "DUDUK",
+      "DI BELAKANG"
+     ],
+     "color": "green",
+     "pill": "KAKI SAMPAI FOOTSTEP"
+    }
+   ]
+  },
+  {
+   "id": "aturan",
+   "vo": "Dan ingat, aturan lalu lintas cuma bolehin motor tanpa kereta samping bawa satu penumpang. Dendanya bisa sampai dua ratus lima puluh ribu.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "1 PENUMPANG",
+     "sub": "PASAL 106 AYAT 9",
+     "color": "yellow"
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "Rp250 RIBU",
+     "sub": "DENDA MAKSIMAL",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu biasa bonceng anak di depan atau di belakang? Komen, dan follow biar liburanmu aman.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "detikOto",
+     "title": [
+      "AMAN",
+      "BARENG ANAK"
+     ],
+     "badge": "SAFETY RIDING",
+     "next": "Besok: karburator CB netes bensin"
+    }
+   ]
+  }
+ ]
+}

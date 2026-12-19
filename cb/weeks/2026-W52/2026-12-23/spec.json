@@ -1,0 +1,200 @@
+{
+ "date": "2026-12-23",
+ "no": "31",
+ "tag": "#RawatCB",
+ "post_time": "11:45",
+ "thumb_title": [
+  "RANTAI CB",
+  "KENDUR LAGI?"
+ ],
+ "yt_title": "Rantai CB Udah Disetel Tapi Kendur Lagi? Itu Tanda Gir dan Rantai Minta Ganti #shorts",
+ "caption": "Putar roda belakang pelan-pelan. Kalau rantai kencang di satu titik lalu kendur di titik lain padahal sudah disetel, gir dan rantai sudah aus tidak rata dan perlu diganti. Mau jalan jauh pas libur? Cek sekarang. Rantai CB kamu terakhir diganti kapan? 👇\n\n#hondacb #rantaimotor #girmotor #rawatmotor #tipsmotor #shorts",
+ "refs": "GridOto",
+ "hero_prompt": "Close-up of a motorcycle drive chain and rear sprocket on a classic motorcycle in a home garage, dramatic side light, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Rantai CB udah disetel, tapi kendur lagi? Itu tandanya minta ganti.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "RANTAI",
+      "KENDUR LAGI?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "scene": "chain",
+     "title": [
+      "KENDUR",
+      "LAGI?"
+     ],
+     "slack": [
+      0,
+      1
+     ],
+     "pill": "MINTA GANTI",
+     "at": 0.55
+    }
+   ]
+  },
+  {
+   "id": "putar",
+   "vo": "Coba putar roda belakang pelan-pelan, terus perhatiin rantainya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "hand slowly rotating the rear wheel of a motorcycle on a center stand, chain visible, garage floor, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "wheel",
+      "title": [
+       "PUTAR RODA",
+       "PELAN"
+      ],
+      "at": 0
+     },
+     "title": [
+      "PUTAR RODA",
+      "PELAN"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "tanda",
+   "vo": "Kalau di satu titik kencang, terus di titik lain kendur lagi, padahal udah disetel pas, artinya gir dan rantai udah aus nggak rata.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "chain",
+     "title": [
+      "KENCANG",
+      "LALU KENDUR"
+     ],
+     "slack": [
+      0,
+      0.9
+     ],
+     "speed": 0.6
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "AUS",
+     "sub": "NGGAK RATA",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "id": "ganti",
+   "vo": "Kondisi kayak gini, kata mekanik, gir dan rantai harus diganti.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "new motorcycle chain and sprocket set laid next to a worn old sprocket on a workbench, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "chain",
+      "title": [
+       "GIR & RANTAI",
+       "DIGANTI"
+      ],
+      "rust": 0.7,
+      "at": 0
+     },
+     "title": [
+      "GIR & RANTAI",
+      "DIGANTI"
+     ],
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "sementara",
+   "vo": "Kalau gigi girnya belum terlalu tajam, masih bisa dipakai sementara, asal rajin dikasih pelumas.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "applying chain lubricant spray onto a motorcycle chain, close-up, garage light, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "chain",
+      "title": [
+       "RAJIN",
+       "DILUMASI"
+      ],
+      "oil": [
+       0,
+       1
+      ],
+      "at": 0
+     },
+     "title": [
+      "RAJIN",
+      "DILUMASI"
+     ],
+     "color": "yellow",
+     "pill": "SEMENTARA"
+    }
+   ]
+  },
+  {
+   "id": "libur",
+   "vo": "Mau jalan jauh pas libur? Cek dari sekarang. Ganti gir set perlu alat yang pas, jadi serahin ke bengkel kalau belum biasa.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "SEBELUM",
+      "JALAN JAUH"
+     ],
+     "items": [
+      {
+       "text": "Cek rantai & gir",
+       "mark": "1"
+      },
+      {
+       "text": "Ganti kalau aus",
+       "mark": "2"
+      },
+      {
+       "text": "Belum biasa? Bengkel",
+       "mark": "3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Rantai CB kamu terakhir diganti kapan? Komen, dan follow buat tips CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "GridOto",
+     "title": [
+      "TERAKHIR",
+      "GANTI KAPAN?"
+     ],
+     "badge": "TIPS CB",
+     "next": "Nanti sore: bahaya bonceng anak di depan"
+    }
+   ]
+  }
+ ]
+}

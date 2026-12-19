@@ -1,0 +1,201 @@
+{
+ "date": "2026-12-26",
+ "no": "34",
+ "tag": "#MitosFakta",
+ "post_time": "11:45",
+ "thumb_title": [
+  "CUMA PAKAI",
+  "REM BELAKANG?"
+ ],
+ "yt_title": "Ngerem Cuma Pakai Rem Belakang Biar Aman? Justru Ban Bisa Selip #shorts",
+ "caption": "Saat mengerem, bobot motor dan pengendara pindah ke depan, jadi rem depan paling efektif memperlambat laju. Rem belakang saja bikin ban belakang yang kehilangan traksi bisa selip. Pakai dua rem bersamaan, dan pastikan ban depan tidak gundul. Kamu lebih sering pakai rem yang mana? 👇\n\n#remmotor #safetyriding #mitosfakta #teknikngerem #tipsmotor #shorts",
+ "refs": "GridOto (instruktur safety riding)",
+ "hero_prompt": "Close-up of a motorcycle front wheel braking on asphalt, front fork compressed, motion blur background, daylight, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Ngerem cuma pakai rem belakang biar aman? Justru ini yang bikin ban selip.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "CUMA REM",
+      "BELAKANG?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "scene": "mythfact",
+     "myth": "Rem belakang\naja lebih aman",
+     "fact": "Ban belakang\nbisa selip",
+     "at": 0.55
+    }
+   ]
+  },
+  {
+   "id": "inersia",
+   "vo": "Pas ngerem, bobot motor dan pengendara pindah ke depan karena gaya inersia.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "motorcycle braking hard with front suspension compressed, side view on an empty road, daylight, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "drum",
+      "title": [
+       "BOBOT",
+       "KE DEPAN"
+      ],
+      "expand": [
+       0,
+       0.9
+      ],
+      "arrows": true,
+      "at": 0
+     },
+     "title": [
+      "BOBOT PINDAH",
+      "KE DEPAN"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "depan",
+   "vo": "Ban dan suspensi depan nahan beban lebih besar. Makanya rem depan paling efektif ngurangin laju.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "close-up of a motorcycle front disc brake caliper and front tire gripping the asphalt, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "drum",
+      "title": [
+       "REM DEPAN",
+       "EFEKTIF"
+      ],
+      "expand": [
+       0.2,
+       1
+      ],
+      "heat": [
+       0,
+       0.6
+      ],
+      "at": 0
+     },
+     "title": [
+      "REM DEPAN",
+      "PALING EFEKTIF"
+     ],
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "id": "selip",
+   "vo": "Sebaliknya, ban belakang kehilangan traksi. Kalau dipaksa berhenti cuma pakai rem belakang, bannya bisa selip.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "wheel",
+     "title": [
+      "BAN BELAKANG",
+      "SELIP"
+     ],
+     "color": "red",
+     "label": "TRAKSI BERKURANG"
+    },
+    {
+     "at": 0.6,
+     "scene": "hero_alert",
+     "text": "SELIP!",
+     "icon": "warn",
+     "rain": false
+    }
+   ]
+  },
+  {
+   "id": "bantu",
+   "vo": "Rem belakang tetap penting, tapi sebagai pembantu dan penyeimbang.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "PENYEIMBANG",
+     "sub": "FUNGSI REM BELAKANG",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "dua",
+   "vo": "Jadi pakai dua-duanya barengan. Dan pastiin ban depan nggak gundul, karena dia yang nahan tekanan paling besar.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "YANG BENAR"
+     ],
+     "items": [
+      {
+       "text": "Rem depan + belakang",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Ban depan nggak gundul",
+       "mark": "v",
+       "color": "green"
+      }
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "close-up of a motorcycle front tire tread with healthy deep grooves, garage floor, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "wheel",
+      "title": [
+       "CEK BAN",
+       "DEPAN"
+      ],
+      "at": 0
+     },
+     "title": [
+      "CEK BAN",
+      "DEPAN"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu lebih sering pakai rem depan atau belakang? Komen, dan follow buat tips aman lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "GridOto",
+     "title": [
+      "REM YANG",
+      "MANA?"
+     ],
+     "badge": "SAFETY RIDING",
+     "next": "Nanti sore: rangka CB bekas seharga matic"
+    }
+   ]
+  }
+ ]
+}

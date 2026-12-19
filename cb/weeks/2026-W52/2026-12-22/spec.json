@@ -1,0 +1,208 @@
+{
+ "date": "2026-12-22",
+ "no": "30",
+ "tag": "#RawatCB",
+ "post_time": "11:45",
+ "thumb_title": [
+  "KOPLING CB",
+  "KEKENCANGAN?"
+ ],
+ "yt_title": "Tuas Kopling CB Terlalu Kencang Bikin Kampas Selip, Segini Jarak Main Idealnya #shorts",
+ "caption": "Jarak main bebas tuas kopling umumnya sekitar 10 sampai 20 mm, cek angka pastinya di buku servis motormu. Terlalu kencang bikin kopling selip dan kampas boros, terlalu kendur bikin pindah gigi susah. Ragu? Setel di bengkel. Kopling CB kamu enteng atau keras? 👇\n\n#hondacb #koplingmotor #rawatmotor #motormanual #tipsmotor #shorts",
+ "refs": "GridOto, kumparanOTO",
+ "hero_prompt": "Close-up of a rider's gloved hand pulling the clutch lever on a classic motorcycle handlebar, workshop background, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Tuas kopling CB kamu terlalu kencang? Hati-hati, kopling bisa selip.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "KOPLING",
+      "KEKENCANGAN?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "scene": "bigtext",
+     "text": "BISA SELIP!",
+     "color": "red",
+     "icon": "warn",
+     "at": 0.55
+    }
+   ]
+  },
+  {
+   "id": "jarak",
+   "vo": "Coba tarik pelan tuas koplingnya. Ada jarak sebelum kopling mulai kerja, namanya jarak main bebas.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "close-up of a hand gently pulling a motorcycle clutch lever, showing small gap at the lever pivot, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "icons",
+      "title": [
+       "JARAK MAIN",
+       "BEBAS"
+      ],
+      "items": [
+       {
+        "icon": "wrench",
+        "x": 540,
+        "y": 1050,
+        "size": 160
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "JARAK MAIN",
+      "BEBAS"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "angka",
+   "vo": "Patokannya umumnya sekitar sepuluh sampai dua puluh milimeter. Angka pastinya cek di buku servis motor kamu.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "10-20 MM",
+     "sub": "CEK BUKU SERVIS",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "kencang",
+   "vo": "Kalau terlalu kencang, tekanan kampas kurang kuat. Kopling selip, tarikan nggak maksimal, kampas cepat habis.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "worn motorcycle clutch friction plates laid out on a workshop bench, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "gauge",
+      "title": [
+       "TERLALU",
+       "KENCANG"
+      ],
+      "value": [
+       0.8,
+       0.2
+      ],
+      "gauge_text": "KOPLING SELIP",
+      "gauge_color": "red",
+      "at": 0
+     },
+     "title": [
+      "TERLALU",
+      "KENCANG"
+     ],
+     "color": "red",
+     "pill": "KAMPAS CEPAT HABIS"
+    }
+   ]
+  },
+  {
+   "id": "kendur",
+   "vo": "Kalau terlalu kendur, kampas nggak lepas sempurna. Pindah gigi jadi susah dan nggak halus.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "mythfact",
+     "myth": "Makin kendur\nmakin enteng?",
+     "fact": "Pindah gigi\njadi susah"
+    }
+   ]
+  },
+  {
+   "id": "cek",
+   "vo": "Cara ceknya: masukin gigi satu, tarik tuas kopling penuh. Kalau roda nggak ikut muter, setelannya udah pas.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "classic motorcycle on its center stand in a garage, rear wheel lifted off the ground, side view, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "wheel",
+      "title": [
+       "GIGI 1,",
+       "TARIK PENUH"
+      ],
+      "label": "RODA DIAM",
+      "at": 0
+     },
+     "title": [
+      "CEK SETELAN"
+     ],
+     "color": "green",
+     "pill": "RODA DIAM = PAS"
+    }
+   ]
+  },
+  {
+   "id": "bengkel",
+   "vo": "Setelannya pakai kunci di mur blok mesin dan ulir di tuas. Kalau ragu atau kabel kopling udah getas, setel di bengkel aja.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "mechanic hands adjusting a clutch cable nut on the side of a motorcycle engine with a wrench, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "icons",
+      "title": [
+       "RAGU?",
+       "KE BENGKEL"
+      ],
+      "items": [
+       {
+        "icon": "garage",
+        "x": 540,
+        "y": 1050,
+        "size": 170
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "RAGU?",
+      "KE BENGKEL"
+     ],
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kopling CB kamu enteng atau keras? Komen, dan follow buat tips CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "GridOto, kumparanOTO",
+     "title": [
+      "KOPLINGMU",
+      "GIMANA?"
+     ],
+     "badge": "TIPS CB",
+     "next": "Nanti sore: Honda CB yang mirip Win 100"
+    }
+   ]
+  }
+ ]
+}

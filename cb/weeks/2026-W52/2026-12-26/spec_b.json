@@ -1,0 +1,201 @@
+{
+ "date": "2026-12-26",
+ "no": "34B",
+ "tag": "#SejarahCB",
+ "post_time": "18:00",
+ "thumb_title": [
+  "RANGKA CB",
+  "SEHARGA MATIC?"
+ ],
+ "yt_title": "Cuma Rangka Honda CB dan GL Bekas, Harganya Bisa Setara Vario Bekas #shorts",
+ "caption": "Menurut GridOto (Desember 2024), rangka Honda CB atau GL kondisi bahan di bengkel spesialis Jakarta Timur dihargai sekitar Rp 9 juta, bahkan pernah ditawar Rp 12 juta plus pelek. Alasannya langka dan tren mengembalikan CB/GL ke bentuk asli sedang ramai. Punya rangka CB nganggur? 👇\n\n#hondacb #hondagl #rangkamotor #motorklasik #restorasimotor #shorts",
+ "refs": "GridOto",
+ "hero_prompt": "Bare rusty classic motorcycle frame standing on a workshop floor, no engine, dramatic side lighting, dust in the air, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Cuma rangka Honda CB atau GL bekas, harganya bisa setara Vario bekas.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "RANGKA CB",
+      "SEHARGA MATIC?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "scene": "bigtext",
+     "text": "CUMA RANGKA!",
+     "color": "yellow",
+     "sub": "HARGA MOTOR BEKAS",
+     "at": 0.55
+    }
+   ]
+  },
+  {
+   "id": "harga",
+   "vo": "Data GridOto akhir dua ribu dua puluh empat, di bengkel spesialis GL dan CB di Jakarta Timur, rangka bahan dihargai sekitar sembilan juta rupiah.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "bare classic motorcycle frame hanging on a workshop wall among old parts, warm light, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "± Rp9 JUTA",
+      "sub": "RANGKA KONDISI BAHAN",
+      "color": "yellow",
+      "at": 0
+     },
+     "title": [
+      "± Rp9 JUTA"
+     ],
+     "color": "yellow",
+     "pill": "DATA AKHIR 2024"
+    }
+   ]
+  },
+  {
+   "id": "tawar",
+   "vo": "Bahkan ada yang pernah ditawar dua belas juta, plus pelek bawaan Honda Sonic.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "Rp12 JUTA",
+     "sub": "PERNAH DITAWAR",
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "alasan",
+   "vo": "Kenapa mahal? Rangkanya langka, dan tren balikin GL atau CB ke bentuk aslinya lagi ramai.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "classic motorcycle under restoration in a small workshop, frame repainted, engine on the floor beside it, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "checklist",
+      "title": [
+       "KENAPA MAHAL?"
+      ],
+      "items": [
+       {
+        "text": "Langka",
+        "mark": "1"
+       },
+       {
+        "text": "Tren balik ke asli",
+        "mark": "2"
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "KENAPA MAHAL?"
+     ],
+     "color": "white",
+     "pill": "LANGKA"
+    }
+   ]
+  },
+  {
+   "id": "mesin",
+   "vo": "Banyak juga yang nyari rangka yang bisa langsung dipasang mesin motor lain, kayak Tiger atau Megapro.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "single cylinder motorcycle engine being fitted into a classic frame by a mechanic, hands only, workshop, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "icons",
+      "title": [
+       "MESIN",
+       "TIGER/MEGAPRO"
+      ],
+      "items": [
+       {
+        "icon": "wrench",
+        "x": 540,
+        "y": 1050,
+        "size": 160
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "BISA PASANG",
+      "MESIN LAIN"
+     ],
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "karat",
+   "vo": "Catatannya, kebanyakan rangka yang dijual udah karatan. Siapin biaya bersihin dan cat ulang. Dan pastiin surat-suratnya jelas.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "close-up of rust on an old motorcycle frame tube, corroded metal texture, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "checklist",
+      "title": [
+       "CATATAN"
+      ],
+      "items": [
+       {
+        "text": "Biaya bersihin karat",
+        "mark": "1"
+       },
+       {
+        "text": "Cat ulang",
+        "mark": "2"
+       },
+       {
+        "text": "Surat jelas",
+        "mark": "3"
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "UDAH KARATAN"
+     ],
+     "color": "red",
+     "pill": "SURAT HARUS JELAS"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kalau punya rangka CB nganggur, mau dijual atau dibangun lagi? Komen, dan follow buat cerita CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "GridOto",
+     "title": [
+      "JUAL ATAU",
+      "BANGUN?"
+     ],
+     "badge": "CERITA CB",
+     "next": "Besok: cek nomor rangka sebelum beli CB bekas"
+    }
+   ]
+  }
+ ]
+}

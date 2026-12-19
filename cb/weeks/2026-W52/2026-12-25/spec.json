@@ -1,0 +1,184 @@
+{
+ "date": "2026-12-25",
+ "no": "33",
+ "tag": "#TipsMotor",
+ "post_time": "11:45",
+ "thumb_title": [
+  "LAMPU MIL",
+  "KEDIP-KEDIP?"
+ ],
+ "yt_title": "Lampu Check Engine Motor Honda Kedip-Kedip? Hitung Kedipannya, Ini Artinya #shorts",
+ "caption": "Lampu MIL di motor Honda injeksi, termasuk CB150R, menyala sekitar 2 detik saat kunci ON lalu mati, itu normal. Kalau terus menyala atau berkedip, ECM mendeteksi masalah. Contoh: 1 kedip sensor MAP, 7 sensor suhu, 8 sensor TP, 12 injektor. Segera ke bengkel. MIL motormu pernah kedip? 👇\n\n#hondacb150r #lampumil #motorinjeksi #tipsmotor #perawatanmotor #shorts",
+ "refs": "detikOto (Astra Honda), Otomotifnet",
+ "hero_prompt": "Close-up of a modern motorcycle digital instrument cluster at night with an amber engine warning light glowing, dark background, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Lampu check engine di motor injeksi Honda kedip-kedip? Coba hitung kedipannya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "LAMPU MIL",
+      "KEDIP?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "scene": "bigtext",
+     "text": "HITUNG!",
+     "color": "yellow",
+     "icon": "warn",
+     "at": 0.55
+    }
+   ]
+  },
+  {
+   "id": "mil",
+   "vo": "Lampu ini namanya MIL. Ada di motor Honda injeksi, termasuk CB seratus lima puluh R.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "close-up of a motorcycle dashboard with an amber engine check warning lamp lit, shallow focus, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "MIL",
+      "sub": "MOTOR INJEKSI HONDA",
+      "color": "orange",
+      "at": 0
+     },
+     "title": [
+      "NAMANYA MIL"
+     ],
+     "color": "yellow",
+     "pill": "CB150R JUGA ADA"
+    }
+   ]
+  },
+  {
+   "id": "normal",
+   "vo": "Pas kunci kontak diputar ke ON, MIL nyala sekitar dua detik lalu mati. Itu normal.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "hand turning a motorcycle ignition key to the ON position, dashboard lights glowing, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "mythfact",
+      "myth": "Nyala pas\nkunci ON = rusak?",
+      "fact": "Normal,\n2 detik mati",
+      "at": 0
+     },
+     "title": [
+      "KUNCI ON"
+     ],
+     "color": "green",
+     "pill": "2 DETIK = NORMAL"
+    }
+   ]
+  },
+  {
+   "id": "masalah",
+   "vo": "Tapi kalau terus nyala atau kedip, ECM mendeteksi ada kelainan di sistem injeksi.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero_alert",
+     "text": "ADA MASALAH",
+     "icon": "warn"
+    }
+   ]
+  },
+  {
+   "id": "kode",
+   "vo": "Jumlah kedipan nunjukin komponennya. Satu kali sensor MAP. Tujuh kali sensor suhu. Delapan kali sensor posisi throttle.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "KODE KEDIP"
+     ],
+     "items": [
+      {
+       "text": "1x  Sensor MAP",
+       "mark": "1"
+      },
+      {
+       "text": "7x  Sensor suhu",
+       "mark": "7"
+      },
+      {
+       "text": "8x  Sensor TP",
+       "mark": "8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "injektor",
+   "vo": "Dua belas kali artinya injektor. Kalau muncul kode, jangan bongkar sendiri. Bawa ke bengkel biar dicek pakai alat.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "motorcycle fuel injector component held between mechanic fingers in a workshop, macro close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "12x",
+      "sub": "INJEKTOR",
+      "color": "red",
+      "at": 0
+     },
+     "title": [
+      "12x INJEKTOR"
+     ],
+     "color": "orange"
+    },
+    {
+     "at": 0.55,
+     "scene": "icons",
+     "title": [
+      "CEK DI",
+      "BENGKEL"
+     ],
+     "items": [
+      {
+       "icon": "garage",
+       "x": 540,
+       "y": 1050,
+       "size": 170
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "MIL motor kamu pernah kedip berapa kali? Komen, dan follow buat tips motor lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "detikOto",
+     "title": [
+      "KEDIP",
+      "BERAPA KALI?"
+     ],
+     "badge": "TIPS MOTOR",
+     "next": "Nanti sore: GL100, kloningan CB100?"
+    }
+   ]
+  }
+ ]
+}

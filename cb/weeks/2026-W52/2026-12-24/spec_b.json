@@ -1,0 +1,194 @@
+{
+ "date": "2026-12-24",
+ "no": "32B",
+ "tag": "#SafetyRiding",
+ "post_time": "18:00",
+ "thumb_title": [
+  "HARI INI",
+  "PUNCAK LIBUR"
+ ],
+ "yt_title": "Hari Ini Puncak Arus Libur Nataru, Motoran Jauh Wajib Istirahat Tiap 1-2 Jam #shorts",
+ "caption": "Kemenhub memprediksi 20,95 juta pergerakan orang pada 24 Desember 2026, puncak arus libur Nataru. Kalau motoran jauh, berhenti tiap 1 sampai 2 jam, tidur singkat 15 sampai 30 menit, dan istirahat di tempat ramai seperti posko mudik atau SPBU. Kamu biasanya istirahat tiap berapa jam? 👇\n\n#mudiknataru #mudikmotor #safetyriding #liburnataru #motorindonesia #shorts",
+ "refs": "Databoks (Kemenhub), kumparanOTO",
+ "hero_prompt": "Motorcycle parked at a busy roadside rest area at a gas station during holiday travel, late afternoon, riders resting out of focus, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Hari ini diprediksi jadi puncak arus libur Nataru. Kalau kamu motoran jauh, dengerin ini.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "HARI INI",
+      "PUNCAK LIBUR"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "scene": "bigtext",
+     "text": "24 DESEMBER",
+     "color": "yellow",
+     "sub": "PUNCAK ARUS NATARU",
+     "at": 0.55
+    }
+   ]
+  },
+  {
+   "id": "data",
+   "vo": "Kemenhub memprediksi ada dua puluh koma sembilan lima juta pergerakan orang pada dua puluh empat Desember.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "long line of motorcycles riding on a highway during holiday travel season, rear view, late afternoon, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "20,95 JUTA",
+      "sub": "PERGERAKAN ORANG",
+      "color": "orange",
+      "at": 0
+     },
+     "title": [
+      "20,95 JUTA",
+      "PERGERAKAN"
+     ],
+     "color": "yellow",
+     "pill": "PREDIKSI KEMENHUB"
+    }
+   ]
+  },
+  {
+   "id": "istirahat",
+   "vo": "Naik motor jarak jauh itu nguras tenaga. Makanya, berhenti tiap satu sampai dua jam.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "icons",
+     "title": [
+      "BERHENTI",
+      "TIAP 1-2 JAM"
+     ],
+     "items": [
+      {
+       "icon": "clock",
+       "x": 540,
+       "y": 1050,
+       "size": 170
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tidur",
+   "vo": "Pas berhenti, ambil tidur singkat sekitar lima belas menit, paling lama tiga puluh menit.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "tired motorcycle rider resting on a bench at a rest area with helmet beside him, face turned away, soft light, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "15-30 MENIT",
+      "sub": "POWER NAP",
+      "color": "yellow",
+      "at": 0
+     },
+     "title": [
+      "TIDUR",
+      "SINGKAT"
+     ],
+     "color": "white",
+     "pill": "15-30 MENIT"
+    }
+   ]
+  },
+  {
+   "id": "tempat",
+   "vo": "Pilih tempat yang ramai dan gampang diawasi, kayak posko mudik, SPBU, atau kantor polisi. Jangan tinggalin barang di motor.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "motorcycles parked in a well lit busy gas station at dusk, travelers around, no visible brands, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "checklist",
+      "title": [
+       "ISTIRAHAT DI"
+      ],
+      "items": [
+       {
+        "text": "Posko mudik",
+        "mark": "1"
+       },
+       {
+        "text": "SPBU",
+        "mark": "2"
+       },
+       {
+        "text": "Kantor polisi",
+        "mark": "3"
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "TEMPAT",
+      "YANG RAMAI"
+     ],
+     "color": "green",
+     "label": "JANGAN TINGGAL BARANG"
+    }
+   ]
+  },
+  {
+   "id": "siang",
+   "vo": "Kalau bisa, jalan di siang hari, bukan malam.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "motorcycle riding on a scenic rural road in bright daytime sunlight, rear view, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "SIANG HARI",
+      "sub": "BUKAN MALAM",
+      "color": "yellow",
+      "at": 0
+     },
+     "title": [
+      "JALAN",
+      "SIANG HARI"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu biasanya istirahat tiap berapa jam? Komen, dan follow biar perjalananmu aman.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "Databoks (Kemenhub), kumparanOTO",
+     "title": [
+      "ISTIRAHAT",
+      "TIAP BERAPA?"
+     ],
+     "badge": "SAFETY RIDING",
+     "next": "Besok: arti kedipan lampu MIL motor Honda"
+    }
+   ]
+  }
+ ]
+}

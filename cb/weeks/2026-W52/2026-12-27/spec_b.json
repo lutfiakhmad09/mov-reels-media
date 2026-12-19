@@ -1,0 +1,176 @@
+{
+ "date": "2026-12-27",
+ "no": "35B",
+ "tag": "#MusimHujan",
+ "post_time": "18:00",
+ "thumb_title": [
+  "GARIS PUTIH",
+  "BIKIN JATUH?"
+ ],
+ "yt_title": "Marka Jalan Bisa Bikin Motor Kepeleset Pas Hujan, Ini Penyebabnya #shorts",
+ "caption": "Marka jalan dari thermoplastic atau cat resin punya permukaan halus tak berpori, jadi gesekannya lebih rendah dari aspal. Saat hujan terbentuk lapisan air tipis, ditambah manik kaca dan sisa oli, bikin ban gampang kehilangan cengkeraman. Hindari mengerem atau belok tajam di atas marka. Kamu pernah selip di marka? 👇\n\n#musimhujan #markajalan #safetyriding #jalanlicin #tipsmotor #shorts",
+ "refs": "Otomotifnet",
+ "hero_prompt": "Wet asphalt road with white painted lane markings glistening in the rain, motorcycle tire approaching, low angle, evening, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Garis putih di jalan bisa bikin motor kamu kepeleset pas hujan. Kok bisa?",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "GARIS PUTIH",
+      "LICIN?"
+     ],
+     "rain": true,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "scene": "hero_alert",
+     "text": "AWAS LICIN!",
+     "icon": "warn",
+     "at": 0.55
+    }
+   ]
+  },
+  {
+   "id": "bahan",
+   "vo": "Marka jalan dibuat dari termoplastik atau cat berbahan resin. Permukaannya padat, halus, dan nggak berpori.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "macro close-up of a white thermoplastic road marking surface on asphalt, smooth texture, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "TERMOPLASTIK",
+      "sub": "HALUS, NGGAK BERPORI",
+      "color": "yellow",
+      "at": 0
+     },
+     "title": [
+      "HALUS &",
+      "NGGAK BERPORI"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "gesek",
+   "vo": "Gesekannya lebih rendah dari aspal, bahkan pas kering.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "mythfact",
+     "myth": "Licin cuma\npas basah?",
+     "fact": "Kering pun\ngesekan rendah"
+    }
+   ]
+  },
+  {
+   "id": "air",
+   "vo": "Pas hujan, air nggak meresap. Jadi ada lapisan air tipis di atas marka, dan ban bisa kehilangan cengkeraman.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "thin film of rainwater on a white road marking reflecting light, motorcycle tire passing over it, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "wheel",
+      "title": [
+       "LAPISAN",
+       "AIR TIPIS"
+      ],
+      "label": "CENGKERAMAN HILANG",
+      "at": 0
+     },
+     "title": [
+      "LAPISAN AIR",
+      "TIPIS"
+     ],
+     "color": "white",
+     "pill": "CENGKERAMAN HILANG",
+     "rain": true
+    }
+   ]
+  },
+  {
+   "id": "manik",
+   "vo": "Manik-manik kaca buat mantulin cahaya malam juga bentuknya bulat halus, bikin makin licin.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "road marking reflecting car headlights at night in the rain, glass beads sparkling, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "MANIK KACA",
+      "sub": "BULAT & HALUS",
+      "color": "blue",
+      "at": 0
+     },
+     "title": [
+      "MANIK KACA"
+     ],
+     "color": "yellow",
+     "rain": true
+    }
+   ]
+  },
+  {
+   "id": "tips",
+   "vo": "Ditambah debu, sisa bensin, dan oli yang kecampur air di awal hujan. Jadi hindari ngerem atau belok tajam di atas marka.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "DI ATAS MARKA"
+     ],
+     "items": [
+      {
+       "text": "Jangan ngerem keras",
+       "mark": "x",
+       "color": "red"
+      },
+      {
+       "text": "Jangan belok tajam",
+       "mark": "x",
+       "color": "red"
+      },
+      {
+       "text": "Awal hujan paling licin",
+       "mark": "!",
+       "color": "orange"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu pernah selip di marka jalan? Komen, dan follow biar aman pas musim hujan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "Otomotifnet",
+     "title": [
+      "PERNAH",
+      "SELIP?"
+     ],
+     "badge": "MUSIM HUJAN",
+     "next": "Minggu depan: tips CB lainnya"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "date": "2026-12-21",
+ "no": "29",
+ "tag": "#MitosFakta",
+ "post_time": "11:45",
+ "thumb_title": [
+  "HUJAN DERAS",
+  "NYALAIN HAZARD?"
+ ],
+ "yt_title": "Hujan Deras Nyalain Lampu Hazard Biar Aman? Ternyata Salah Kaprah #shorts",
+ "caption": "Lampu hazard itu buat kondisi darurat saat berhenti atau parkir, bukan buat jalan pas hujan, karena bikin pengendara di belakang bingung. Saat hujan lebat, nyalakan lampu utama, kurangi kecepatan, dan jaga jarak. Kamu masih sering lihat yang nyalain hazard pas hujan? 👇\n\n#lampuhazard #musimhujan #safetyriding #mitosfakta #tipsmotor #shorts",
+ "refs": "GridOto (UU 22/2009 Ps. 121)",
+ "hero_prompt": "Motorcycle rider in a raincoat riding on a wet city road during heavy rain at dusk, headlight on, rear three-quarter view, rain streaks, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Hujan deras, nyalain lampu hazard biar aman? Justru ini salah kaprah.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "HAZARD",
+      "PAS HUJAN?"
+     ],
+     "rain": true,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "scene": "bigtext",
+     "text": "SALAH KAPRAH!",
+     "color": "red",
+     "icon": "warn",
+     "at": 0.55
+    }
+   ]
+  },
+  {
+   "id": "bingung",
+   "vo": "Hazard yang kedip kiri kanan bikin pengendara di belakang bingung. Kamu mau belok, pindah jalur, atau berhenti?",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "rear view of a motorcycle on a rainy road at night with both amber turn signals blinking, blurred traffic behind, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "icons",
+      "title": [
+       "BIKIN",
+       "BINGUNG"
+      ],
+      "rain": true,
+      "items": [
+       {
+        "icon": "warn",
+        "x": 540,
+        "y": 1050,
+        "size": 160
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "BIKIN BINGUNG"
+     ],
+     "color": "yellow",
+     "pill": "BELOK? BERHENTI?",
+     "rain": true
+    }
+   ]
+  },
+  {
+   "id": "aturan",
+   "vo": "Di Undang-Undang Lalu Lintas nomor dua puluh dua tahun dua ribu sembilan, pasal seratus dua puluh satu, hazard dipakai saat berhenti atau parkir dalam keadaan darurat.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "PASAL 121",
+     "sub": "UU 22/2009",
+     "color": "yellow"
+    },
+    {
+     "at": 0.5,
+     "scene": "checklist",
+     "title": [
+      "HAZARD",
+      "BUAT DARURAT"
+     ],
+     "items": [
+      {
+       "text": "Berhenti darurat",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Parkir darurat",
+       "mark": "v",
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contoh",
+   "vo": "Contohnya mogok, ban pecah, atau kecelakaan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "motorcycle stopped on the road shoulder with a flat rear tire, warning triangle placed behind it, overcast day, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "wheel",
+      "title": [
+       "MOGOK,",
+       "BAN PECAH"
+      ],
+      "at": 0
+     },
+     "title": [
+      "MOGOK",
+      "BAN PECAH"
+     ],
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "benar",
+   "vo": "Kalau hujan lebat, yang bener: nyalain lampu utama, kurangi kecepatan, dan jangan maksa nyalip.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "YANG BENAR"
+     ],
+     "items": [
+      {
+       "text": "Lampu utama ON",
+       "mark": "1"
+      },
+      {
+       "text": "Kurangi kecepatan",
+       "mark": "2"
+      },
+      {
+       "text": "Jangan maksa nyalip",
+       "mark": "3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jarak",
+   "vo": "Jaga jarak sekitar lima sampai delapan detik. Kalau pandangan udah nggak aman, menepi di tempat yang jauh dari pohon dan baliho.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "motorcycle headlight glowing through heavy rain on a wet asphalt road, keeping distance behind a car, evening, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "gauge",
+      "title": [
+       "JAGA JARAK"
+      ],
+      "value": [
+       0.3,
+       0.8
+      ],
+      "gauge_text": "5-8 DETIK",
+      "icon": "clock",
+      "at": 0
+     },
+     "title": [
+      "JAGA JARAK"
+     ],
+     "color": "yellow",
+     "pill": "5-8 DETIK",
+     "rain": true
+    },
+    {
+     "at": 0.55,
+     "scene": "icons",
+     "title": [
+      "MENEPI",
+      "YANG AMAN"
+     ],
+     "items": [
+      {
+       "icon": "warn",
+       "x": 540,
+       "y": 1050,
+       "size": 150
+      }
+     ],
+     "pill": "JAUH DARI POHON"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu masih sering lihat yang nyalain hazard pas hujan? Komen, dan follow buat tips aman lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "GridOto",
+     "title": [
+      "MASIH",
+      "LIHAT HAZARD?"
+     ],
+     "badge": "SAFETY RIDING",
+     "next": "Nanti sore: iklan CB100 1981 yang jadi kenyataan"
+    }
+   ]
+  }
+ ]
+}

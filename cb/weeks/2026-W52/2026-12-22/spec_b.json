@@ -1,0 +1,204 @@
+{
+ "date": "2026-12-22",
+ "no": "30B",
+ "tag": "#SejarahCB",
+ "post_time": "18:00",
+ "thumb_title": [
+  "CB MIRIP WIN",
+  "TENAGA NINJA?"
+ ],
+ "yt_title": "Honda CB250RS, Mukanya Mirip Win 100 Tapi Tenaganya Hampir Nyamain Ninja 250SL #shorts",
+ "caption": "Honda CB250RS meluncur tahun 1980 dan tidak dipasarkan di Indonesia. Lampu kotak dan tangkinya mirip Honda Win, mesinnya 249 cc satu silinder SOHC dengan tenaga 26 dk di 8.500 rpm, cuma selisih sekitar 1,6 dk dari Ninja 250SL. Kalau masuk Indonesia, kamu mau? 👇\n\n#hondacb #cb250rs #sejarahmotor #motorklasik #hondawin #shorts",
+ "refs": "GridOto (data Motorcyclespecs, Kawasaki Indonesia)",
+ "hero_prompt": "Classic early 1980s single cylinder sport motorcycle with square headlight parked on a mountain road at sunset, side view, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Ada Honda CB yang mukanya mirip Win seratus. Tapi tenaganya hampir nyamain Ninja dua lima puluh SL.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "CB MIRIP",
+      "WIN 100?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "scene": "bigtext",
+     "text": "CB250RS",
+     "color": "yellow",
+     "sub": "TAHUN 1980",
+     "at": 0.55
+    }
+   ]
+  },
+  {
+   "id": "nama",
+   "vo": "Namanya Honda CB dua lima puluh RS, meluncur tahun seribu sembilan ratus delapan puluh. Sayangnya, nggak pernah dijual di Indonesia.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "vintage 1980 single cylinder motorcycle parked in front of an old european garage, morning light, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "1980",
+      "sub": "TIDAK MASUK RI",
+      "color": "orange",
+      "at": 0
+     },
+     "title": [
+      "CB250RS",
+      "1980"
+     ],
+     "color": "yellow",
+     "pill": "TIDAK DIJUAL DI RI"
+    }
+   ]
+  },
+  {
+   "id": "mirip",
+   "vo": "Lampu depannya kotak, dan bentuk tangkinya mirip banget sama Honda Win.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "close-up of a square rectangular motorcycle headlight and fuel tank of a classic 1980s motorcycle, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "checklist",
+      "title": [
+       "MIRIP WIN"
+      ],
+      "items": [
+       {
+        "text": "Lampu kotak",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Bentuk tangki",
+        "mark": "v",
+        "color": "green"
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "LAMPU KOTAK"
+     ],
+     "color": "white",
+     "pill": "TANGKI MIRIP WIN"
+    }
+   ]
+  },
+  {
+   "id": "beda",
+   "vo": "Bedanya, bodi belakangnya lebih aerodinamis, sokbreker depannya lebih gede, dan udah pakai rem cakram.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "close-up of a front disc brake and thick front fork of a classic 1980s motorcycle, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "checklist",
+      "title": [
+       "BEDANYA"
+      ],
+      "items": [
+       {
+        "text": "Buritan aerodinamis",
+        "mark": "1"
+       },
+       {
+        "text": "Sokbreker gede",
+        "mark": "2"
+       },
+       {
+        "text": "Rem cakram",
+        "mark": "3"
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "UDAH CAKRAM"
+     ],
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "mesin",
+   "vo": "Mesinnya satu silinder, dua ratus empat puluh sembilan cc, SOHC. Knalpotnya dua lubang, walau silindernya cuma satu.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "piston",
+     "title": [
+      "249 CC",
+      "SOHC"
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "KNALPOT 2",
+     "sub": "SILINDER CUMA 1",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "tenaga",
+   "vo": "Tenaganya dua puluh enam daya kuda di delapan ribu lima ratus rpm. Ninja dua lima puluh SL dua puluh tujuh koma enam. Beda tipis.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "gauge",
+     "title": [
+      "26 DK"
+     ],
+     "value": [
+      0.2,
+      0.88
+     ],
+     "gauge_text": "8.500 RPM",
+     "gauge_color": "yellow"
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "26 vs 27,6",
+     "sub": "CB250RS vs NINJA 250SL",
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kalau CB dua lima puluh RS masuk Indonesia, kamu mau? Komen, dan follow buat sejarah CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "GridOto",
+     "title": [
+      "KAMU",
+      "MAU?"
+     ],
+     "badge": "SEJARAH CB",
+     "next": "Besok: rantai CB kencang-kendur, tanda apa?"
+    }
+   ]
+  }
+ ]
+}

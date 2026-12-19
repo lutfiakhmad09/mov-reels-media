@@ -1,0 +1,204 @@
+{
+ "date": "2026-12-21",
+ "no": "29B",
+ "tag": "#SejarahCB",
+ "post_time": "18:00",
+ "thumb_title": [
+  "IKLAN CB100",
+  "JADI KENYATAAN"
+ ],
+ "yt_title": "Iklan Honda CB100 Tahun 1981 Ini Kayak Ramalan, Sekarang Kejadian #shorts",
+ "caption": "Iklan koran Honda CB100 tahun 1981 bertuliskan \"Tidak ada kata akhir buat si-tampan-sportif\" dan \"Diciptakan untuk selamanya\". Awal 2000-an CB100 sempat dihargai sekitar 300 ribuan, sekarang unit orisinal surat lengkap malah dicari. Menurutmu CB100 memang abadi? 👇\n\n#hondacb100 #cb100 #motorklasik #sejarahmotor #motorjadul #shorts",
+ "refs": "GridOto",
+ "hero_prompt": "Restored classic 1970s style naked motorcycle with chrome fuel tank parked on an old street in warm golden hour light, nostalgic film look, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Iklan Honda CB100 tahun delapan satu ini kayak ramalan. Dan ramalannya kejadian.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "IKLAN CB100",
+      "TAHUN 1981"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "scene": "bigtext",
+     "text": "RAMALAN?",
+     "color": "yellow",
+     "sub": "IKLAN KORAN 1981",
+     "at": 0.55
+    }
+   ]
+  },
+  {
+   "id": "tagline",
+   "vo": "Di iklan koran tahun delapan puluh satu, taglinenya: tidak ada kata akhir buat si tampan sportif.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "old yellowed newspaper pages on a wooden table next to a vintage motorcycle key, warm nostalgic light, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "\"SI TAMPAN",
+      "sub": "SPORTIF\"",
+      "color": "orange",
+      "at": 0
+     },
+     "title": [
+      "IKLAN KORAN",
+      "1981"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "selamanya",
+   "vo": "Terus di bawahnya ada tulisan gede: diciptakan untuk selamanya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "DICIPTAKAN",
+     "sub": "UNTUK SELAMANYA",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "rongsok",
+   "vo": "Faktanya, di awal tahun dua ribuan CB100 sempat dianggap rongsokan. Harganya cuma sekitar tiga ratus ribuan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "dusty neglected classic motorcycle covered in rust parked in a dim corner of an old garage, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "Rp300 RIBUAN",
+      "sub": "AWAL 2000-AN",
+      "color": "red",
+      "at": 0
+     },
+     "title": [
+      "DULU",
+      "DIANGGAP RONGSOK"
+     ],
+     "color": "white",
+     "pill": "AWAL 2000-AN"
+    }
+   ]
+  },
+  {
+   "id": "sekarang",
+   "vo": "Sekarang? Unit yang full orisinal, surat lengkap, dan mesin sehat, bahkan nggak punya patokan harga.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "gleaming fully restored classic motorcycle with polished chrome in a clean showroom, soft light, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "checklist",
+      "title": [
+       "SEKARANG"
+      ],
+      "items": [
+       {
+        "text": "Full orisinal",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Surat lengkap",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Mesin sehat",
+        "mark": "v",
+        "color": "green"
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "SEKARANG?"
+     ],
+     "color": "yellow",
+     "pill": "TANPA PATOKAN HARGA"
+    }
+   ]
+  },
+  {
+   "id": "turunan",
+   "vo": "Turunannya kayak GL Pro, Megapro, Tiger, sampai Verza, juga sering dimodif biar tampil retro kayak CB.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "modern single cylinder naked motorcycle modified in retro classic style with round headlight, parked by a brick wall, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "checklist",
+      "title": [
+       "DIBIKIN RETRO"
+      ],
+      "items": [
+       {
+        "text": "GL Pro",
+        "mark": "1"
+       },
+       {
+        "text": "Megapro",
+        "mark": "2"
+       },
+       {
+        "text": "Tiger",
+        "mark": "3"
+       },
+       {
+        "text": "Verza",
+        "mark": "4"
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "DIMODIF",
+      "BIAR RETRO"
+     ],
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Menurut kamu, CB100 memang diciptakan untuk selamanya? Komen, dan follow buat cerita CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "GridOto",
+     "title": [
+      "CB100",
+      "ABADI?"
+     ],
+     "badge": "SEJARAH CB",
+     "next": "Besok: setel jarak main kopling CB"
+    }
+   ]
+  }
+ ]
+}
