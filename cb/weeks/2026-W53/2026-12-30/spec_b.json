@@ -1,0 +1,242 @@
+{
+ "date": "2026-12-30",
+ "no": "38B",
+ "tag": "#SafetyRiding",
+ "post_time": "18:00",
+ "thumb_title": [
+  "HUJAN DERAS?",
+  "JANGAN NEDUH SINI"
+ ],
+ "yt_title": "Puncak Arus Libur Akhir Tahun, Kehujanan Jangan Neduh di Kolong Flyover! #shorts",
+ "caption": "Korlantas Polri memprediksi 30–31 Desember jadi puncak arus kedua libur akhir tahun. Kalau kehujanan, jangan neduh di kolong flyover: kendaraan lain bisa melaju kencang dan bikin macet. Pilih tempat lapang seperti minimarket, SPBU, atau perkantoran. Kamu biasa neduh di mana? 👇\n\n#safetyriding #musimhujan #liburakhirtahun #tipsmotor #nataru #shorts",
+ "refs": "detikNews (Korlantas Polri), GridOto",
+ "hero_prompt": "Motorcycles sheltering under a highway overpass during heavy rain, seen from behind, traffic lights blurred, evening, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Kehujanan di jalan, langsung neduh di kolong flyover? Itu bahaya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "NEDUH DI",
+      "FLYOVER?"
+     ],
+     "rain": true,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "scene": "hero_alert",
+     "text": "BAHAYA!",
+     "icon": "warn",
+     "at": 0.55
+    }
+   ]
+  },
+  {
+   "id": "nataru",
+   "vo": "Korlantas Polri memprediksi tanggal tiga puluh sampai tiga puluh satu Desember jadi puncak arus kedua libur akhir tahun.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "busy city road packed with motorcycles in evening holiday traffic, rear view, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "30-31 DES",
+      "sub": "PUNCAK ARUS KEDUA",
+      "at": 0
+     },
+     "title": [
+      "30-31 DES"
+     ],
+     "pill": "PUNCAK ARUS KEDUA"
+    }
+   ]
+  },
+  {
+   "id": "bahaya",
+   "vo": "Jalan lagi padat, terus hujan. Banyak yang berhenti di kolong flyover, sampai makan badan jalan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "riders stopped with motorcycles under an overpass during rain, spilling onto the road lane, from behind, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "icons",
+      "title": [
+       "MAKAN",
+       "BADAN JALAN"
+      ],
+      "items": [
+       {
+        "icon": "warn",
+        "x": 540,
+        "y": 1000,
+        "size": 170
+       }
+      ],
+      "rain": true,
+      "at": 0
+     },
+     "title": [
+      "MAKAN",
+      "BADAN JALAN"
+     ],
+     "color": "yellow",
+     "rain": true
+    }
+   ]
+  },
+  {
+   "id": "kencang",
+   "vo": "Padahal kendaraan lain bisa melaju kencang di situ, dan yang neduh sering nggak sadar. Bikin macet juga.",
+   "beats": [
+    {
+     "scene": "hero_alert",
+     "text": "AWAS DITABRAK!",
+     "icon": "warn",
+     "at": 0
+    },
+    {
+     "at": 0.55,
+     "scene": "icons",
+     "title": [
+      "BIKIN",
+      "MACET"
+     ],
+     "items": [
+      {
+       "icon": "warn",
+       "x": 540,
+       "y": 1000,
+       "size": 160
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tempat",
+   "vo": "Mending neduh di tempat yang aman dan lapang, kayak minimarket, SPBU, atau perkantoran yang punya parkiran.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "motorcycle parked under a convenience store canopy during rain, wet parking lot, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "checklist",
+      "title": [
+       "NEDUH DI"
+      ],
+      "items": [
+       {
+        "text": "Minimarket",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "SPBU",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Kolong flyover",
+        "mark": "x",
+        "color": "red"
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "TEMPAT",
+      "LAPANG"
+     ],
+     "color": "green",
+     "rain": true
+    },
+    {
+     "at": 0.5,
+     "scene": "checklist",
+     "title": [
+      "NEDUH DI"
+     ],
+     "items": [
+      {
+       "text": "Minimarket",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "SPBU",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Kolong flyover",
+       "mark": "x",
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jas",
+   "vo": "Paling enak, bawa jas hujan dari rumah. Jadi pas hujan turun, kamu bisa menepi di tempat aman dan langsung pakai.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "rain jacket folded under a motorcycle seat storage, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "icons",
+      "title": [
+       "BAWA",
+       "JAS HUJAN"
+      ],
+      "items": [
+       {
+        "icon": "house",
+        "x": 540,
+        "y": 1000,
+        "size": 160
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "BAWA",
+      "JAS HUJAN"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu biasa neduh di mana kalau kehujanan? Komen, dan follow biar motoran aman pas libur.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "detikNews, GridOto",
+     "title": [
+      "NEDUH",
+      "DI MANA?"
+     ],
+     "badge": "SAFETY RIDING",
+     "next": "Besok: setel klep jangan pas mesin panas"
+    }
+   ]
+  }
+ ]
+}

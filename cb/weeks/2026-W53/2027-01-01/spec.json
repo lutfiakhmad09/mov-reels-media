@@ -1,0 +1,205 @@
+{
+ "date": "2027-01-01",
+ "no": "40",
+ "tag": "#TipsMotor",
+ "post_time": "11:45",
+ "thumb_title": [
+  "4 ANGKA DI BAN",
+  "INI ARTINYA"
+ ],
+ "yt_title": "Ada 4 Angka Kecil di Dinding Ban Motor, Ternyata Ini Tanggal Lahirnya #shorts",
+ "caption": "Kode produksi ban ada di dinding ban, empat digit: dua angka awal minggu produksi, dua angka akhir tahunnya. Contoh 0425 berarti minggu ke-4 tahun 2025. Cek dulu sebelum bayar biar nggak dapat stok lama. Selamat tahun baru! Ban motor kamu buatan tahun berapa? 👇\n\n#banmotor #tipsmotor #perawatanmotor #safetyriding #hondacb #shorts",
+ "refs": "detikOto, GridOto",
+ "hero_prompt": "Macro close-up of a motorcycle tire sidewall rubber texture with embossed details, dramatic side light, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Ada empat angka kecil di dinding ban motor kamu. Itu tanggal lahirnya ban.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "4 ANGKA",
+      "DI BAN"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "scene": "wheel",
+     "title": [
+      "TANGGAL",
+      "LAHIR BAN"
+     ],
+     "at": 0.55
+    }
+   ]
+  },
+  {
+   "id": "lokasi",
+   "vo": "Kode produksi ini ada di sisi luar dinding ban, isinya empat digit angka.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "macro of a motorcycle tire sidewall, embossed rubber details, no readable text, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "wheel",
+      "title": [
+       "DINDING BAN"
+      ],
+      "label": "4 DIGIT",
+      "at": 0
+     },
+     "title": [
+      "DINDING BAN"
+     ],
+     "pill": "4 DIGIT ANGKA"
+    }
+   ]
+  },
+  {
+   "id": "baca",
+   "vo": "Dua angka pertama itu minggu produksi, dua angka terakhir tahunnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "CARA BACA"
+     ],
+     "items": [
+      {
+       "text": "2 angka awal: minggu",
+       "mark": "1",
+       "color": "orange"
+      },
+      {
+       "text": "2 angka akhir: tahun",
+       "mark": "2",
+       "color": "blue"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contoh",
+   "vo": "Contoh, kode nol empat dua lima. Artinya ban dibuat di minggu keempat tahun dua ribu dua puluh lima.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "0425",
+     "color": "yellow",
+     "sub": "MINGGU 4, TAHUN 2025"
+    },
+    {
+     "at": 0.55,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "finger pointing at the sidewall of a motorcycle tire, close-up, garage, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "MINGGU 4",
+      "sub": "TAHUN 2025",
+      "at": 0
+     },
+     "title": [
+      "MINGGU 4",
+      "TAHUN 2025"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "beli",
+   "vo": "Jadi pas beli ban, cek dulu kodenya sebelum bayar, biar nggak dapet ban stok lama.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "stack of new motorcycle tires in a tire shop, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "checklist",
+      "title": [
+       "PAS BELI BAN"
+      ],
+      "items": [
+       {
+        "text": "Cek kode dulu",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Langsung bayar",
+        "mark": "x",
+        "color": "red"
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "CEK DULU",
+      "SEBELUM BAYAR"
+     ],
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "ukuran",
+   "vo": "Bonus. Kode delapan puluh per sembilan puluh tujuh belas: delapan puluh lebar ban dalam milimeter, sembilan puluh rasio tinggi dinding, tujuh belas ukuran velg dalam inci.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "80/90-17"
+     ],
+     "items": [
+      {
+       "text": "80 = lebar (mm)",
+       "mark": "1",
+       "color": "orange"
+      },
+      {
+       "text": "90 = rasio dinding",
+       "mark": "2",
+       "color": "blue"
+      },
+      {
+       "text": "17 = velg (inci)",
+       "mark": "3",
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Selamat tahun baru! Ban kamu buatan tahun berapa? Komen, dan follow buat tips motor lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "detikOto, GridOto",
+     "title": [
+      "BAN KAMU",
+      "TAHUN BERAPA?"
+     ],
+     "badge": "SELAMAT TAHUN BARU",
+     "next": "Nanti sore: CB400 Super Four lahir lagi"
+    }
+   ]
+  }
+ ]
+}

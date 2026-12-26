@@ -1,0 +1,215 @@
+{
+ "date": "2027-01-03",
+ "no": "42B",
+ "tag": "#SafetyRiding",
+ "post_time": "18:00",
+ "thumb_title": [
+  "ARUS BALIK",
+  "BESOK PUNCAK"
+ ],
+ "yt_title": "Besok Puncak Arus Balik Libur Akhir Tahun, Cek Motor Kamu Malam Ini #shorts",
+ "caption": "Korlantas Polri memprediksi puncak arus balik libur akhir tahun jatuh pada 4 Januari 2027. Sebelum jalan, cek ban dan tekanan angin, rem, lampu dan sein, serta rantai. Kalau capek, berhenti di tempat aman dan atur jam berangkat biar nggak barengan puncak. Kamu balik kapan? 👇\n\n#arusbalik #safetyriding #liburakhirtahun #mudikmotor #tipsmotor #shorts",
+ "refs": "detikNews (Korlantas Polri)",
+ "hero_prompt": "Motorcycles riding on a long highway at dawn during holiday return traffic, seen from behind, soft morning light, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Besok, empat Januari, diprediksi jadi puncak arus balik. Motor kamu udah siap?",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "ARUS BALIK",
+      "BESOK"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "4 JANUARI",
+     "color": "yellow",
+     "sub": "PUNCAK ARUS BALIK"
+    }
+   ]
+  },
+  {
+   "id": "prediksi",
+   "vo": "Korlantas Polri memprediksi puncak arus balik libur akhir tahun jatuh di tanggal empat Januari dua ribu dua puluh tujuh.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "dense holiday traffic of motorcycles on an intercity road, rear view, morning, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "4 JAN 2027",
+      "sub": "PREDIKSI KORLANTAS",
+      "at": 0
+     },
+     "title": [
+      "4 JAN 2027"
+     ],
+     "pill": "PREDIKSI KORLANTAS"
+    }
+   ]
+  },
+  {
+   "id": "padat",
+   "vo": "Artinya jalan bakal padat. Jadi persiapan motor jangan mepet, cek dari malam ini.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "icons",
+     "title": [
+      "CEK DARI",
+      "MALAM INI"
+     ],
+     "items": [
+      {
+       "icon": "wrench",
+       "x": 540,
+       "y": 1000,
+       "size": 170
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cek",
+   "vo": "Cek empat hal: ban dan tekanan anginnya, rem depan belakang, lampu dan sein, sama rantai.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "hands checking motorcycle tire pressure with a gauge at night in a garage, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "wheel",
+      "title": [
+       "CEK BAN"
+      ],
+      "label": "TEKANAN ANGIN",
+      "at": 0
+     },
+     "title": [
+      "CEK BAN"
+     ],
+     "pill": "TEKANAN ANGIN"
+    },
+    {
+     "at": 0.35,
+     "scene": "checklist",
+     "title": [
+      "CEK MALAM INI"
+     ],
+     "items": [
+      {
+       "text": "Ban & tekanan angin",
+       "mark": "1",
+       "color": "orange"
+      },
+      {
+       "text": "Rem depan belakang",
+       "mark": "2",
+       "color": "red"
+      },
+      {
+       "text": "Lampu & sein",
+       "mark": "3",
+       "color": "blue"
+      },
+      {
+       "text": "Rantai",
+       "mark": "4",
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bengkel",
+   "vo": "Kalau ada yang janggal, rem blong atau ban benjol, jangan maksain jalan. Bawa ke bengkel dulu.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "mechanic inspecting a motorcycle brake caliper in a workshop, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "hero_alert",
+      "text": "KE BENGKEL!",
+      "icon": "wrench",
+      "at": 0
+     },
+     "title": [
+      "JANGGAL?",
+      "KE BENGKEL"
+     ],
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "badan",
+   "vo": "Badan juga penting. Kalau capek, berhenti di tempat aman, dan atur jam berangkat biar nggak barengan puncak arus.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "rider resting beside a parked motorcycle at a roadside rest area, seen from behind, helmet on the seat, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "checklist",
+      "title": [
+       "JAGA BADAN"
+      ],
+      "items": [
+       {
+        "text": "Capek? Istirahat",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Hindari jam puncak",
+        "mark": "v",
+        "color": "green"
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "CAPEK?",
+      "ISTIRAHAT"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu balik kapan? Komen, dan follow buat tips aman motoran lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "detikNews",
+     "title": [
+      "KAMU BALIK",
+      "KAPAN?"
+     ],
+     "badge": "SAFETY RIDING",
+     "next": "Minggu depan: tips CB lainnya"
+    }
+   ]
+  }
+ ]
+}

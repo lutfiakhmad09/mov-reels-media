@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-29",
+ "no": "37",
+ "tag": "#MitosFakta",
+ "post_time": "11:45",
+ "thumb_title": [
+  "OLI HITAM",
+  "WAJIB GANTI?"
+ ],
+ "yt_title": "Oli Motor Udah Hitam Pekat, Berarti Wajib Ganti? Mitos atau Fakta #shorts",
+ "caption": "Oli hitam belum tentu rusak. Oli ikut menyerap panas dari ruang bakar sehingga warnanya berubah, dan sebagai pembersih ia mengikat kotoran, jadi oli bekas hitam justru tanda bekerja. Patokan ganti oli tetap jadwal di buku servis. Kamu ganti oli lihat warna atau kilometer? 👇\n\n#olimotor #mitosfakta #perawatanmotor #tipsmotor #hondacb #shorts",
+ "refs": "Otomotifnet",
+ "hero_prompt": "Dark used engine oil draining from a motorcycle engine into a drain pan, close-up, workshop light, dramatic, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Oli motor udah hitam, berarti harus langsung ganti? Belum tentu.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "OLI HITAM",
+      "= RUSAK?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "BELUM TENTU!",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "mitos",
+   "vo": "Banyak yang ngira, oli warna hitam itu tanda olinya udah rusak.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "mythfact",
+     "myth": "Oli hitam\n= oli rusak",
+     "fact": "Belum tentu!"
+    }
+   ]
+  },
+  {
+   "id": "panas",
+   "vo": "Faktanya, oli ikut nyerap panas dari ruang bakar. Proses ini yang bikin warnanya berubah, dari coklat bening jadi hitam pekat.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "fresh amber motor oil being poured into a motorcycle engine filler, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "icons",
+      "title": [
+       "COKLAT",
+       "BENING"
+      ],
+      "items": [
+       {
+        "icon": "oil",
+        "x": 540,
+        "y": 1000,
+        "size": 170
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "AWALNYA",
+      "COKLAT BENING"
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "black used motor oil dripping from a drain bolt into a pan, macro, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "icons",
+      "title": [
+       "JADI",
+       "HITAM PEKAT"
+      ],
+      "items": [
+       {
+        "icon": "drop",
+        "x": 540,
+        "y": 1000,
+        "size": 170
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "JADI",
+      "HITAM PEKAT"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "bersih",
+   "vo": "Oli juga berfungsi sebagai pembersih. Jadi oli bekas yang hitam dan kotor justru tanda dia kerja maksimal.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "KERJA",
+     "color": "green",
+     "sub": "OLI JUGA PEMBERSIH"
+    },
+    {
+     "at": 0.5,
+     "scene": "bigtext",
+     "text": "MAKSIMAL",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "id": "patokan",
+   "vo": "Terus patokannya apa? Ikutin jadwal ganti oli di buku servis motor kamu, jangan cuma lihat warna.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "PATOKAN"
+     ],
+     "items": [
+      {
+       "text": "Jadwal buku servis",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Cek level oli",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Cuma lihat warna",
+       "mark": "x",
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bengkel",
+   "vo": "Kalau ragu sama kondisi oli atau ada gejala aneh di mesin, langsung cek ke bengkel.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "mechanic hands checking engine oil level with a dipstick on a motorcycle in a workshop, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "icons",
+      "title": [
+       "RAGU?",
+       "KE BENGKEL"
+      ],
+      "items": [
+       {
+        "icon": "wrench",
+        "x": 540,
+        "y": 1000,
+        "size": 170
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "RAGU?",
+      "KE BENGKEL"
+     ],
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu ganti oli lihat warna atau kilometer? Komen, dan follow buat bongkar mitos motor lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "Otomotifnet",
+     "title": [
+      "WARNA ATAU",
+      "KILOMETER?"
+     ],
+     "badge": "MITOS VS FAKTA",
+     "next": "Nanti sore: restorasi CB100, part asli atau replika?"
+    }
+   ]
+  }
+ ]
+}

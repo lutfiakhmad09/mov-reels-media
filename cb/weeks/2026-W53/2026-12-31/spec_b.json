@@ -1,0 +1,184 @@
+{
+ "date": "2026-12-31",
+ "no": "39B",
+ "tag": "#AturanJalan",
+ "post_time": "18:00",
+ "thumb_title": [
+  "MALAM TAHUN BARU",
+  "KNALPOT BRONG?"
+ ],
+ "yt_title": "Malam Tahun Baru Pakai Knalpot Brong? Siap-Siap Ditilang, Ini Aturannya #shorts",
+ "caption": "Knalpot tidak standar melanggar Pasal 106 UU 22/2009 dan bisa dikenai Pasal 285 ayat 1: kurungan paling lama 1 bulan atau denda paling banyak Rp250 ribu. Batas bising motor 80–175 cc 80 dB, di atas 175 cc 83 dB. Rayakan tahun baru pakai knalpot standar, tanpa konvoi. Kamu tahun baruan di mana? 👇\n\n#knalpotbrong #tahunbaru #aturanjalan #safetyriding #tipsmotor #shorts",
+ "refs": "detikOto, GridOto",
+ "hero_prompt": "City street at night with distant fireworks in the sky, a parked motorcycle seen from behind with standard exhaust, bokeh lights, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Malam tahun baru mau pamer suara knalpot brong? Siap-siap ditilang.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "KNALPOT",
+      "BRONG?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "scene": "hero_alert",
+     "text": "DITILANG!",
+     "icon": "warn",
+     "at": 0.55
+    }
+   ]
+  },
+  {
+   "id": "imbauan",
+   "vo": "Akhir tahun lalu, Ditlantas Polda Metro Jaya ngimbau warga nggak pakai knalpot brong, nggak konvoi, dan polisi nindak balap liar.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "police traffic checkpoint at night with traffic cones and blurred lights, no people faces, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "hero_alert",
+      "text": "RAZIA!",
+      "icon": "warn",
+      "at": 0
+     },
+     "title": [
+      "DIAWASI",
+      "POLISI"
+     ],
+     "pill": "NO KONVOI, NO BRONG",
+     "pill_color": "red"
+    }
+   ]
+  },
+  {
+   "id": "pasal",
+   "vo": "Aturannya jelas. Knalpot nggak standar melanggar Pasal seratus enam UU dua puluh dua tahun dua ribu sembilan, dan bisa kena Pasal dua ratus delapan puluh lima ayat satu.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "PASAL 285",
+     "color": "orange",
+     "sub": "UU 22/2009"
+    }
+   ]
+  },
+  {
+   "id": "denda",
+   "vo": "Ancamannya kurungan paling lama satu bulan, atau denda paling banyak dua ratus lima puluh ribu rupiah.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "RP250 RIBU",
+     "color": "red",
+     "sub": "ATAU KURUNGAN 1 BULAN"
+    }
+   ]
+  },
+  {
+   "id": "db",
+   "vo": "Batas bisingnya juga diatur. Motor delapan puluh sampai seratus tujuh puluh lima cc maksimal delapan puluh desibel. Di atas seratus tujuh puluh lima cc, delapan puluh tiga desibel.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "gauge",
+     "title": [
+      "BATAS BISING"
+     ],
+     "value": [
+      0.2,
+      0.8
+     ],
+     "gauge_text": "80-175CC: 80dB",
+     "gauge_color": "orange"
+    },
+    {
+     "at": 0.55,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "close-up of a standard chrome motorcycle muffler, clean, street at dusk, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "83 dB",
+      "sub": "DI ATAS 175 CC",
+      "at": 0
+     },
+     "title": [
+      "DI ATAS 175CC"
+     ],
+     "pill": "MAKS 83 dB"
+    }
+   ]
+  },
+  {
+   "id": "standar",
+   "vo": "Jadi rayain tahun baru pakai knalpot standar, nggak usah konvoi, dan pulang dengan selamat.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "motorcycle riding calmly on a city road at night with distant fireworks, rear view, rider wearing helmet, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "checklist",
+      "title": [
+       "TAHUN BARU"
+      ],
+      "items": [
+       {
+        "text": "Knalpot standar",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Nggak konvoi",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Pulang selamat",
+        "mark": "v",
+        "color": "green"
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "PULANG",
+      "SELAMAT"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu tahun baruan di mana? Komen, dan follow buat info aturan jalan lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "detikOto, GridOto",
+     "title": [
+      "TAHUN BARUAN",
+      "DI MANA?"
+     ],
+     "badge": "ATURAN JALAN",
+     "next": "Besok: 4 angka rahasia di ban motor"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "date": "2026-12-30",
+ "no": "38",
+ "tag": "#TipsMotor",
+ "post_time": "11:45",
+ "thumb_title": [
+  "CELAH BUSI",
+  "NGARUH TENAGA"
+ ],
+ "yt_title": "Celah Busi Ternyata Ngaruh ke Tenaga Motor, Segini Ukuran Standarnya #shorts",
+ "caption": "Celah busi standar umumnya sekitar 0,6–0,9 mm, sedangkan busi bercelah lebar (misalnya iridium) sekitar 1,0–1,3 mm. Celah lebar bikin api lebih besar, asal koil prima. Busi aus juga bikin celah melebar dan api tidak fokus. Ukuran pasti ikuti buku manual. Terakhir ganti busi kapan? 👇\n\n#busimotor #tipsmotor #perawatanmotor #hondacb #motorkarbu #shorts",
+ "refs": "GridOto",
+ "hero_prompt": "Macro shot of a motorcycle spark plug electrode with a tiny spark, dark background, dramatic light, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Celah busi cuma setipis kertas, tapi ngaruh ke tenaga motor kamu.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "CELAH BUSI",
+      "NGARUH?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "scene": "plug",
+     "title": [
+      "SETIPIS",
+      "KERTAS"
+     ],
+     "at": 0.55
+    }
+   ]
+  },
+  {
+   "id": "standar",
+   "vo": "Celah busi standar umumnya sekitar nol koma enam sampai nol koma sembilan milimeter.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "macro close-up of a spark plug electrode gap, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "plug",
+      "title": [
+       "STANDAR"
+      ],
+      "big": "0,6-0,9 MM",
+      "at": 0
+     },
+     "title": [
+      "STANDAR"
+     ],
+     "pill": "0,6-0,9 MM"
+    }
+   ]
+  },
+  {
+   "id": "lebar",
+   "vo": "Ada juga busi bercelah lebar, sekitar satu sampai satu koma tiga milimeter, contohnya busi iridium.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "new iridium spark plug lying on a clean workbench, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "1,0-1,3 MM",
+      "sub": "CELAH LEBAR",
+      "at": 0
+     },
+     "title": [
+      "CELAH LEBAR"
+     ],
+     "pill": "1,0-1,3 MM",
+     "pill_color": "blue"
+    }
+   ]
+  },
+  {
+   "id": "efek",
+   "vo": "Celah lebar bikin api lebih besar. Pembakaran lebih maksimal, tenaga dan torsi terasa lebih enak.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "plug",
+     "title": [
+      "API LEBIH",
+      "BESAR"
+     ],
+     "big": "LEBIH MAKSIMAL",
+     "big_color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "syarat",
+   "vo": "Tapi syaratnya, koil harus prima. Kalau koil lemah, jangan asal ganti busi celah lebar.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "SYARATNYA"
+     ],
+     "items": [
+      {
+       "text": "Koil prima",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Asal ganti busi",
+       "mark": "x",
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aus",
+   "vo": "Busi aus juga bikin celah melebar sendiri, karena elektroda massanya terkikis. Akibatnya api jadi nggak fokus.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "worn old spark plug with eroded electrode and carbon deposits, macro, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "plug",
+      "title": [
+       "BUSI AUS"
+      ],
+      "crack": 0.5,
+      "at": 0
+     },
+     "title": [
+      "BUSI AUS"
+     ],
+     "pill": "API NGGAK FOKUS",
+     "pill_color": "red"
+    }
+   ]
+  },
+  {
+   "id": "manual",
+   "vo": "Ukuran pastinya ikutin buku manual motor kamu. Kalau ragu, cek ke bengkel.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "mechanic hands measuring a spark plug gap with a feeler gauge, workshop, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "icons",
+      "title": [
+       "IKUT",
+       "MANUAL"
+      ],
+      "items": [
+       {
+        "icon": "wrench",
+        "x": 540,
+        "y": 1000,
+        "size": 170
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "IKUT",
+      "BUKU MANUAL"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Terakhir ganti busi kapan? Komen, dan follow buat tips motor lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "GridOto",
+     "title": [
+      "TERAKHIR",
+      "GANTI BUSI?"
+     ],
+     "badge": "TIPS MOTOR",
+     "next": "Nanti sore: jangan neduh di kolong flyover"
+    }
+   ]
+  }
+ ]
+}

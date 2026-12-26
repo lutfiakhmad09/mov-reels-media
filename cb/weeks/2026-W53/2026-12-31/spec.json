@@ -1,0 +1,262 @@
+{
+ "date": "2026-12-31",
+ "no": "39",
+ "tag": "#RawatCB",
+ "post_time": "11:45",
+ "thumb_title": [
+  "SETEL KLEP",
+  "PAS MESIN PANAS?"
+ ],
+ "yt_title": "Setel Klep Motor CB Pas Mesin Masih Panas? Bisa Meleset, Ini Alasannya #shorts",
+ "caption": "Setel klep wajib saat mesin dingin, karena logam memuai saat panas dan setelan bisa meleset. Alatnya feeler gauge, ukurannya ikuti buku manual. Klep terlalu rapat bikin boros, kompresi bocor, susah hidup; terlalu renggang bikin berisik, cepat panas, cepat aus. Belum pernah? Serahkan ke mekanik. Kamu setel sendiri atau ke bengkel? 👇\n\n#hondacb #setelklep #rawatcb #motorklasik #tipsmotor #shorts",
+ "refs": "GridOto",
+ "hero_prompt": "Close-up of a classic air-cooled single cylinder motorcycle engine cylinder head with valve covers, workshop light, dramatic, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Setel klep pas mesin masih panas? Hasilnya bisa meleset.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "SETEL KLEP",
+      "PAS PANAS?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "scene": "hero_alert",
+     "text": "BISA MELESET!",
+     "icon": "warn",
+     "at": 0.55
+    }
+   ]
+  },
+  {
+   "id": "dingin",
+   "vo": "Mesin wajib dingin. Pas panas, logam memuai, jadi celah klep bisa kebaca beda dan setelannya nggak akurat.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "air-cooled motorcycle engine cylinder fins close-up, cool morning light in a garage, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "MESIN DINGIN",
+      "sub": "LOGAM MEMUAI SAAT PANAS",
+      "color": "blue",
+      "at": 0
+     },
+     "title": [
+      "MESIN",
+      "WAJIB DINGIN"
+     ],
+     "color": "yellow"
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "MEMUAI",
+     "color": "red",
+     "sub": "SAAT PANAS"
+    }
+   ]
+  },
+  {
+   "id": "alat",
+   "vo": "Alatnya feeler gauge, bilah tipis yang diselipin di antara ujung klep dan baut penyetel.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "set of metal feeler gauge blades fanned out on a workbench, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "icons",
+      "title": [
+       "FEELER",
+       "GAUGE"
+      ],
+      "items": [
+       {
+        "icon": "wrench",
+        "x": 540,
+        "y": 1000,
+        "size": 170
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "FEELER",
+      "GAUGE"
+     ],
+     "pill": "BILAH TIPIS"
+    }
+   ]
+  },
+  {
+   "id": "ukuran",
+   "vo": "Ukuran celahnya beda tiap motor. Patokannya buku manual pabrikan, jangan kira-kira.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "IKUT MANUAL",
+     "color": "yellow",
+     "sub": "BEDA TIAP MOTOR"
+    }
+   ]
+  },
+  {
+   "id": "rapat",
+   "vo": "Kalau terlalu rapat, bensin boros, kompresi bisa bocor, dan mesin susah hidup.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "TERLALU RAPAT"
+     ],
+     "items": [
+      {
+       "text": "Bensin boros",
+       "mark": "x",
+       "color": "red"
+      },
+      {
+       "text": "Kompresi bocor",
+       "mark": "x",
+       "color": "red"
+      },
+      {
+       "text": "Susah hidup",
+       "mark": "x",
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "renggang",
+   "vo": "Kalau terlalu renggang, mesin lebih berisik, cepat panas, dan komponen cepat aus.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "mechanic hands adjusting a motorcycle valve tappet screw with a small wrench, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "checklist",
+      "title": [
+       "TERLALU RENGGANG"
+      ],
+      "items": [
+       {
+        "text": "Mesin berisik",
+        "mark": "x",
+        "color": "red"
+       },
+       {
+        "text": "Cepat panas",
+        "mark": "x",
+        "color": "red"
+       },
+       {
+        "text": "Cepat aus",
+        "mark": "x",
+        "color": "red"
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "TERLALU",
+      "RENGGANG"
+     ],
+     "color": "orange"
+    },
+    {
+     "at": 0.45,
+     "scene": "checklist",
+     "title": [
+      "TERLALU RENGGANG"
+     ],
+     "items": [
+      {
+       "text": "Mesin berisik",
+       "mark": "x",
+       "color": "red"
+      },
+      {
+       "text": "Cepat panas",
+       "mark": "x",
+       "color": "red"
+      },
+      {
+       "text": "Cepat aus",
+       "mark": "x",
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bengkel",
+   "vo": "Belum pernah nyetel sendiri? Serahin ke mekanik yang paham, salah setel bisa bikin mesin rusak.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "classic motorcycle on a stand in a tidy workshop, mechanic tools nearby, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "icons",
+      "title": [
+       "KE MEKANIK"
+      ],
+      "items": [
+       {
+        "icon": "garage",
+        "x": 540,
+        "y": 1000,
+        "size": 170
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "SERAHIN KE",
+      "MEKANIK"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu setel klep sendiri atau ke bengkel? Komen, dan follow buat tips rawat CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "GridOto",
+     "title": [
+      "SENDIRI ATAU",
+      "BENGKEL?"
+     ],
+     "badge": "RAWAT CB",
+     "next": "Nanti sore: knalpot brong malam tahun baru"
+    }
+   ]
+  }
+ ]
+}

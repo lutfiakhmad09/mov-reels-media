@@ -1,0 +1,202 @@
+{
+ "date": "2027-01-01",
+ "no": "40B",
+ "tag": "#SejarahCB",
+ "post_time": "18:00",
+ "thumb_title": [
+  "CB400 SUPER FOUR",
+  "LAHIR LAGI"
+ ],
+ "yt_title": "Honda CB400 Super Four Sempat Tamat 2022, Kini Lahir Lagi Pakai E-Clutch #shorts",
+ "caption": "CB400 Super Four dikenalkan tahun 1992 dan produksinya berhenti 2022. Agustus 2026 Honda membahas CB400 Super Four E-Clutch generasi baru: dikembangkan dari nol, mesin empat silinder baru kelas 400–500 cc, throttle by wire, sekitar 14 kg lebih ringan, fokus awal Jepang dan Asia. Kamu pengin ini masuk Indonesia? 👇\n\n#hondacb #cb400 #sejarahcb #motor4silinder #sejarahmotor #shorts",
+ "refs": "Honda Global (global.honda)",
+ "hero_prompt": "A modern naked inline-four motorcycle with a classic round headlight parked on a Tokyo street at night, neon reflections on wet asphalt, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Legenda empat silinder Honda yang sempat tamat, sekarang lahir lagi.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "CB400",
+      "SUPER FOUR"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "LAHIR LAGI",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "sejarah",
+   "vo": "CB400 Super Four pertama kali dikenalin tahun sembilan puluh dua, dan produksinya berhenti tahun dua ribu dua puluh dua.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "classic 1990s style naked inline-four motorcycle parked on a quiet street, side view, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "1992-2022",
+      "sub": "SUPER FOUR LAMA",
+      "at": 0
+     },
+     "title": [
+      "1992-2022"
+     ],
+     "pill": "GENERASI LAMA"
+    }
+   ]
+  },
+  {
+   "id": "baru",
+   "vo": "Agustus dua ribu dua puluh enam, Honda ngenalin CB400 Super Four E-Clutch generasi baru.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "2026",
+     "color": "orange",
+     "sub": "E-CLUTCH GENERASI BARU"
+    }
+   ]
+  },
+  {
+   "id": "bukan",
+   "vo": "Kata Honda, ini bukan sekadar penerus. Motornya dikembangin dari nol, pakai mesin empat silinder baru kelas empat ratus sampai lima ratus cc.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "close-up of a modern inline four-cylinder motorcycle engine with four exhaust headers, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "piston",
+      "title": [
+       "DARI NOL"
+      ],
+      "at": 0
+     },
+     "title": [
+      "DIKEMBANGIN",
+      "DARI NOL"
+     ],
+     "pill": "4 SILINDER 400-500CC"
+    }
+   ]
+  },
+  {
+   "id": "eclutch",
+   "vo": "E-Clutch bikin pindah gigi tanpa narik kopling. Tapi kalau tuas kopling ditarik, langsung balik ke mode manual.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "gloved hand near a motorcycle clutch lever on the handlebar, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "icons",
+      "title": [
+       "E-CLUTCH"
+      ],
+      "items": [
+       {
+        "icon": "check",
+        "x": 540,
+        "y": 1000,
+        "size": 160
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "E-CLUTCH"
+     ],
+     "pill": "TARIK KOPLING = MANUAL",
+     "pill_color": "blue"
+    }
+   ]
+  },
+  {
+   "id": "fitur",
+   "vo": "Ada throttle by wire, knalpot empat pipa, dan bobotnya sekitar empat belas kilo lebih ringan dari model lama.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "FITUR"
+     ],
+     "items": [
+      {
+       "text": "Throttle by wire",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Knalpot 4 pipa",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Lebih ringan ±14 kg",
+       "mark": "v",
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pasar",
+   "vo": "Fokus awalnya Jepang dan pasar Asia lain. Nantinya seri CB400 baru juga bakal dibawa ke pasar global.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "new naked motorcycle on display under showroom spotlights, side view, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "JEPANG & ASIA",
+      "sub": "LALU GLOBAL",
+      "at": 0
+     },
+     "title": [
+      "JEPANG &",
+      "ASIA DULU"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu pengin ini masuk Indonesia? Komen, dan follow buat sejarah CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "Honda Global",
+     "title": [
+      "MASUK",
+      "INDONESIA?"
+     ],
+     "badge": "SEJARAH CB",
+     "next": "Besok: CB150 Verza klaim irit segini"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "date": "2026-12-28",
+ "no": "36B",
+ "tag": "#SejarahCB",
+ "post_time": "18:00",
+ "thumb_title": [
+  "CB 4 SILINDER",
+  "PERTAMA DUNIA"
+ ],
+ "yt_title": "Honda CB750 Four 1969, Motor Produksi Massal 750 cc 4 Silinder Pertama di Dunia #shorts",
+ "caption": "Tahun 1969 Honda merilis CB750 Four: mesin 750 cc empat silinder OHC berpendingin udara, 67 PS, rem depan cakram, dan di Amerika dijual 1.495 dolar saat moge lain 2.800–4.000 dolar. Kelas ini sampai dijuluki \"Nanahan\" di Jepang. Menurut kamu ini CB paling legendaris? 👇\n\n#hondacb #cb750 #sejarahmotor #motorklasik #sejarahcb #shorts",
+ "refs": "Honda Global (global.honda)",
+ "hero_prompt": "A classic late-1960s four-cylinder motorcycle with four chrome exhaust pipes parked on an old city street at golden hour, low angle, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Tahun enam sembilan, Honda bikin motor yang ngubah dunia moge. Namanya CB750 Four.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "CB750 FOUR",
+      "1969"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.6,
+     "scene": "bigtext",
+     "text": "UBAH DUNIA",
+     "color": "yellow",
+     "sub": "MOGE 1969"
+    }
+   ]
+  },
+  {
+   "id": "mesin",
+   "vo": "Mesinnya 750 cc, empat silinder, empat tak, pendingin udara. Tenaganya enam puluh tujuh PS di delapan ribu rpm.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "close-up of a classic air-cooled inline four-cylinder motorcycle engine with cooling fins and chrome covers, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "piston",
+      "title": [
+       "4 SILINDER",
+       "750 CC"
+      ],
+      "at": 0
+     },
+     "title": [
+      "4 SILINDER",
+      "750 CC"
+     ],
+     "pill": "67 PS / 8.000 RPM"
+    }
+   ]
+  },
+  {
+   "id": "pertama",
+   "vo": "Menurut Honda, ini motor produksi massal pertama di dunia dengan mesin 750 cc empat silinder OHC.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "PERTAMA",
+     "color": "yellow",
+     "sub": "750 CC 4 SILINDER OHC"
+    },
+    {
+     "at": 0.55,
+     "scene": "icons",
+     "title": [
+      "PRODUKSI",
+      "MASSAL"
+     ],
+     "items": [
+      {
+       "icon": "garage",
+       "x": 540,
+       "y": 1000,
+       "size": 170
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cakram",
+   "vo": "Honda juga nyebut CB750 Four sebagai motor pertama yang nawarin rem cakram, dipasang di roda depan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "close-up of a vintage motorcycle front disc brake and brake caliper on a chrome spoke wheel, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "wheel",
+      "title": [
+       "REM CAKRAM",
+       "DEPAN"
+      ],
+      "label": "1969",
+      "at": 0
+     },
+     "title": [
+      "REM CAKRAM",
+      "DEPAN"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "harga",
+   "vo": "Di Amerika harganya seribu empat ratus sembilan puluh lima dolar. Padahal moge lain waktu itu dijual dua ribu delapan ratus sampai empat ribu dolar.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "vintage 1960s motorcycle dealership showroom with classic motorcycles lined up, warm tungsten light, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "$1.495",
+      "sub": "MOGE LAIN $2.800-4.000",
+      "at": 0
+     },
+     "title": [
+      "CUMA",
+      "$1.495"
+     ],
+     "color": "yellow"
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "$1.495",
+     "color": "yellow",
+     "sub": "MOGE LAIN $2.800-4.000"
+    }
+   ]
+  },
+  {
+   "id": "balap",
+   "vo": "Di lintasan juga ganas. Juara Suzuka sepuluh jam tahun enam sembilan, lalu menang Daytona dua ratus tahun tujuh puluh.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "vintage motorcycle racing on a race track in the 1970s, motion blur, rider in helmet seen from behind, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "checklist",
+      "title": [
+       "JUARA"
+      ],
+      "items": [
+       {
+        "text": "Suzuka 10 Jam 1969",
+        "mark": "1",
+        "color": "orange"
+       },
+       {
+        "text": "Daytona 200 1970",
+        "mark": "1",
+        "color": "blue"
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "JUARA",
+      "BALAP"
+     ],
+     "pill": "SUZUKA & DAYTONA"
+    }
+   ]
+  },
+  {
+   "id": "nanahan",
+   "vo": "Gara-gara motor ini, di Jepang kelas tujuh ratus lima puluh cc sampai dapet julukan Nanahan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "NANAHAN",
+     "color": "orange",
+     "sub": "JULUKAN KELAS 750 CC"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Menurut kamu, ini CB paling legendaris? Komen, dan follow buat sejarah CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "Honda Global",
+     "title": [
+      "CB PALING",
+      "LEGEND?"
+     ],
+     "badge": "SEJARAH CB",
+     "next": "Besok: oli hitam wajib ganti?"
+    }
+   ]
+  }
+ ]
+}

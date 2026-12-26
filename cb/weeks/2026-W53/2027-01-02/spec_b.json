@@ -1,0 +1,226 @@
+{
+ "date": "2027-01-02",
+ "no": "41B",
+ "tag": "#SejarahCB",
+ "post_time": "18:00",
+ "thumb_title": [
+  "CB100 BARU",
+  "MASIH DIJUAL?"
+ ],
+ "yt_title": "Honda CB100 Ternyata Masih Dijual Baru Tahun 2026, Tapi Bukan di Indonesia #shorts",
+ "caption": "Di Chili, Honda memasukkan CB100 ke portofolio 2026: mesin 98,98 cc satu silinder OHC berpendingin udara, karburator 17 mm, 7,1 HP, 4 percepatan, rem tromol dengan CBS, bobot 99 kg, tangki 9 liter, klaim 60 km/liter. Ini CB100 modern, bukan CB100 K0–K5 lawas. Kalau dijual di sini, kamu mau? 👇\n\n#hondacb #cb100 #motorklasik #sejarahcb #motorjadul #shorts",
+ "refs": "Chileautos",
+ "hero_prompt": "A modern small classic-style motorcycle with round headlight and spoke wheels parked on a sunny South American street with colorful houses, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Honda CB100 ternyata masih dijual baru di tahun dua ribu dua puluh enam. Tapi bukan di sini.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "CB100 BARU",
+      "2026?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.6,
+     "scene": "bigtext",
+     "text": "MASIH DIJUAL",
+     "color": "yellow",
+     "sub": "TAPI BUKAN DI SINI"
+    }
+   ]
+  },
+  {
+   "id": "chili",
+   "vo": "Di Chili, Honda masukin CB100 ke jajaran motor dua ribu dua puluh enam, bareng CB125 Hornet dan SP160.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "small classic-style motorcycle parked on a colorful street in a South American city, daytime, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "CHILI",
+      "sub": "PORTOFOLIO 2026",
+      "at": 0
+     },
+     "title": [
+      "DI CHILI"
+     ],
+     "pill": "PORTOFOLIO 2026"
+    }
+   ]
+  },
+  {
+   "id": "mesin",
+   "vo": "Mesinnya sembilan puluh delapan koma sembilan delapan cc, satu silinder, OHC, pendingin udara, dan masih pakai karburator tujuh belas milimeter.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "close-up of a small carburetor on an air-cooled single cylinder motorcycle engine, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "piston",
+      "title": [
+       "98,98 CC"
+      ],
+      "at": 0
+     },
+     "title": [
+      "98,98 CC"
+     ],
+     "pill": "KARBU 17 MM"
+    }
+   ]
+  },
+  {
+   "id": "tenaga",
+   "vo": "Tenaganya tujuh koma satu HP di tujuh ribu lima ratus rpm, torsi delapan koma nol lima Newton meter, transmisi empat percepatan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "gauge",
+     "title": [
+      "7,1 HP"
+     ],
+     "value": [
+      0.15,
+      0.6
+     ],
+     "gauge_text": "7.500 RPM",
+     "gauge_color": "orange"
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "4 SPEED",
+     "color": "yellow",
+     "sub": "8,05 NM"
+    }
+   ]
+  },
+  {
+   "id": "klasik",
+   "vo": "Remnya tromol depan belakang dengan CBS, lampu bohlam, panel analog. Bobotnya sembilan puluh sembilan kilo, tangki sembilan liter.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "drum brake hub on a spoke wheel of a small motorcycle, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "checklist",
+      "title": [
+       "SERBA KLASIK"
+      ],
+      "items": [
+       {
+        "text": "Rem tromol + CBS",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Panel analog",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Bobot 99 kg",
+        "mark": "v",
+        "color": "green"
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "SERBA",
+      "KLASIK"
+     ],
+     "color": "yellow"
+    },
+    {
+     "at": 0.45,
+     "scene": "checklist",
+     "title": [
+      "SERBA KLASIK"
+     ],
+     "items": [
+      {
+       "text": "Tromol + CBS",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Panel analog",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "99 kg, tangki 9 L",
+       "mark": "v",
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "irit",
+   "vo": "Klaim iritnya enam puluh kilometer per liter. Tapi inget, ini CB100 modern ya, bukan CB100 lawas K nol sampai K lima yang kita kenal.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "60 KM/L",
+     "color": "green",
+     "sub": "KLAIM PABRIKAN"
+    },
+    {
+     "at": 0.5,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "analog speedometer of a small classic motorcycle, close-up, soft light, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "CB100 MODERN",
+      "sub": "BUKAN K0-K5",
+      "at": 0
+     },
+     "title": [
+      "CB100",
+      "MODERN"
+     ],
+     "pill": "BUKAN K0-K5",
+     "pill_color": "blue"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kalau dijual di Indonesia, kamu mau beli? Komen, dan follow buat cerita CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "Chileautos",
+     "title": [
+      "KAMU",
+      "MAU BELI?"
+     ],
+     "badge": "SEJARAH CB",
+     "next": "Besok: CB150R StreetFire 2026"
+    }
+   ]
+  }
+ ]
+}

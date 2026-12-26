@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-29",
+ "no": "37B",
+ "tag": "#RestorasiCB",
+ "post_time": "18:00",
+ "thumb_title": [
+  "PART CB100",
+  "ASLI ATAU KW?"
+ ],
+ "yt_title": "Restorasi Honda CB100: Pilih Part Replika atau Original NOS? Bedanya Jauh #shorts",
+ "caption": "CB100 masuk Indonesia tahun 1972 dan diproduksi sampai 1985, kodenya dari K0 sampai K5. Saat restorasi, part yang hilang bisa diganti replika atau original NOS (new old stock). Di data GridOto 2018 selisihnya bisa jauh, jadi cek harga terbaru sebelum beli. Kamu tim orisinal atau replika? 👇\n\n#hondacb #cb100 #restorasimotor #motorklasik #motorjadul #shorts",
+ "refs": "GridOto",
+ "hero_prompt": "Classic 1970s small motorcycle being restored in a home workshop, fuel tank and parts on a workbench, warm light, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Mau restorasi CB100? Kamu bakal ketemu dua pilihan part. Replika, atau original NOS.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "RESTORASI",
+      "CB100"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "REPLIKA",
+     "color": "yellow",
+     "sub": "ATAU NOS?"
+    }
+   ]
+  },
+  {
+   "id": "sejarah",
+   "vo": "CB100 masuk Indonesia tahun tujuh puluh dua, dan diproduksi sampai delapan puluh lima. Kodenya dari K nol sampai K lima.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "fuel tank of a classic 1970s motorcycle with chrome tank pads in a workshop, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "1972-1985",
+      "sub": "K0 SAMPAI K5",
+      "at": 0
+     },
+     "title": [
+      "1972-1985"
+     ],
+     "pill": "K0 SAMPAI K5"
+    }
+   ]
+  },
+  {
+   "id": "part",
+   "vo": "Pas direstorasi, biasanya ada part yang hilang, atau udah nggak layak pakai, jadi harus diganti.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "disassembled old motorcycle parts laid out on a wooden workbench, rusty and chrome pieces, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "icons",
+      "title": [
+       "PART HILANG",
+       "ATAU RUSAK"
+      ],
+      "items": [
+       {
+        "icon": "wrench",
+        "x": 540,
+        "y": 1000,
+        "size": 170
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "PART HILANG",
+      "ATAU RUSAK"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "nos",
+   "vo": "NOS itu singkatan new old stock. Part orisinal lama yang belum pernah dipakai.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "NOS",
+     "color": "yellow",
+     "sub": "NEW OLD STOCK"
+    },
+    {
+     "at": 0.5,
+     "scene": "bigtext",
+     "text": "ORISINAL",
+     "color": "green",
+     "sub": "BELUM PERNAH DIPAKAI"
+    }
+   ]
+  },
+  {
+   "id": "harga",
+   "vo": "Selisihnya bisa jauh. Di data GridOto tahun dua ribu delapan belas, boks aki replika sembilan puluh ribu, yang original NOS satu koma dua juta.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "old motorcycle battery box side cover in original paint, close-up on a workbench, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "bigtext",
+      "text": "BOKS AKI",
+      "sub": "DATA 2018",
+      "at": 0
+     },
+     "title": [
+      "BOKS AKI"
+     ],
+     "pill": "DATA 2018"
+    },
+    {
+     "at": 0.45,
+     "scene": "checklist",
+     "title": [
+      "BOKS AKI (2018)"
+     ],
+     "items": [
+      {
+       "text": "Replika: Rp90 ribu",
+       "mark": "1",
+       "color": "blue"
+      },
+      {
+       "text": "NOS: Rp1,2 juta",
+       "mark": "2",
+       "color": "orange"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cek",
+   "vo": "Itu data lama ya, harga sekarang pasti beda. Jadi cek ketersediaan dan harga terbaru sebelum beli.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "hands holding a vintage round motorcycle headlight shell, restoration workshop, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "checklist",
+      "title": [
+       "SEBELUM BELI"
+      ],
+      "items": [
+       {
+        "text": "Cek harga terbaru",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Cek kondisi part",
+        "mark": "v",
+        "color": "green"
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "CEK HARGA",
+      "TERBARU"
+     ],
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu tim part orisinal atau replika? Komen, dan follow buat cerita restorasi CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "GridOto",
+     "title": [
+      "ORISINAL ATAU",
+      "REPLIKA?"
+     ],
+     "badge": "RESTORASI CB",
+     "next": "Besok: celah busi ngaruh ke tenaga"
+    }
+   ]
+  }
+ ]
+}

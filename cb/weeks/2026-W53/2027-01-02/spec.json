@@ -1,0 +1,244 @@
+{
+ "date": "2027-01-02",
+ "no": "41",
+ "tag": "#TipsCB",
+ "post_time": "11:45",
+ "thumb_title": [
+  "CB150 VERZA",
+  "IRIT SEGINI?"
+ ],
+ "yt_title": "Honda CB150 Verza 2026: Klaim Irit 43,5 Km per Liter, Ini Speknya #shorts",
+ "caption": "CB150 Verza pakai mesin 149 cc SOHC berpendingin udara, injeksi PGM-FI, 13,04 PS dan 12,73 Nm, klaim konsumsi 43,5 km/liter (ECE R40). Per April 2026 harga OTR Jakarta Rp24,36 juta (spoke) dan Rp24,99 juta (cast), bisa beda tiap dealer. Menurut kamu, Verza penerus semangat CB lawas? 👇\n\n#hondacb #cb150verza #motorlaki #tipsmotor #hondaindonesia #shorts",
+ "refs": "Otomotifnet",
+ "hero_prompt": "A modern budget naked commuter motorcycle with round headlight parked on a quiet Indonesian street in the morning, three-quarter view, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Motor laki Honda yang paling terjangkau ini klaim iritnya empat puluh tiga koma lima kilometer per liter.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "CB150 VERZA",
+      "IRIT?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.6,
+     "scene": "bigtext",
+     "text": "43,5 KM/L",
+     "color": "yellow",
+     "sub": "KLAIM PABRIKAN"
+    }
+   ]
+  },
+  {
+   "id": "mesin",
+   "vo": "CB150 Verza pakai mesin seratus empat puluh sembilan cc, SOHC, satu silinder, pendingin udara, dan udah injeksi PGM-FI.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "close-up of an air-cooled single cylinder engine on a modern commuter motorcycle, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "piston",
+      "title": [
+       "149 CC",
+       "SOHC"
+      ],
+      "at": 0
+     },
+     "title": [
+      "149 CC",
+      "SOHC"
+     ],
+     "pill": "PGM-FI"
+    }
+   ]
+  },
+  {
+   "id": "tenaga",
+   "vo": "Tenaganya tiga belas PS di delapan ribu lima ratus rpm. Torsinya dua belas koma tujuh Newton meter di enam ribu rpm, transmisi lima percepatan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "gauge",
+     "title": [
+      "13 PS"
+     ],
+     "value": [
+      0.2,
+      0.75
+     ],
+     "gauge_text": "8.500 RPM",
+     "gauge_color": "orange"
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "12,7 NM",
+     "color": "yellow",
+     "sub": "6.000 RPM, 5 SPEED"
+    }
+   ]
+  },
+  {
+   "id": "irit",
+   "vo": "Klaim irit empat puluh tiga koma lima kilo per liter itu hasil metode ECE R40. Di jalan, hasilnya tergantung cara berkendara.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "43,5 KM/L",
+     "color": "green",
+     "sub": "METODE ECE R40"
+    },
+    {
+     "at": 0.55,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "motorcycle fuel tank cap being opened at a fuel station, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "icons",
+      "title": [
+       "TERGANTUNG",
+       "CARA BAWA"
+      ],
+      "items": [
+       {
+        "icon": "fuel",
+        "x": 540,
+        "y": 1000,
+        "size": 160
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "TERGANTUNG",
+      "CARA BAWA"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "fitur",
+   "vo": "Panelnya full digital, ada kunci magnet, rem depan cakram, belakang tromol, dan tangki dua belas koma dua liter.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "close-up of a digital motorcycle instrument cluster with a blank screen, handlebar, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "checklist",
+      "title": [
+       "FITUR"
+      ],
+      "items": [
+       {
+        "text": "Panel full digital",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Kunci magnet",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Tangki 12,2 L",
+        "mark": "v",
+        "color": "green"
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "FULL",
+      "DIGITAL"
+     ]
+    },
+    {
+     "at": 0.45,
+     "scene": "checklist",
+     "title": [
+      "FITUR"
+     ],
+     "items": [
+      {
+       "text": "Kunci magnet",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Cakram depan",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Tangki 12,2 liter",
+       "mark": "v",
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "harga",
+   "vo": "Harganya per April dua ribu dua puluh enam, OTR Jakarta, dua puluh empat koma tiga enam juta buat velg jari-jari, dan dua puluh empat koma sembilan sembilan juta buat velg racing. Bisa beda tiap dealer.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "OTR JKT, APR 2026"
+     ],
+     "items": [
+      {
+       "text": "Spoke: Rp24,36 jt",
+       "mark": "1",
+       "color": "orange"
+      },
+      {
+       "text": "Cast: Rp24,99 jt",
+       "mark": "2",
+       "color": "blue"
+      },
+      {
+       "text": "Cek dealer kamu",
+       "mark": "!",
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Menurut kamu, Verza penerus semangat CB lawas? Komen, dan follow buat info CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "Otomotifnet",
+     "title": [
+      "PENERUS",
+      "CB LAWAS?"
+     ],
+     "badge": "INFO CB",
+     "next": "Nanti sore: CB100 baru masih dijual 2026"
+    }
+   ]
+  }
+ ]
+}

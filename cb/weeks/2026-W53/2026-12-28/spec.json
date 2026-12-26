@@ -1,0 +1,242 @@
+{
+ "date": "2026-12-28",
+ "no": "36",
+ "tag": "#TipsCB",
+ "post_time": "11:45",
+ "thumb_title": [
+  "ON, RES, OFF",
+  "SALAH PUTAR?"
+ ],
+ "yt_title": "Keran Bensin CB Lawas Ada ON, RES, OFF. Jangan Sampai Salah Putar! #shorts",
+ "caption": "Motor karburator kayak CB lawas punya keran bensin tiga posisi: ON buat jalan, OFF nutup aliran bensin, RES buat bensin cadangan di tangki. Begitu pindah ke RES, langsung cari SPBU. Kamu biasa jalan di posisi ON atau RES? 👇\n\n#hondacb #cb100 #motorklasik #tipsmotor #motorkarbu #shorts",
+ "refs": "GridOto",
+ "hero_prompt": "Close-up of a fuel tap lever under the fuel tank of a classic 1970s motorcycle, chrome and painted tank, garage light, dramatic shadows, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Keran bensin di CB lawas ada tiga posisi. Salah putar, motor bisa mogok di tengah jalan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "ON, RES, OFF",
+      "PAHAM?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "scene": "hero_alert",
+     "text": "AWAS MOGOK!",
+     "icon": "warn",
+     "at": 0.55
+    }
+   ]
+  },
+  {
+   "id": "on",
+   "vo": "Posisi ON itu buat jalan harian. Bensin ngalir lancar dari tangki ke karburator.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "close-up of a fuel petcock valve under the tank of a classic motorcycle, fuel hose leading to the carburetor, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "icons",
+      "title": [
+       "POSISI ON"
+      ],
+      "items": [
+       {
+        "icon": "fuel",
+        "x": 540,
+        "y": 950,
+        "size": 170,
+        "label": "BENSIN NGALIR"
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "POSISI ON"
+     ],
+     "pill": "BUAT JALAN HARIAN"
+    }
+   ]
+  },
+  {
+   "id": "off",
+   "vo": "Posisi OFF nutup aliran bensin. Jadi kalau keran di OFF, mesin nggak bakal bisa nyala.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "OFF",
+     "color": "red",
+     "sub": "ALIRAN DITUTUP"
+    },
+    {
+     "at": 0.55,
+     "scene": "icons",
+     "title": [
+      "MESIN",
+      "NGGAK NYALA"
+     ],
+     "items": [
+      {
+       "icon": "cross",
+       "x": 540,
+       "y": 1000,
+       "size": 150
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "res",
+   "vo": "Nah, RES atau reserve itu cadangan. Kalau di posisi ON bensin udah habis, putar ke RES, masih ada bensin cadangan di tangki.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "gloved hand turning the fuel tap lever of a classic motorcycle, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "gauge",
+      "title": [
+       "POSISI RES"
+      ],
+      "value": [
+       0.35,
+       0.08
+      ],
+      "gauge_text": "CADANGAN",
+      "gauge_color": "orange",
+      "at": 0
+     },
+     "title": [
+      "POSISI RES"
+     ],
+     "pill": "BENSIN CADANGAN"
+    },
+    {
+     "at": 0.55,
+     "scene": "gauge",
+     "title": [
+      "CADANGAN"
+     ],
+     "value": [
+      0.3,
+      0.08
+     ],
+     "gauge_text": "RES",
+     "gauge_color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "isi",
+   "vo": "Tapi inget, itu cuma cadangan. Begitu pindah ke RES, langsung cari pom bensin terdekat.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "classic motorcycle stopped at a fuel station pump, fuel nozzle near the tank, daytime, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "icons",
+      "title": [
+       "LANGSUNG",
+       "ISI BENSIN"
+      ],
+      "items": [
+       {
+        "icon": "fuel",
+        "x": 540,
+        "y": 1000,
+        "size": 170
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "LANGSUNG",
+      "ISI BENSIN"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "balik",
+   "vo": "Habis isi, balikin lagi ke ON. Kalau lupa, cadangannya ikut kepakai dan kamu kehilangan tanda bensin mau habis.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "HABIS ISI"
+     ],
+     "items": [
+      {
+       "text": "Balikin ke ON",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Biarin di RES",
+       "mark": "x",
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bocor",
+   "vo": "Kalau keran bensin bocor atau netes, jangan didiemin. Bensin netes dekat mesin panas itu bahaya, mending cek ke bengkel.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "mechanic hands inspecting a fuel tap and fuel hose on a classic motorcycle in a workshop, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "hero_alert",
+      "text": "BOCOR? BENGKEL!",
+      "icon": "wrench",
+      "at": 0
+     },
+     "title": [
+      "NETES?",
+      "KE BENGKEL"
+     ],
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu biasa jalan di posisi ON atau RES? Komen, dan follow buat tips CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "GridOto",
+     "title": [
+      "ON ATAU",
+      "RES?"
+     ],
+     "badge": "TIPS CB",
+     "next": "Nanti sore: legenda CB750 Four 1969"
+    }
+   ]
+  }
+ ]
+}

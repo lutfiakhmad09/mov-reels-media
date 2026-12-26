@@ -1,0 +1,259 @@
+{
+ "date": "2027-01-03",
+ "no": "42",
+ "tag": "#TipsCB",
+ "post_time": "11:45",
+ "thumb_title": [
+  "CB150R 2026",
+  "16,9 PS"
+ ],
+ "yt_title": "Honda CB150R StreetFire 2026: DOHC 16,9 PS, Segini Harganya #shorts",
+ "caption": "CB150R StreetFire pakai mesin 149,16 cc DOHC 4 katup berpendingin cairan, 16,9 PS di 9.000 rpm dan 13,8 Nm, transmisi 6 percepatan, suspensi USD 37 mm, full LED. Per April 2026 OTR Jakarta Rp34,88 juta (Standard) dan Rp35,75 juta (Special Edition). Tim CB150R atau Verza? 👇\n\n#hondacb #cb150r #streetfire #motorsport #tipsmotor #shorts",
+ "refs": "Otomotifnet",
+ "hero_prompt": "A modern naked sport motorcycle with upside-down fork and LED headlight on an empty city road at dusk, low angle, three-quarter front view, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "CB versi naked sport Honda ini tenaganya hampir tujuh belas PS.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "CB150R",
+      "2026"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "16,9 PS",
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "mesin",
+   "vo": "CB150R StreetFire pakai mesin seratus empat puluh sembilan cc, DOHC, empat katup, pendingin cairan, dan injeksi PGM-FI.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "close-up of a liquid-cooled naked sport motorcycle engine with radiator, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "piston",
+      "title": [
+       "DOHC",
+       "4 KATUP"
+      ],
+      "at": 0
+     },
+     "title": [
+      "DOHC",
+      "4 KATUP"
+     ],
+     "pill": "PENDINGIN CAIRAN"
+    }
+   ]
+  },
+  {
+   "id": "tenaga",
+   "vo": "Tenaganya enam belas koma sembilan PS di sembilan ribu rpm, torsi tiga belas koma delapan Newton meter di tujuh ribu rpm, transmisi enam percepatan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "gauge",
+     "title": [
+      "16,9 PS"
+     ],
+     "value": [
+      0.2,
+      0.88
+     ],
+     "gauge_text": "9.000 RPM",
+     "gauge_color": "orange"
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "13,8 NM",
+     "color": "yellow",
+     "sub": "7.000 RPM, 6 SPEED"
+    }
+   ]
+  },
+  {
+   "id": "kaki",
+   "vo": "Suspensi depannya upside down tiga puluh tujuh milimeter, dan cakramnya model wavy.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "close-up of a golden upside-down front fork and wavy disc brake on a sport motorcycle, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "wheel",
+      "title": [
+       "USD 37 MM"
+      ],
+      "label": "WAVY DISC",
+      "at": 0
+     },
+     "title": [
+      "USD 37 MM"
+     ],
+     "pill": "WAVY DISC"
+    }
+   ]
+  },
+  {
+   "id": "lampu",
+   "vo": "Lampu depan, belakang, sampai sein udah full LED. Panelnya digital, plus ada auto fan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "LED headlight of a naked sport motorcycle glowing at night, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "checklist",
+      "title": [
+       "FITUR"
+      ],
+      "items": [
+       {
+        "text": "Full LED",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Panel digital",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Auto fan",
+        "mark": "v",
+        "color": "green"
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "FULL LED"
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "checklist",
+     "title": [
+      "FITUR"
+     ],
+     "items": [
+      {
+       "text": "Full LED",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Panel digital",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Auto fan",
+       "mark": "v",
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "harga",
+   "vo": "Harga per April dua ribu dua puluh enam, OTR Jakarta: tipe Standard tiga puluh empat koma delapan delapan juta, Special Edition tiga puluh lima koma tujuh lima juta. Bisa beda tiap dealer.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "OTR JKT, APR 2026"
+     ],
+     "items": [
+      {
+       "text": "Standard: Rp34,88 jt",
+       "mark": "1",
+       "color": "orange"
+      },
+      {
+       "text": "Special: Rp35,75 jt",
+       "mark": "2",
+       "color": "blue"
+      },
+      {
+       "text": "Cek dealer kamu",
+       "mark": "!",
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aman",
+   "vo": "Tenaga gede enaknya dipakai buat touring santai, bukan buat kebut-kebutan di jalan umum ya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "naked sport motorcycle cruising calmly on a scenic mountain road, rider in full gear seen from behind, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "scene": "icons",
+      "title": [
+       "TOURING",
+       "SANTAI"
+      ],
+      "items": [
+       {
+        "icon": "check",
+        "x": 540,
+        "y": 1000,
+        "size": 160
+       }
+      ],
+      "at": 0
+     },
+     "title": [
+      "TOURING",
+      "SANTAI"
+     ],
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu tim CB150R atau Verza? Komen, dan follow buat info CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "Otomotifnet",
+     "title": [
+      "CB150R ATAU",
+      "VERZA?"
+     ],
+     "badge": "INFO CB",
+     "next": "Nanti sore: besok puncak arus balik"
+    }
+   ]
+  }
+ ]
+}
