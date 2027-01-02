@@ -1,0 +1,230 @@
+{
+ "date": "2027-01-09",
+ "no": "48B",
+ "tag": "#RestorasiCB",
+ "post_time": "18:00",
+ "thumb_title": [
+  "RESTORASI CB100",
+  "BERAPA?"
+ ],
+ "yt_title": "Restorasi Honda CB100 Biar Kayak Baru, Biayanya Mulai Segini (Data 2021) #shorts",
+ "caption": "Data bengkel restorasi di Depok yang diliput Otomotifnet (Jan 2021): paket hemat sekitar Rp 6 juta untuk CB100 yang mesinnya hidup tapi bodi parah, mesin & rangka parah Rp 10–11 juta, restorasi mesin saja Rp 2–3 juta. Harga sekarang bisa beda, cek ke bengkel ya. Budget restorasi kamu berapa? 👇\n\n#hondacb #cb100 #restorasimotor #motorklasik #motorjadul #shorts",
+ "refs": "Otomotifnet",
+ "hero_prompt": "A half-restored classic 1970s small motorcycle in a restoration workshop, freshly painted frame beside a rusty fuel tank, warm light, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Mau CB100 kusam balik kinclong kayak keluar dealer? Segini gambaran biayanya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "CB100",
+      "KAYAK BARU?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.6,
+     "scene": "bigtext",
+     "text": "BERAPA?",
+     "color": "yellow",
+     "sub": "GAMBARAN BIAYA"
+    }
+   ]
+  },
+  {
+   "id": "data",
+   "vo": "Ini data bengkel restorasi di Depok yang diliput Otomotifnet awal dua ribu dua puluh satu. Jadi harga sekarang bisa beda.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "DATA 2021",
+     "color": "yellow",
+     "sub": "HARGA SEKARANG BISA BEDA"
+    }
+   ]
+  },
+  {
+   "id": "hemat",
+   "vo": "Paket hemat sekitar enam juta rupiah, buat CB yang mesinnya masih hidup tapi bodinya parah.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "rusty neglected classic small motorcycle with faded paint before restoration, garage, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "RP 6 JUTA",
+      "color": "green",
+      "sub": "PAKET HEMAT"
+     },
+     "title": [
+      "PAKET",
+      "HEMAT"
+     ],
+     "pill": "SEKITAR RP 6 JUTA",
+     "pill_color": "green"
+    }
+   ]
+  },
+  {
+   "id": "isi",
+   "vo": "Udah termasuk tangki replika, cover aki, jok, lampu, sein, spidometer, spion, spakbor, plus repaint sasis.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "freshly repainted black motorcycle frame and new chrome parts laid out in a restoration workshop, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "checklist",
+      "title": [
+       "DAPETNYA"
+      ],
+      "items": [
+       {
+        "text": "Tangki replika",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Jok & lampu",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Repaint sasis",
+        "mark": "v",
+        "color": "green"
+       }
+      ]
+     },
+     "title": [
+      "REPAINT",
+      "SASIS"
+     ]
+    },
+    {
+     "at": 0.4,
+     "scene": "checklist",
+     "title": [
+      "DAPETNYA"
+     ],
+     "items": [
+      {
+       "text": "Tangki replika",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Jok, lampu, sein",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Spido & spion",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Repaint sasis",
+       "mark": "v",
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "parah",
+   "vo": "Kalau mesin dan rangkanya rusak parah, estimasinya sepuluh sampai sebelas juta. Restorasi mesin aja dua sampai tiga juta.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "ESTIMASI"
+     ],
+     "items": [
+      {
+       "text": "Hemat: Rp 6 jt",
+       "mark": "1",
+       "color": "green"
+      },
+      {
+       "text": "Parah: Rp 10-11 jt",
+       "mark": "2",
+       "color": "red"
+      },
+      {
+       "text": "Mesin: Rp 2-3 jt",
+       "mark": "3",
+       "color": "blue"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "waktu",
+   "vo": "Lama pengerjaannya satu sampai dua bulan kalau part ada. Kalau nunggu onderdil, bisa hampir sepuluh bulan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "classic motorcycle spare parts and small engine components organized on a wooden workbench, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "items": [
+       {
+        "icon": "clock",
+        "y": 1000,
+        "size": 170,
+        "label": "1-2 BULAN"
+       }
+      ],
+      "title": [
+       "LAMA",
+       "NGERJAIN"
+      ]
+     },
+     "title": [
+      "1-2",
+      "BULAN"
+     ],
+     "pill": "NUNGGU PART? ~10 BLN",
+     "pill_color": "red"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Budget restorasi kamu berapa? Komen, dan follow buat cerita CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "Otomotifnet",
+     "title": [
+      "BUDGET",
+      "KAMU BERAPA?"
+     ],
+     "badge": "RESTORASI CB",
+     "next": "Besok: Honda CB125R 2027"
+    }
+   ]
+  }
+ ]
+}

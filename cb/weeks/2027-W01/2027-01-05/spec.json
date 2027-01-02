@@ -1,0 +1,246 @@
+{
+ "date": "2027-01-05",
+ "no": "44",
+ "tag": "#TipsCB",
+ "post_time": "11:45",
+ "thumb_title": [
+  "CB100 NGADAT?",
+  "CEK PLATINA"
+ ],
+ "yt_title": "Honda CB100 Masih Pakai Platina, Ini Kelemahannya dan Kenapa Wajib Disetel Rutin #shorts",
+ "caption": "Pengapian standar CB100 itu konvensional platina. Kontaknya gampang aus dan sensitif kotoran atau embun, jadi perlu disetel dan diganti berkala. Mau ganti ke CDI? Serahin ke mekanik yang paham kelistrikan. CB kamu masih platina atau udah CDI? 👇\n\n#hondacb #cb100 #motorklasik #tipscb #motorjadul #shorts",
+ "refs": "Jurnal Surya Teknika UMPP, GridOto",
+ "hero_prompt": "A classic 1970s small motorcycle engine with its ignition side cover removed in a dim vintage garage, warm lamp light, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "CB100 lawas masih pakai platina. Kalau nggak dirawat, pengapiannya bisa ngadat.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "CB100",
+      "PLATINA"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.6,
+     "scene": "bigtext",
+     "text": "BISA NGADAT",
+     "color": "red",
+     "sub": "KALAU NGGAK DIRAWAT"
+    }
+   ]
+  },
+  {
+   "id": "standar",
+   "vo": "Menurut jurnal teknik Universitas Muhammadiyah Pekajangan Pekalongan, pengapian CB100 standar itu konvensional platina.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "side view of a vintage single cylinder motorcycle engine with round side cover, classic bike in a garage, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "PLATINA",
+      "color": "yellow",
+      "sub": "PENGAPIAN STANDAR"
+     },
+     "title": [
+      "PENGAPIAN",
+      "STANDAR"
+     ],
+     "pill": "KONVENSIONAL PLATINA"
+    }
+   ]
+  },
+  {
+   "id": "kerja",
+   "vo": "Cara kerjanya, nok ngedorong lengan platina buka tutup. Pas kontaknya kebuka, arus ke koil putus, dan muncul tegangan tinggi buat busi.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "extreme close-up of contact breaker ignition points inside a vintage motorcycle engine, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "plug",
+      "title": [
+       "NOK &",
+       "PLATINA"
+      ]
+     },
+     "title": [
+      "NOK &",
+      "PLATINA"
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "plug",
+     "title": [
+      "ARUS PUTUS"
+     ],
+     "labels": [
+      {
+       "text": "KOIL",
+       "at": "koil"
+      },
+      {
+       "text": "BUSI",
+       "at": "busi",
+       "color": "yellow"
+      }
+     ],
+     "big": "PERCIKAN!"
+    }
+   ]
+  },
+  {
+   "id": "lemah",
+   "vo": "Kelemahannya, kontak platina gampang aus. Permukaannya juga harus bersih, kena kotoran atau embun, pengapian jadi nggak sempurna.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "KELEMAHAN"
+     ],
+     "items": [
+      {
+       "text": "Kontak cepat aus",
+       "mark": "x",
+       "color": "red"
+      },
+      {
+       "text": "Sensitif kotoran",
+       "mark": "x",
+       "color": "red"
+      },
+      {
+       "text": "Kena embun",
+       "mark": "x",
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "setel",
+   "vo": "Makanya platina perlu disetel berkala, dan diganti tiap periode tertentu.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "mechanic hand using a feeler gauge on vintage motorcycle ignition points, workshop, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "items": [
+       {
+        "icon": "wrench",
+        "x": 360,
+        "y": 1000,
+        "size": 150,
+        "label": "SETEL"
+       },
+       {
+        "icon": "clock",
+        "x": 720,
+        "y": 1000,
+        "size": 150,
+        "label": "BERKALA"
+       }
+      ],
+      "title": [
+       "RAWAT RUTIN"
+      ]
+     },
+     "title": [
+      "SETEL",
+      "BERKALA"
+     ],
+     "pill": "GANTI TIAP PERIODE"
+    }
+   ]
+  },
+  {
+   "id": "cdi",
+   "vo": "Mau ganti ke CDI? Kata mekanik restorasi di GridOto, pulser, magnet, spul, dan CDI ikut diganti, kabelnya disesuaikan. Belum paham kelistrikan? Serahin ke mekanik.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "GANTI KE CDI"
+     ],
+     "items": [
+      {
+       "text": "Pulser",
+       "mark": "1",
+       "color": "orange"
+      },
+      {
+       "text": "Magnet & spul",
+       "mark": "2",
+       "color": "orange"
+      },
+      {
+       "text": "CDI + kabel",
+       "mark": "3",
+       "color": "orange"
+      }
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "motorcycle wiring harness and electrical parts on a workbench in a repair shop, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "KE MEKANIK",
+      "color": "green",
+      "sub": "KALAU BELUM PAHAM"
+     },
+     "title": [
+      "SERAHIN",
+      "KE MEKANIK"
+     ],
+     "color": "green",
+     "pill": "JANGAN ASAL",
+     "pill_color": "red"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "CB kamu masih platina atau udah CDI? Komen, dan follow buat tips CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "Jurnal UMPP, GridOto",
+     "title": [
+      "PLATINA",
+      "ATAU CDI?"
+     ],
+     "badge": "TIPS CB",
+     "next": "Nanti sore: Honda CB450 tahun 1965"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "date": "2027-01-08",
+ "no": "47B",
+ "tag": "#SejarahCB",
+ "post_time": "18:00",
+ "thumb_title": [
+  "KNALPOT 4 IN 1",
+  "PERTAMA HONDA"
+ ],
+ "yt_title": "Honda CB400 Four 1974, Motor Honda Pertama yang Pakai Knalpot 4-in-1 #shorts",
+ "caption": "Dream CB400 FOUR meluncur Desember 1974: 4 silinder, 6 percepatan, 37 PS, dan jadi motor Honda pertama dengan knalpot 4-in-1. Awalnya 408 cc, lalu ada versi 398 cc karena aturan SIM Jepang 1975 (Honda Global). Kamu tim knalpot satu atau empat? 👇\n\n#hondacb #sejarahcb #motorklasik #caferacer #motorjadul #shorts",
+ "refs": "Honda Global (CB Stories)",
+ "hero_prompt": "A 1970s cafe racer style four cylinder motorcycle with a sweeping four-into-one exhaust, parked on an old city street at sunset, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Empat knalpot digabung jadi satu. Honda pertama kali pakai ini di CB tahun tujuh empat.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "4 JADI 1",
+      "1974"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.6,
+     "scene": "bigtext",
+     "text": "4 IN 1",
+     "color": "yellow",
+     "sub": "PERTAMA DI HONDA"
+    }
+   ]
+  },
+  {
+   "id": "nama",
+   "vo": "Namanya Dream CB400 FOUR, meluncur Desember tujuh empat. Basisnya CB350 Four.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "1970s four cylinder cafe racer motorcycle with low handlebar in a vintage garage, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "CB400 FOUR",
+      "color": "yellow",
+      "sub": "DESEMBER 1974"
+     },
+     "title": [
+      "CB400",
+      "FOUR"
+     ],
+     "pill": "DESEMBER 1974"
+    }
+   ]
+  },
+  {
+   "id": "knalpot",
+   "vo": "Ini motor Honda pertama yang pakai knalpot empat ke satu. Empat pipa nyatu ke satu muffler, bobot dan biayanya juga lebih hemat.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "close-up of four chrome exhaust header pipes sweeping and merging into one collector on a vintage motorcycle, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "4 PIPA > 1",
+      "color": "yellow",
+      "sub": "BOBOT & BIAYA HEMAT"
+     },
+     "title": [
+      "4 PIPA",
+      "JADI 1"
+     ],
+     "pill": "PERTAMA DI HONDA",
+     "pill_color": "blue"
+    },
+    {
+     "at": 0.6,
+     "scene": "checklist",
+     "title": [
+      "UNTUNGNYA"
+     ],
+     "items": [
+      {
+       "text": "Bobot lebih ringan",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Biaya lebih hemat",
+       "mark": "v",
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mesin",
+   "vo": "Mesinnya empat silinder, transmisi enam percepatan. Tenaganya tiga puluh tujuh PS di delapan ribu lima ratus rpm.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "piston",
+     "title": [
+      "4 SILINDER"
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "gauge",
+     "title": [
+      "37 PS"
+     ],
+     "value": [
+      0.2,
+      0.7
+     ],
+     "gauge_text": "6 PERCEPATAN",
+     "gauge_color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "vo": "Fakta uniknya, awalnya empat ratus delapan cc. Tapi aturan SIM di Jepang tahun tujuh lima berubah, jadi Honda bikin versi tiga ratus sembilan puluh delapan cc.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "408 CC",
+     "color": "yellow",
+     "sub": "VERSI AWAL"
+    },
+    {
+     "at": 0.5,
+     "scene": "bigtext",
+     "text": "398 CC",
+     "color": "green",
+     "sub": "GARA-GARA ATURAN SIM"
+    }
+   ]
+  },
+  {
+   "id": "warisan",
+   "vo": "Produksinya cuma sekitar tiga tahun, sampai model tujuh tujuh. Tapi gaya café racer dan knalpotnya banyak ditiru.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "classic cafe racer motorcycle parked on a cobblestone street in warm evening light, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "3 TAHUN",
+      "color": "yellow",
+      "sub": "TAPI BANYAK DITIRU"
+     },
+     "title": [
+      "CUMA",
+      "3 TAHUN"
+     ],
+     "pill": "BANYAK DITIRU"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu tim knalpot satu atau empat? Komen, dan follow buat sejarah CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "Honda Global",
+     "title": [
+      "TIM 1 ATAU",
+      "TIM 4?"
+     ],
+     "badge": "SEJARAH CB",
+     "next": "Besok: kipas radiator CB150R mati"
+    }
+   ]
+  }
+ ],
+ "hero_url": "https://export-download.canva.com/Ti2e0/DAHffOTi2e0/-1/0/0001-99e3e15bc4c84cb5aadde532572ef0d9.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUHUDZHV36Y%2F20270102%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270102T120328Z&X-Amz-Expires=9238&X-Amz-Signature=c9ed7fb816c4ab24005395ae58609dc760813743d2ce0350f7f558a4a110bec2&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2002%20Jan%202027%2014%3A37%3A26%20GMT"
+}

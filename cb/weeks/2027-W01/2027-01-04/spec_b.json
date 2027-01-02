@@ -1,0 +1,269 @@
+{
+ "date": "2027-01-04",
+ "no": "43B",
+ "tag": "#SafetyRiding",
+ "post_time": "18:00",
+ "thumb_title": [
+  "HUJAN + ANGIN",
+  "KENCANG?"
+ ],
+ "yt_title": "Motoran Pas Hujan Deras dan Angin Kencang? Lakuin 4 Hal Ini Biar Aman #shorts",
+ "caption": "Awal Januari masih musim hujan, dan angin kencang bikin motor gampang oleng. Rangkuman tips dari Otomotifnet: jas hujan setelan, hindari tepi jalan tergenang, waspada kendaraan besar, dan berhenti di tempat aman. Kamu biasanya neduh di mana? 👇\n\n#safetyriding #musimhujan #tipsmotor #motoranaman #hondacb #shorts",
+ "refs": "Otomotifnet",
+ "hero_prompt": "A motorcyclist in a two-piece rain suit riding carefully on a wet road during heavy rain and strong wind, trees bending, dusk, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Hujan deras ditambah angin kencang, motor bisa oleng sendiri. Ini empat hal biar tetap aman.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "HUJAN DERAS",
+      "+ ANGIN"
+     ],
+     "rain": true,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.6,
+     "scene": "bigtext",
+     "text": "4 HAL",
+     "color": "yellow",
+     "sub": "BIAR TETAP AMAN",
+     "rain": true
+    }
+   ]
+  },
+  {
+   "id": "satu",
+   "vo": "Pertama, pakai jas hujan setelan, bukan ponco, plus sepatu yang cengkeramannya bagus. Terus kurangi kecepatan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "rider wearing a dark two-piece rain suit and waterproof boots standing next to a motorcycle in the rain, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "checklist",
+      "title": [
+       "NOMOR 1"
+      ],
+      "items": [
+       {
+        "text": "Jas hujan setelan",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Sepatu anti licin",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Pakai ponco",
+        "mark": "x",
+        "color": "red"
+       }
+      ]
+     },
+     "rain": true,
+     "title": [
+      "JAS HUJAN",
+      "SETELAN"
+     ]
+    },
+    {
+     "at": 0.6,
+     "scene": "gauge",
+     "title": [
+      "KURANGI",
+      "KECEPATAN"
+     ],
+     "value": [
+      0.8,
+      0.35
+     ],
+     "gauge_text": "PELAN AJA",
+     "gauge_color": "green"
+    }
+   ]
+  },
+  {
+   "id": "dua",
+   "vo": "Kedua, hindari tepi jalan yang tergenang. Lubangnya bisa ketutup air dan nggak kelihatan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "flooded edge of an asphalt road with a pothole hidden under muddy water, rainy day, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "items": [
+       {
+        "icon": "drop",
+        "x": 400,
+        "y": 1000,
+        "size": 140
+       },
+       {
+        "icon": "warn",
+        "x": 700,
+        "y": 1000,
+        "size": 140
+       }
+      ],
+      "title": [
+       "TEPI",
+       "TERGENANG"
+      ],
+      "rain": true
+     },
+     "rain": true,
+     "title": [
+      "HINDARI",
+      "GENANGAN"
+     ],
+     "pill": "LUBANG TAK TERLIHAT",
+     "pill_color": "red"
+    }
+   ]
+  },
+  {
+   "id": "tiga",
+   "vo": "Waspadai kendaraan besar. Pas lewat, ada cipratan air dan angin samping yang bikin motor oleng.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "large truck passing on a rainy highway throwing water spray, seen from behind a motorcycle, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "hero_alert",
+      "text": "ANGIN SAMPING!",
+      "icon": "warn"
+     },
+     "rain": true,
+     "title": [
+      "KENDARAAN",
+      "BESAR"
+     ],
+     "color": "yellow"
+    },
+    {
+     "at": 0.6,
+     "scene": "hero_alert",
+     "text": "OLENG!",
+     "icon": "warn"
+    }
+   ]
+  },
+  {
+   "id": "empat",
+   "vo": "Ketiga, kasih tahu keluarga tujuan perjalananmu. Kalau capek atau kedinginan, jangan dipaksa.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "icons",
+     "items": [
+      {
+       "icon": "house",
+       "x": 330,
+       "y": 1000,
+       "size": 150,
+       "label": "KABARI"
+      },
+      {
+       "icon": "clock",
+       "x": 750,
+       "y": 1000,
+       "size": 150,
+       "label": "ISTIRAHAT"
+      }
+     ],
+     "title": [
+      "JANGAN",
+      "DIPAKSA"
+     ],
+     "rain": true
+    }
+   ]
+  },
+  {
+   "id": "lima",
+   "vo": "Keempat, kalau cuaca makin parah, berhenti di tempat aman. Jangan neduh di bawah pohon, baliho, atau jembatan layang.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "motorcycle parked safely under the roof of a roadside rest area during heavy rain, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "BERHENTI",
+      "color": "green",
+      "sub": "DI TEMPAT AMAN",
+      "rain": true
+     },
+     "rain": true,
+     "title": [
+      "BERHENTI",
+      "DI TEMPAT AMAN"
+     ],
+     "color": "green"
+    },
+    {
+     "at": 0.5,
+     "scene": "checklist",
+     "title": [
+      "JANGAN NEDUH DI"
+     ],
+     "items": [
+      {
+       "text": "Bawah pohon",
+       "mark": "x",
+       "color": "red"
+      },
+      {
+       "text": "Bawah baliho",
+       "mark": "x",
+       "color": "red"
+      },
+      {
+       "text": "Jembatan layang",
+       "mark": "x",
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Simpan video ini, kirim ke temen yang lagi di jalan, dan follow buat tips aman lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "Otomotifnet",
+     "title": [
+      "SIMPAN &",
+      "KIRIM!"
+     ],
+     "badge": "SAFETY RIDING",
+     "next": "Besok: pengapian platina CB100"
+    }
+   ]
+  }
+ ],
+ "hero_url": "https://export-download.canva.com/Y78yQ/DAHffAY78yQ/-1/0/0001-96033b4a99604b5a8ca27070fa73c3dd.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUHUDZHV36Y%2F20270102%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270102T081721Z&X-Amz-Expires=23739&X-Amz-Signature=df37c14af2fc8f17cebb218465edbcec49e7b1570eba82b0efa7c44f7a21f9f0&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2002%20Jan%202027%2014%3A53%3A00%20GMT"
+}

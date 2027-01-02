@@ -1,0 +1,249 @@
+{
+ "date": "2027-01-10",
+ "no": "49",
+ "tag": "#CBTerbaru",
+ "post_time": "11:45",
+ "thumb_title": [
+  "CB125R 2027",
+  "FITUR MOGE"
+ ],
+ "yt_title": "Honda CB125R 2027 Dapat Cornering ABS dan TFT 5 Inci, Fitur Ala Moge #shorts",
+ "caption": "Menurut detikOto, CB125R 2027 dijual di Jepang mulai 21 Januari 2027: cornering ABS dengan IMU 6 sumbu, TFT 5 inci, Honda RoadSync, mesin 124 cc DOHC 15 PS, klaim 46,5 km/l. Harganya 572.000 yen (sekitar Rp 64,9 juta), belum ada info untuk Indonesia. Worth it nggak kalau masuk sini? 👇\n\n#hondacb #cb125r #motorbaru #cbterbaru #nakedbike #shorts",
+ "refs": "detikOto",
+ "hero_prompt": "A modern small neo sports cafe naked motorcycle in matte silver with white wheels on a Tokyo street at dusk, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Motor sport naked paling kecil Honda ini dapat fitur ala moge.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "CB125R",
+      "2027"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.6,
+     "scene": "bigtext",
+     "text": "FITUR MOGE",
+     "color": "yellow",
+     "sub": "DI MOTOR 125 CC"
+    }
+   ]
+  },
+  {
+   "id": "jual",
+   "vo": "Namanya CB125R dua ribu dua puluh tujuh. Dirakit di Thailand, dijual di Jepang mulai dua puluh satu Januari.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "modern matte silver small naked motorcycle with white wheels parked on a clean Japanese street, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "21 JANUARI",
+      "color": "yellow",
+      "sub": "MULAI DI JEPANG"
+     },
+     "title": [
+      "CB125R",
+      "2027"
+     ],
+     "pill": "21 JANUARI 2027"
+    }
+   ]
+  },
+  {
+   "id": "fitur",
+   "vo": "Cornering ABS-nya sekarang standar, pakai IMU enam sumbu. Ada layar TFT lima inci dan konektivitas Bluetooth.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "bright color TFT instrument display on a small modern motorcycle, close-up, soft bokeh, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "checklist",
+      "title": [
+       "FITUR BARU"
+      ],
+      "items": [
+       {
+        "text": "Cornering ABS",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "IMU 6 sumbu",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "TFT 5 inci",
+        "mark": "v",
+        "color": "green"
+       }
+      ]
+     },
+     "title": [
+      "TFT",
+      "5 INCI"
+     ]
+    },
+    {
+     "at": 0.45,
+     "scene": "checklist",
+     "title": [
+      "FITUR BARU"
+     ],
+     "items": [
+      {
+       "text": "Cornering ABS",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "IMU 6 sumbu",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "TFT 5 inci",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Bluetooth",
+       "mark": "v",
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mesin",
+   "vo": "Mesinnya satu silinder seratus dua puluh empat cc, DOHC, empat klep, pendingin cairan. Tenaganya lima belas PS, transmisi enam percepatan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "piston",
+     "title": [
+      "124 CC",
+      "DOHC"
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "gauge",
+     "title": [
+      "15 PS"
+     ],
+     "value": [
+      0.2,
+      0.7
+     ],
+     "gauge_text": "6 PERCEPATAN",
+     "gauge_color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "irit",
+   "vo": "Konsumsi bensinnya diklaim empat puluh enam koma lima kilometer per liter, tangkinya sepuluh liter.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "46,5 KM/L",
+     "color": "green",
+     "sub": "KLAIM WMTC"
+    },
+    {
+     "at": 0.5,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "fuel nozzle filling the tank of a small modern motorcycle at a gas station, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "items": [
+       {
+        "icon": "fuel",
+        "y": 1000,
+        "size": 170,
+        "label": "10 LITER"
+       }
+      ],
+      "title": [
+       "TANGKI"
+      ]
+     },
+     "title": [
+      "TANGKI",
+      "10 LITER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "harga",
+   "vo": "Harganya lima ratus tujuh puluh dua ribu yen, sekitar enam puluh empat koma sembilan juta rupiah. Buat Indonesia, belum ada info.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "572.000 YEN",
+     "color": "yellow",
+     "sub": "SEKITAR RP 64,9 JUTA"
+    },
+    {
+     "at": 0.5,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "small modern naked motorcycle displayed in a bright dealership showroom, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "INDONESIA?",
+      "color": "blue",
+      "sub": "BELUM ADA INFO"
+     },
+     "title": [
+      "MASUK",
+      "INDONESIA?"
+     ],
+     "pill": "BELUM ADA INFO",
+     "pill_color": "blue"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kalau masuk sini, worth it nggak? Komen, dan follow buat info CB terbaru.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "detikOto",
+     "title": [
+      "WORTH IT",
+      "NGGAK?"
+     ],
+     "badge": "CB TERBARU",
+     "next": "Nanti sore: CB langka cuma 1.050 unit"
+    }
+   ]
+  }
+ ]
+}

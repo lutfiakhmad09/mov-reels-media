@@ -1,0 +1,242 @@
+{
+ "date": "2027-01-09",
+ "no": "48",
+ "tag": "#TipsCB",
+ "post_time": "11:45",
+ "thumb_title": [
+  "KIPAS RADIATOR",
+  "MATI?"
+ ],
+ "yt_title": "Kipas Radiator CB150R Nggak Muter? Mesin Bisa Overheat, Cek 3 Hal Ini #shorts",
+ "caption": "Di motor radiator seperti CB150R, kipas yang mati bikin coolant panas kurang dingin dan mesin bisa overheat. Kata mekanik di Otomotifnet, cek kotoran di kipas, sekring, dan kabel. Kalau semua aman tapi tetap mati, kemungkinan dinamonya rusak, langsung ke bengkel. Lakukan pas mesin dingin ya. Pernah ngalamin? 👇\n\n#hondacb #cb150r #tipscb #radiator #perawatanmotor #shorts",
+ "refs": "Otomotifnet",
+ "hero_prompt": "Close-up of a motorcycle radiator and cooling fan behind the fins on a naked sport bike, workshop light, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Motor radiator kayak CB150R, kalau kipasnya mati, mesin bisa overheat.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "KIPAS",
+      "NGGAK MUTER?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.6,
+     "scene": "hero_alert",
+     "text": "OVERHEAT!",
+     "icon": "warn"
+    }
+   ]
+  },
+  {
+   "id": "fungsi",
+   "vo": "Kipas ini bantu dinginin coolant yang panas. Kalau nggak muter, pendinginan jadi kurang.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "close-up of a small electric cooling fan behind the radiator of a motorcycle, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "gauge",
+      "title": [
+       "SUHU NAIK"
+      ],
+      "value": [
+       0.4,
+       0.95
+      ],
+      "gauge_text": "PANAS!",
+      "gauge_color": "red"
+     },
+     "title": [
+      "KIPAS",
+      "RADIATOR"
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "gauge",
+     "title": [
+      "SUHU NAIK"
+     ],
+     "value": [
+      0.4,
+      0.95
+     ],
+     "gauge_text": "PANAS!",
+     "gauge_color": "red"
+    }
+   ]
+  },
+  {
+   "id": "kotoran",
+   "vo": "Menurut mekanik di Otomotifnet, penyebab paling sering itu kotoran numpuk sampai kipasnya macet.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "dirty motorcycle radiator fins clogged with mud and dust, close-up, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "KOTORAN",
+      "color": "yellow",
+      "sub": "PENYEBAB TERSERING"
+     },
+     "title": [
+      "PALING",
+      "SERING"
+     ],
+     "pill": "KOTORAN NUMPUK",
+     "pill_color": "red"
+    }
+   ]
+  },
+  {
+   "id": "cek1",
+   "vo": "Cek pertama, bersihin kipas dari kotoran. Lakuin pas mesin dingin ya, jangan buka tutup radiator pas panas.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero_alert",
+     "text": "MESIN DINGIN!",
+     "icon": "warn"
+    },
+    {
+     "at": 0.5,
+     "scene": "bigtext",
+     "text": "1. BERSIHKAN",
+     "color": "green",
+     "sub": "PAS MESIN DINGIN"
+    }
+   ]
+  },
+  {
+   "id": "cek2",
+   "vo": "Masih nggak muter? Cek sekring, terus cek kabel di sekitar kipas, siapa tahu ada yang putus.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "mechanic hands checking a fuse and wiring connector on a motorcycle, workshop, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "checklist",
+      "title": [
+       "CEK URUT"
+      ],
+      "items": [
+       {
+        "text": "Bersihin kipas",
+        "mark": "1",
+        "color": "orange"
+       },
+       {
+        "text": "Cek sekring",
+        "mark": "2",
+        "color": "orange"
+       },
+       {
+        "text": "Cek kabel",
+        "mark": "3",
+        "color": "orange"
+       }
+      ]
+     },
+     "title": [
+      "SEKRING &",
+      "KABEL"
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "checklist",
+     "title": [
+      "CEK URUT"
+     ],
+     "items": [
+      {
+       "text": "Bersihin kipas",
+       "mark": "1",
+       "color": "orange"
+      },
+      {
+       "text": "Cek sekring",
+       "mark": "2",
+       "color": "orange"
+      },
+      {
+       "text": "Cek kabel",
+       "mark": "3",
+       "color": "orange"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bengkel",
+   "vo": "Kalau semua aman tapi tetap mati, kemungkinan dinamo kipasnya rusak dan harus diganti. Yang ini mending langsung ke bengkel.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "motorcycle repair shop with a naked sport bike on a stand and tools on the wall, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "items": [
+       {
+        "icon": "garage",
+        "y": 1000,
+        "size": 170,
+        "label": "KE BENGKEL"
+       }
+      ],
+      "title": [
+       "DINAMO",
+       "RUSAK?"
+      ]
+     },
+     "title": [
+      "DINAMO",
+      "RUSAK?"
+     ],
+     "pill": "KE BENGKEL",
+     "pill_color": "green"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kipas radiator motormu pernah ngambek? Komen, dan follow buat tips CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "Otomotifnet",
+     "title": [
+      "PERNAH",
+      "NGAMBEK?"
+     ],
+     "badge": "TIPS CB",
+     "next": "Nanti sore: biaya restorasi CB100"
+    }
+   ]
+  }
+ ]
+}

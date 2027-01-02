@@ -1,0 +1,242 @@
+{
+ "date": "2027-01-04",
+ "no": "43",
+ "tag": "#MitosMotor",
+ "post_time": "11:45",
+ "thumb_title": [
+  "AKI SOAK DIKURAS",
+  "AIR PANAS?"
+ ],
+ "yt_title": "Aki Soak Dikuras Pakai Air Panas Biar Hidup Lagi? Ternyata Malah Rusak #shorts",
+ "caption": "Trik kuras aki pakai air panas sering lewat di medsos. Kata Otomotifnet, endapan hitam yang keluar itu elemen timah dari plat sel yang sudah rusak, dan kapasitas aki yang hilang nggak bisa balik. Kamu pernah coba trik ini? 👇\n\n#mitosmotor #akimotor #tipsmotor #perawatanmotor #hondacb #shorts",
+ "refs": "Otomotifnet",
+ "hero_prompt": "A small motorcycle battery on a wet workshop bench next to a steaming kettle, moody light, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Aki soak dikuras pakai air panas, katanya bisa hidup lagi. Bener nggak?",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "AKI SOAK",
+      "AIR PANAS?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.6,
+     "scene": "bigtext",
+     "text": "BENER NGGAK?",
+     "color": "yellow",
+     "sub": "MITOS VS FAKTA"
+    }
+   ]
+  },
+  {
+   "id": "mitos",
+   "vo": "Trik ini sering dibagiin di medsos. Airnya dibuang, diganti air panas, terus keluar endapan hitam.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "hands in rubber gloves holding a small motorcycle battery over a workshop sink, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "items": [
+       {
+        "icon": "battery",
+        "y": 1000,
+        "size": 170
+       }
+      ],
+      "title": [
+       "TRIK MEDSOS"
+      ]
+     },
+     "title": [
+      "TRIK MEDSOS"
+     ],
+     "pill": "AIR PANAS"
+    },
+    {
+     "at": 0.55,
+     "scene": "mythfact",
+     "myth": "Air panas bikin\naki sehat lagi",
+     "fact": "Belum tentu!"
+    }
+   ]
+  },
+  {
+   "id": "fakta",
+   "vo": "Faktanya, menurut Otomotifnet, endapan hitam itu elemen timah dari plat sel yang udah rusak.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "mythfact",
+     "myth": "Endapan hitam =\nkotoran biasa",
+     "fact": "Elemen timah dari\nplat sel rusak"
+    }
+   ]
+  },
+  {
+   "id": "permanen",
+   "vo": "Elemen yang udah rontok nggak bisa balik lagi. Kapasitas aki hilang permanen, air panas nggak bisa ngembaliin.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "close-up of an old opened lead acid battery showing dark sediment inside the cells, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "PERMANEN",
+      "color": "red",
+      "sub": "KAPASITAS HILANG"
+     },
+     "title": [
+      "HILANG",
+      "PERMANEN"
+     ],
+     "color": "yellow"
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "NGGAK BALIK",
+     "color": "red",
+     "sub": "AIR PANAS NGGAK NOLONG"
+    }
+   ]
+  },
+  {
+   "id": "risiko",
+   "vo": "Belum lagi risikonya. Cairan aki itu asam sulfat, bisa nyiprat ke kulit dan mata, juga bisa ngerusak kelistrikan motor.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero_alert",
+     "text": "ASAM SULFAT!",
+     "icon": "warn"
+    },
+    {
+     "at": 0.45,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "protective safety glasses and rubber gloves next to a motorcycle battery on a workbench, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "checklist",
+      "title": [
+       "RISIKONYA"
+      ],
+      "items": [
+       {
+        "text": "Nyiprat ke kulit",
+        "mark": "x",
+        "color": "red"
+       },
+       {
+        "text": "Kena mata",
+        "mark": "x",
+        "color": "red"
+       },
+       {
+        "text": "Kelistrikan rusak",
+        "mark": "x",
+        "color": "red"
+       }
+      ]
+     },
+     "title": [
+      "BAHAYA",
+      "NYIPRAT"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "solusi",
+   "vo": "Kalau aki udah soak, saran artikelnya ganti aki baru biar tegangan stabil. Ragu kondisinya? Cek aja di bengkel.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "SOLUSINYA"
+     ],
+     "items": [
+      {
+       "text": "Ganti aki baru",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Cek di bengkel",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Kuras air panas",
+       "mark": "x",
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "mechanic hands installing a new small battery into a motorcycle battery compartment, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "items": [
+       {
+        "icon": "battery",
+        "y": 1000,
+        "size": 170,
+        "label": "AKI BARU"
+       }
+      ],
+      "title": [
+       "GANTI BARU"
+      ]
+     },
+     "title": [
+      "GANTI",
+      "AKI BARU"
+     ],
+     "pill": "TEGANGAN STABIL",
+     "pill_color": "green"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu pernah coba trik ini? Komen, dan follow biar nggak kemakan mitos motor lagi.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "Otomotifnet",
+     "title": [
+      "PERNAH",
+      "COBA?"
+     ],
+     "badge": "MITOS VS FAKTA",
+     "next": "Nanti sore: hujan deras & angin kencang"
+    }
+   ]
+  }
+ ]
+}

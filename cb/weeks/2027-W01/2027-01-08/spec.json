@@ -1,0 +1,217 @@
+{
+ "date": "2027-01-08",
+ "no": "47",
+ "tag": "#TipsMotor",
+ "post_time": "11:45",
+ "thumb_title": [
+  "KACA HELM",
+  "BEREMBUN?"
+ ],
+ "yt_title": "Kaca Helm Berembun Pas Hujan? Jangan Dibuka, Lakuin 3 Hal Ini #shorts",
+ "caption": "Kaca helm berembun karena sirkulasi udara kurang dan beda suhu dalam-luar helm. Tipsnya (detikOto, GridOto): pakai anti-fog atau pinlock yang nempel rapat, buka lubang ventilasi, dan tetap tutup kaca helm pas hujan. Kamu pakai anti-fog nggak? 👇\n\n#helm #musimhujan #tipsmotor #safetyriding #hondacb #shorts",
+ "refs": "detikOto, GridOto",
+ "hero_prompt": "A motorcycle helmet visor covered in fog and raindrops, rider on a rainy city street at night, bokeh lights, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Kaca helm berembun pas hujan, jalan jadi nggak kelihatan. Jangan buru-buru dibuka.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "KACA HELM",
+      "BEREMBUN?"
+     ],
+     "rain": true,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.6,
+     "scene": "hero_alert",
+     "text": "NGGAK KELIHATAN!",
+     "icon": "warn"
+    }
+   ]
+  },
+  {
+   "id": "sebab",
+   "vo": "Penyebabnya, sirkulasi udara di dalam helm kurang, jadi suhu dalam dan luar helm bedanya jauh.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "inside view of a foggy helmet visor with condensation droplets, rainy street blurred outside, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "items": [
+       {
+        "icon": "drop",
+        "y": 1000,
+        "size": 160,
+        "label": "EMBUN"
+       }
+      ],
+      "title": [
+       "BEDA SUHU"
+      ],
+      "rain": true
+     },
+     "rain": true,
+     "title": [
+      "BEDA",
+      "SUHU"
+     ],
+     "pill": "SIRKULASI KURANG"
+    }
+   ]
+  },
+  {
+   "id": "antifog",
+   "vo": "Pertama, pakai cairan anti-fog, oles atau semprot secukupnya ke kaca helm.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "hand wiping the inside of a clear motorcycle helmet visor with a soft cloth, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "ANTI-FOG",
+      "color": "yellow",
+      "sub": "OLES SECUKUPNYA"
+     },
+     "title": [
+      "ANTI-FOG"
+     ],
+     "pill": "OLES / SEMPROT"
+    }
+   ]
+  },
+  {
+   "id": "pinlock",
+   "vo": "Bisa juga pakai lapisan anti-fog kayak pinlock. Pastikan nempel rapat, kalau ada celah udara, tetap berembun.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "close-up of an anti-fog insert lens fitted inside a motorcycle helmet visor, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "mythfact",
+      "myth": "Asal pasang\npasti bening",
+      "fact": "Harus rapat,\ntanpa celah"
+     },
+     "title": [
+      "HARUS",
+      "RAPAT"
+     ],
+     "color": "yellow"
+    },
+    {
+     "at": 0.5,
+     "scene": "mythfact",
+     "myth": "Asal pasang\npasti bening",
+     "fact": "Harus rapat,\ntanpa celah"
+    }
+   ]
+  },
+  {
+   "id": "ventilasi",
+   "vo": "Kedua, buka semua lubang ventilasi di helm biar udaranya muter.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "icons",
+     "items": [
+      {
+       "icon": "soundwave",
+       "x": 540,
+       "y": 1000,
+       "size": 170,
+       "label": "UDARA MUTER"
+      }
+     ],
+     "title": [
+      "BUKA",
+      "VENTILASI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tutup",
+   "vo": "Ketiga, kaca helm tetap ditutup pas hujan. Kacanya ngelindungin muka dari air dan kotoran. Kalau embun nggak hilang, menepi dulu di tempat aman.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "3 HAL TADI"
+     ],
+     "items": [
+      {
+       "text": "Anti-fog rapat",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Ventilasi dibuka",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Kaca tetap tutup",
+       "mark": "v",
+       "color": "green"
+      }
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "rider with closed helmet visor standing beside a parked motorcycle under a shelter in the rain, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "MENEPI DULU",
+      "color": "green",
+      "sub": "KALAU MASIH BUREM",
+      "rain": true
+     },
+     "rain": true,
+     "title": [
+      "MASIH BUREM?",
+      "MENEPI"
+     ],
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu pakai anti-fog atau pinlock? Komen, dan follow buat tips musim hujan lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "detikOto, GridOto",
+     "title": [
+      "ANTI-FOG",
+      "ATAU PINLOCK?"
+     ],
+     "badge": "TIPS MOTOR",
+     "next": "Nanti sore: CB pertama pakai knalpot 4-in-1"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "date": "2027-01-05",
+ "no": "44B",
+ "tag": "#SejarahCB",
+ "post_time": "18:00",
+ "thumb_title": [
+  "CB 1965",
+  "NANTANG EROPA"
+ ],
+ "yt_title": "Honda CB450 Tahun 1965 Dibikin Buat Nantang Motor Eropa 650 cc #shorts",
+ "caption": "Dream CB450 (di Amerika: CB450 Super Sport) lahir 1965: 2 silinder 450 cc DOHC, 43 PS, klaim Honda tenaganya nyamain motor Eropa 650 cc. Tapi penjualannya di Amerika seret, dan dari situ lahir CB750 Four. Kamu tim tenaga atas atau torsi bawah? 👇\n\n#hondacb #sejarahcb #motorklasik #motorjadul #cb450 #shorts",
+ "refs": "Honda Global (CB Stories)",
+ "hero_prompt": "A 1960s classic twin cylinder motorcycle with chrome tank panels parked in front of an old brick garage, golden hour, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Tahun enam puluh lima, Honda bikin CB yang sengaja dibuat buat nantang motor Eropa.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "CB 1965",
+      "VS EROPA"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.6,
+     "scene": "bigtext",
+     "text": "1965",
+     "color": "yellow",
+     "sub": "NANTANG MOTOR EROPA"
+    }
+   ]
+  },
+  {
+   "id": "nama",
+   "vo": "Namanya Dream CB450. Di Amerika dijual sebagai CB450 Super Sport, dan jadi motor andalan Honda waktu itu.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "vintage 1960s twin cylinder motorcycle with chrome fenders in a museum-like garage, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "DREAM CB450",
+      "color": "yellow",
+      "sub": "ANDALAN HONDA"
+     },
+     "title": [
+      "DREAM",
+      "CB450"
+     ],
+     "pill": "ANDALAN HONDA"
+    }
+   ]
+  },
+  {
+   "id": "mesin",
+   "vo": "Mesinnya dua silinder empat ratus lima puluh cc, DOHC, pendingin udara. Tenaganya empat puluh tiga PS di delapan ribu lima ratus rpm.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "close-up of an air-cooled twin cylinder vintage motorcycle engine with cooling fins and chrome, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "piston",
+      "title": [
+       "2 SILINDER",
+       "DOHC"
+      ]
+     },
+     "title": [
+      "450 CC",
+      "DOHC"
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "gauge",
+     "title": [
+      "43 PS"
+     ],
+     "value": [
+      0.2,
+      0.75
+     ],
+     "gauge_text": "8.500 RPM",
+     "gauge_color": "orange"
+    }
+   ]
+  },
+  {
+   "id": "klaim",
+   "vo": "Menurut Honda, tenaganya ngelewatin motor Eropa lima ratus cc, bahkan nyamain yang enam ratus lima puluh cc. Top speed-nya seratus delapan puluh kilometer per jam.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "KLAIM HONDA"
+     ],
+     "items": [
+      {
+       "text": "Lewati Eropa 500 cc",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Nyamain 650 cc",
+       "mark": "v",
+       "color": "green"
+      }
+     ]
+    },
+    {
+     "at": 0.6,
+     "scene": "bigtext",
+     "text": "180 KM/JAM",
+     "color": "yellow",
+     "sub": "TOP SPEED (KLAIM)"
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "vo": "Tapi ternyata penjualannya di Amerika seret. Orang sana lebih suka torsi santai, bukan kencang di putaran atas.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "TAPI...",
+     "color": "red",
+     "sub": "PENJUALAN SERET"
+    },
+    {
+     "at": 0.4,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "long empty american desert highway with a classic motorcycle parked on the shoulder, warm evening, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "mythfact",
+      "myth": "Tenaga atas\nitu segalanya",
+      "fact": "Pasar mau\ntorsi santai"
+     },
+     "title": [
+      "PASAR MAU",
+      "TORSI SANTAI"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "lahir",
+   "vo": "Dari situ Honda belajar, dan salah satu jawabannya lahir tahun enam puluh sembilan: CB750 Four.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "classic four cylinder motorcycle with four chrome exhaust pipes displayed in a vintage showroom, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "1969",
+      "color": "yellow",
+      "sub": "LAHIR CB750 FOUR"
+     },
+     "title": [
+      "LAHIR",
+      "CB750 FOUR"
+     ],
+     "pill": "1969",
+     "pill_color": "blue"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu lebih suka motor tenaga atas atau torsi bawah? Komen, dan follow buat sejarah CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "Honda Global",
+     "title": [
+      "TENAGA ATAS",
+      "ATAU TORSI?"
+     ],
+     "badge": "SEJARAH CB",
+     "next": "Besok: batas isi air aki"
+    }
+   ]
+  }
+ ],
+ "hero_url": "https://export-download.canva.com/Coe4c/DAHffNCoe4c/-1/0/0001-acbfffddc4784750b45b2d50529b672d.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUHUDZHV36Y%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T144040Z&X-Amz-Expires=85228&X-Amz-Signature=a11b9a4ed44280e9c6cb87dbc30ad782f78fca5c918e3ca7cb8fb385dac71096&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2002%20Jan%202027%2014%3A21%3A08%20GMT"
+}

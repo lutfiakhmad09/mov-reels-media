@@ -1,0 +1,189 @@
+{
+ "date": "2027-01-10",
+ "no": "49B",
+ "tag": "#SejarahCB",
+ "post_time": "18:00",
+ "thumb_title": [
+  "CB LANGKA",
+  "CUMA 1.050 UNIT"
+ ],
+ "yt_title": "Honda CB1100R 1981, Motor Balap Jalanan yang Awalnya Cuma Dibuat 1.050 Unit #shorts",
+ "caption": "CB1100R adalah basis balap yang tetap bisa dipakai di jalan: mesin CB900F dibesarkan jadi 1.062 cc, tangki aluminium 26 liter, menang di debutnya di Castrol Six Hour Australia (1980). Model 1981 dibatasi 1.050 unit lalu diperpanjang karena peminat banyak (Honda Global). Urusan balap tempatnya di sirkuit ya. Kamu pilih CB harian atau CB balap? 👇\n\n#hondacb #sejarahcb #motorklasik #cb1100r #motorlangka #shorts",
+ "refs": "Honda Global (CB Stories)",
+ "hero_prompt": "A rare early 1980s red and white half-fairing sport motorcycle parked in a vintage pit garage, dramatic light, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Honda pernah bikin CB yang awalnya cuma dibuat seribu lima puluh unit.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "CB LANGKA",
+      "1.050 UNIT"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.6,
+     "scene": "bigtext",
+     "text": "1.050 UNIT",
+     "color": "yellow",
+     "sub": "AWALNYA SEGINI"
+    }
+   ]
+  },
+  {
+   "id": "nama",
+   "vo": "Namanya CB1100R, model tahun delapan satu. Ini motor basis buat balap, tapi tetap bisa dipakai di jalan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "early 1980s red and white sport motorcycle with half fairing in a studio, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "CB1100R",
+      "color": "yellow",
+      "sub": "BASIS BALAP"
+     },
+     "title": [
+      "CB1100R",
+      "1981"
+     ],
+     "pill": "BASIS BALAP",
+     "pill_color": "red"
+    }
+   ]
+  },
+  {
+   "id": "mesin",
+   "vo": "Basisnya mesin dan rangka CB900F. Diameter silindernya diperbesar, jadi seribu enam puluh dua cc.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "piston",
+     "title": [
+      "BASIS",
+      "CB900F"
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "bigtext",
+     "text": "1.062 CC",
+     "color": "yellow",
+     "sub": "BORE DIPERBESAR"
+    }
+   ]
+  },
+  {
+   "id": "tangki",
+   "vo": "Tangkinya aluminium, isinya dua puluh enam liter, buat balap ketahanan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "close-up of a polished aluminium motorcycle fuel tank with red and white paint, vintage, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "26 LITER",
+      "color": "yellow",
+      "sub": "TANGKI ALUMINIUM"
+     },
+     "title": [
+      "TANGKI",
+      "ALUMINIUM"
+     ],
+     "pill": "26 LITER"
+    }
+   ]
+  },
+  {
+   "id": "menang",
+   "vo": "Debutnya di Castrol Six Hour Australia, Oktober delapan puluh, dan langsung menang.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "vintage endurance race pit lane scene with a red and white motorcycle, 1980s atmosphere, blurred crowd, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "MENANG",
+      "color": "green",
+      "sub": "DEBUT OKTOBER 1980"
+     },
+     "title": [
+      "DEBUT",
+      "LANGSUNG MENANG"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "terbatas",
+   "vo": "Model delapan satu dibatasi seribu lima puluh unit, lalu diperpanjang karena peminatnya banyak. Model delapan tiga jadi yang terakhir. Inget, urusan balap tempatnya di sirkuit ya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "PRODUKSI"
+     ],
+     "items": [
+      {
+       "text": "1981: 1.050 unit",
+       "mark": "1",
+       "color": "orange"
+      },
+      {
+       "text": "Diperpanjang",
+       "mark": "2",
+       "color": "orange"
+      },
+      {
+       "text": "1983 terakhir",
+       "mark": "3",
+       "color": "orange"
+      }
+     ]
+    },
+    {
+     "at": 0.7,
+     "scene": "bigtext",
+     "text": "DI SIRKUIT",
+     "color": "green",
+     "sub": "BUKAN DI JALAN RAYA"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Kamu pilih CB klasik harian atau CB balap? Komen, dan follow buat sejarah CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "Honda Global",
+     "title": [
+      "HARIAN ATAU",
+      "BALAP?"
+     ],
+     "badge": "SEJARAH CB"
+    }
+   ]
+  }
+ ]
+}

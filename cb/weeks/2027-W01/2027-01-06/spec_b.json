@@ -1,0 +1,277 @@
+{
+ "date": "2027-01-06",
+ "no": "45B",
+ "tag": "#CBTerbaru",
+ "post_time": "18:00",
+ "thumb_title": [
+  "CB 1979",
+  "LAHIR LAGI"
+ ],
+ "yt_title": "Honda CB1000F Baru Ternyata Terinspirasi CB750F Tahun 1979 #shorts",
+ "caption": "Tahun 1979 Honda merilis CB750F dan CB900F dengan gaya Flowing Line. Sekarang Honda UK menyebut CB1000F terinspirasi CB750F itu: 1.000 cc 4 silinder, 91 kW, 103 Nm, 214 kg, cornering ABS dan TFT 5 inci. Lebih ganteng yang lawas atau yang baru? 👇\n\n#hondacb #cb1000f #motorklasik #sejarahcb #retro #shorts",
+ "refs": "Honda Global, Honda UK",
+ "hero_prompt": "A modern retro four cylinder naked motorcycle with round headlight and classic striped fuel tank parked beside a 1979 style sport motorcycle, evening city, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Desain CB tahun tujuh sembilan ini lahir lagi, sekarang jadi seribu cc.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "CB 1979",
+      "LAHIR LAGI"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.6,
+     "scene": "bigtext",
+     "text": "1.000 CC",
+     "color": "yellow",
+     "sub": "VERSI BARU"
+    }
+   ]
+  },
+  {
+   "id": "lawas",
+   "vo": "Tahun tujuh sembilan, Honda ngeluarin CB750F dan CB900F. Mesinnya empat silinder segaris, DOHC, enam belas klep, pendingin udara.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "1979 style sport motorcycle with four cylinder air-cooled engine and four exhaust pipes, studio light, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "piston",
+      "title": [
+       "4 SILINDER",
+       "16 KLEP"
+      ]
+     },
+     "title": [
+      "CB750F",
+      "& CB900F"
+     ],
+     "pill": "4 SILINDER DOHC"
+    },
+    {
+     "at": 0.55,
+     "scene": "piston",
+     "title": [
+      "16 KLEP",
+      "AIR-COOLED"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flowing",
+   "vo": "Gayanya disebut Flowing Line. Tangki, tutup samping, sampai buntut nyatu jadi satu garis sporty.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "side profile of a classic 1980 sport motorcycle showing fuel tank, side cover and tail in one flowing line, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "FLOWING LINE",
+      "color": "yellow",
+      "sub": "TANGKI SAMPAI BUNTUT"
+     },
+     "title": [
+      "FLOWING",
+      "LINE"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "baru",
+   "vo": "Nah, Honda Inggris bilang CB1000F baru terinspirasi CB750F itu. Ada tangki retro, lampu bulat, dan garis ala Freddie Spencer.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "modern retro naked motorcycle with round LED headlight and striped retro fuel tank, urban street at dusk, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "checklist",
+      "title": [
+       "CIRI RETRO"
+      ],
+      "items": [
+       {
+        "text": "Tangki retro",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Lampu bulat",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Garis ala Spencer",
+        "mark": "v",
+        "color": "green"
+       }
+      ]
+     },
+     "title": [
+      "CB1000F"
+     ],
+     "pill": "TERINSPIRASI CB750F",
+     "pill_color": "blue"
+    },
+    {
+     "at": 0.55,
+     "scene": "checklist",
+     "title": [
+      "CIRI RETRO"
+     ],
+     "items": [
+      {
+       "text": "Tangki retro",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Lampu bulat",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Garis ala Spencer",
+       "mark": "v",
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spek",
+   "vo": "Mesinnya seribu cc empat silinder, tenaga sembilan puluh satu kilowatt, torsi seratus tiga Newton meter, bobot dua ratus empat belas kilo.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "gauge",
+     "title": [
+      "91 KW"
+     ],
+     "value": [
+      0.2,
+      0.85
+     ],
+     "gauge_text": "103 NM",
+     "gauge_color": "orange"
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "214 KG",
+     "color": "yellow",
+     "sub": "BOBOT ISI"
+    }
+   ]
+  },
+  {
+   "id": "fitur",
+   "vo": "Fiturnya modern: IMU enam sumbu, cornering ABS, tiga riding mode, dan layar TFT lima inci.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "glowing color TFT dashboard of a modern motorcycle at night, close-up, blurred city lights, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "checklist",
+      "title": [
+       "FITUR BARU"
+      ],
+      "items": [
+       {
+        "text": "IMU 6 sumbu",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Cornering ABS",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "TFT 5 inci",
+        "mark": "v",
+        "color": "green"
+       }
+      ]
+     },
+     "title": [
+      "FITUR",
+      "MODERN"
+     ]
+    },
+    {
+     "at": 0.45,
+     "scene": "checklist",
+     "title": [
+      "FITUR BARU"
+     ],
+     "items": [
+      {
+       "text": "IMU 6 sumbu",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Cornering ABS",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "3 riding mode",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "TFT 5 inci",
+       "mark": "v",
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Lebih ganteng yang tahun tujuh sembilan atau versi baru? Komen, dan follow buat cerita CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "Honda Global, Honda UK",
+     "title": [
+      "LAWAS ATAU",
+      "BARU?"
+     ],
+     "badge": "CB TERBARU",
+     "next": "Besok: jadwal servis CB150R"
+    }
+   ]
+  }
+ ],
+ "hero_url": "https://export-download.canva.com/j8vHs/DAHffJj8vHs/-1/0/0001-f7fc593ac24e497e83fe91961ae7f81f.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUHUDZHV36Y%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T230659Z&X-Amz-Expires=56937&X-Amz-Signature=cc1dbdd300bbbaead5e9f437d932a3d9249d2f23e9332d4487264c01a99fc6ab&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2002%20Jan%202027%2014%3A55%3A56%20GMT"
+}

@@ -1,0 +1,217 @@
+{
+ "date": "2027-01-07",
+ "no": "46",
+ "tag": "#TipsCB",
+ "post_time": "11:45",
+ "thumb_title": [
+  "CB150R",
+  "SERVIS KAPAN?"
+ ],
+ "yt_title": "Honda CB150R Wajib Servis Tiap 4.000 Km, Ini Daftar yang Dicek #shorts",
+ "caption": "Panduan perawatan AHM untuk CB150R generasi awal (dikutip Otomotifnet): servis tiap 4.000 km, oli 1.000 ml SAE 10W-30, busi ganti tiap 8.000 km, filter udara basah sekitar 16.000 km, coolant dicek tiap 8.000 km dan dikuras tiap 2 tahun. Tetap cocokkan dengan buku servis motormu ya. Udah berapa km dari servis terakhir? 👇\n\n#hondacb #cb150r #tipscb #servismotor #perawatanmotor #shorts",
+ "refs": "Otomotifnet (panduan AHM)",
+ "hero_prompt": "A modern naked sport motorcycle on a service stand in a clean workshop, mechanic hands with tools, bright light, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Punya CB150R? Ada jadwal servis yang sering kelewat.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "CB150R",
+      "SERVIS KAPAN?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.6,
+     "scene": "bigtext",
+     "text": "SERING KELEWAT",
+     "color": "yellow",
+     "sub": "CEK JADWALNYA"
+    }
+   ]
+  },
+  {
+   "id": "jadwal",
+   "vo": "Menurut panduan Astra Honda Motor yang dikutip Otomotifnet, CB150R generasi awal servis tiap empat ribu kilo. Tetap cocokin sama buku servismu.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "4.000 KM",
+     "color": "yellow",
+     "sub": "SERVIS BERKALA"
+    },
+    {
+     "at": 0.6,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "open motorcycle service booklet next to wrenches on a workshop table, no readable text, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "BUKU SERVIS",
+      "color": "green",
+      "sub": "TETAP DICOCOKIN"
+     },
+     "title": [
+      "CEK BUKU",
+      "SERVIS"
+     ],
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "id": "oli",
+   "vo": "Oli mesin ganti tiap empat ribu kilo, lebih cepat kalau sering macet. Volumenya seribu mili, SAE sepuluh W tiga puluh.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "mechanic pouring fresh golden engine oil into a motorcycle engine filler hole with a funnel, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "items": [
+       {
+        "icon": "oil",
+        "y": 1000,
+        "size": 170,
+        "label": "1.000 ML"
+       }
+      ],
+      "title": [
+       "GANTI OLI"
+      ]
+     },
+     "title": [
+      "OLI MESIN"
+     ],
+     "pill": "1.000 ML  10W-30"
+    }
+   ]
+  },
+  {
+   "id": "busi",
+   "vo": "Busi ganti tiap delapan ribu kilo, celahnya nol koma tujuh sampai nol koma delapan mili.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "new spark plug and a feeler gauge on a clean workbench, macro shot, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "plug",
+      "title": [
+       "BUSI"
+      ],
+      "big": "8.000 KM"
+     },
+     "title": [
+      "BUSI",
+      "8.000 KM"
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "bigtext",
+     "text": "0,7-0,8 MM",
+     "color": "yellow",
+     "sub": "CELAH BUSI"
+    }
+   ]
+  },
+  {
+   "id": "filter",
+   "vo": "Filter udaranya tipe basah, umurnya sekitar enam belas ribu kilo. Jangan disemprot angin ya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "motorcycle air filter element held in a mechanic hand, workshop background, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "16.000 KM",
+      "color": "yellow",
+      "sub": "FILTER UDARA BASAH"
+     },
+     "title": [
+      "FILTER",
+      "TIPE BASAH"
+     ],
+     "pill": "16.000 KM"
+    },
+    {
+     "at": 0.55,
+     "scene": "mythfact",
+     "myth": "Filter disemprot\nangin biar bersih",
+     "fact": "Tipe basah\njangan disemprot"
+    }
+   ]
+  },
+  {
+   "id": "lain",
+   "vo": "Coolant dicek tiap delapan ribu kilo, dikuras tiap dua tahun. Rantai, kampas rem, dan tekanan ban juga dicek. Paling aman di bengkel resmi.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "CEK JUGA"
+     ],
+     "items": [
+      {
+       "text": "Coolant 8.000 km",
+       "mark": "v",
+       "color": "blue"
+      },
+      {
+       "text": "Kuras 2 tahun",
+       "mark": "v",
+       "color": "blue"
+      },
+      {
+       "text": "Rantai & kampas",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Tekanan ban",
+       "mark": "v",
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Udah berapa kilo dari servis terakhir? Komen, dan follow buat tips CB lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "Otomotifnet (AHM)",
+     "title": [
+      "UDAH BERAPA",
+      "KILO?"
+     ],
+     "badge": "TIPS CB",
+     "next": "Nanti sore: ngerem di tikungan pas hujan"
+    }
+   ]
+  }
+ ]
+}

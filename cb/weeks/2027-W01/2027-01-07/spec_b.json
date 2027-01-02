@@ -1,0 +1,212 @@
+{
+ "date": "2027-01-07",
+ "no": "46B",
+ "tag": "#SafetyRiding",
+ "post_time": "18:00",
+ "thumb_title": [
+  "NGEREM DI",
+  "TIKUNGAN?"
+ ],
+ "yt_title": "Ngerem di Tikungan Pas Hujan Bisa Bikin Ban Selip, Begini Cara Amannya #shorts",
+ "caption": "Pas hujan, selesaikan pengereman sebelum masuk tikungan saat motor masih tegak. Kalau terpaksa ngerem di tengah tikungan, pakai rem belakang pelan, hindari rem depan, dan jangan miring berlebihan (Otomotifnet). Share ke temen yang suka motoran pas hujan! 👇\n\n#safetyriding #musimhujan #tipsmotor #motoranaman #hondacb #shorts",
+ "refs": "Otomotifnet",
+ "hero_prompt": "A motorcycle approaching a wet curved mountain road in the rain, reflections on asphalt, cinematic, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Ngerem mendadak di tikungan pas hujan, ban bisa langsung kehilangan grip.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "NGEREM DI",
+      "TIKUNGAN?"
+     ],
+     "rain": true,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.6,
+     "scene": "hero_alert",
+     "text": "SELIP!",
+     "icon": "warn"
+    }
+   ]
+  },
+  {
+   "id": "kunci",
+   "vo": "Kuncinya, selesaikan pengereman sebelum masuk tikungan, selagi motor masih tegak.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "motorcycle riding upright and slowing down on a straight wet road just before a curve, rain, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "REM DULU",
+      "color": "green",
+      "sub": "SEBELUM TIKUNGAN",
+      "rain": true
+     },
+     "rain": true,
+     "title": [
+      "REM",
+      "SEBELUM BELOK"
+     ],
+     "color": "green",
+     "pill": "MOTOR MASIH TEGAK",
+     "pill_color": "green"
+    }
+   ]
+  },
+  {
+   "id": "grip",
+   "vo": "Pas motor miring, grip ban kebagi buat belok. Kalau ditambah ngerem keras, ban gampang lepas.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "wheel",
+     "title": [
+      "GRIP",
+      "KEBAGI"
+     ],
+     "label": "BELOK + REM",
+     "zoomin": 0.15
+    },
+    {
+     "at": 0.6,
+     "scene": "hero_alert",
+     "text": "BAN LEPAS!",
+     "icon": "warn"
+    }
+   ]
+  },
+  {
+   "id": "terpaksa",
+   "vo": "Kalau terpaksa ngerem di tengah tikungan, pakai rem belakang, pelan. Hindari rem depan, karena roda depan lagi nggak lurus.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "close-up of a wet motorcycle rear wheel and brake on a rainy curve, water droplets, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "mythfact",
+      "myth": "Tengah tikungan\nrem depan keras",
+      "fact": "Rem belakang\npelan-pelan"
+     },
+     "rain": true,
+     "title": [
+      "TERPAKSA?",
+      "REM BELAKANG"
+     ],
+     "pill": "PELAN",
+     "pill_color": "green"
+    },
+    {
+     "at": 0.5,
+     "scene": "mythfact",
+     "myth": "Tengah tikungan\nrem depan keras",
+     "fact": "Rem belakang\npelan-pelan"
+    }
+   ]
+  },
+  {
+   "id": "miring",
+   "vo": "Terus jangan miringin motor berlebihan kayak pas jalan kering.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "motorcycle leaning only slightly through a wet curve, spray from tires, overcast sky, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "hero_alert",
+      "text": "JANGAN MIRING!",
+      "icon": "warn"
+     },
+     "rain": true,
+     "title": [
+      "JANGAN",
+      "MIRING BANGET"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "pelan",
+   "vo": "Kurangi kecepatan jauh sebelum tikungan dan jaga jarak sama kendaraan depan. Aspal basah butuh jarak ngerem lebih panjang. Lebih baik pelan daripada jatuh.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "checklist",
+     "title": [
+      "INGET YA"
+     ],
+     "items": [
+      {
+       "text": "Pelan sebelum belok",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Jaga jarak",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Rem mendadak",
+       "mark": "x",
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "at": 0.55,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "two motorcycles riding with safe distance on a rainy road, rear view, wet reflections, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "bigtext",
+      "text": "PELAN > JATUH",
+      "color": "green",
+      "rain": true
+     },
+     "rain": true,
+     "title": [
+      "JAGA",
+      "JARAK"
+     ],
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Simpan, share ke temen yang suka motoran pas hujan, dan follow buat tips aman lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "Otomotifnet",
+     "title": [
+      "SIMPAN &",
+      "SHARE!"
+     ],
+     "badge": "SAFETY RIDING",
+     "next": "Besok: kaca helm berembun pas hujan"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "date": "2027-01-06",
+ "no": "45",
+ "tag": "#TipsMotor",
+ "post_time": "11:45",
+ "thumb_title": [
+  "AIR AKI",
+  "JANGAN PENUH!"
+ ],
+ "yt_title": "Isi Air Aki Basah Jangan Lewat Garis Upper, Ini Efeknya Kalau Kepenuhan #shorts",
+ "caption": "Aki basah punya garis upper dan lower, airnya harus di antara keduanya. Kepenuhan bikin air meluber dan korosi, berat jenis turun, aki jadi nggak maksimal. Pakai air aki aquades, dan pakai sarung tangan. Terakhir kapan kamu cek air aki? 👇\n\n#akimotor #tipsmotor #perawatanmotor #motorlawas #hondacb #shorts",
+ "refs": "GridOto",
+ "hero_prompt": "Close-up of a translucent motorcycle wet battery with liquid level visible, mechanic gloves nearby, workshop light, photorealistic, cinematic, vertical composition, no logos, no text, no license plate, face not visible",
+ "segments": [
+  {
+   "id": "hook",
+   "vo": "Isi air aki sampai penuh biar awet? Justru bisa bikin masalah.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "hero",
+     "title": [
+      "AIR AKI",
+      "DIPENUHIN?"
+     ],
+     "rain": false,
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "at": 0.6,
+     "scene": "bigtext",
+     "text": "JANGAN!",
+     "color": "red",
+     "sub": "ADA BATASNYA"
+    }
+   ]
+  },
+  {
+   "id": "garis",
+   "vo": "Aki basah punya dua garis, upper dan lower. Airnya harus di antara dua garis itu, jangan lewat upper.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p1.jpg",
+     "prompt": "side of a translucent lead acid motorcycle battery showing liquid level between two molded lines, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "checklist",
+      "title": [
+       "BATASNYA"
+      ],
+      "items": [
+       {
+        "text": "Di bawah upper",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Di atas lower",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Lewat upper",
+        "mark": "x",
+        "color": "red"
+       }
+      ]
+     },
+     "title": [
+      "UPPER &",
+      "LOWER"
+     ],
+     "pill": "AIR DI TENGAH",
+     "pill_color": "green"
+    },
+    {
+     "at": 0.5,
+     "scene": "checklist",
+     "title": [
+      "BATASNYA"
+     ],
+     "items": [
+      {
+       "text": "Di bawah upper",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Di atas lower",
+       "mark": "v",
+       "color": "green"
+      },
+      {
+       "text": "Lewat upper",
+       "mark": "x",
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "air",
+   "vo": "Pakai air aki aquades, yang biasa disebut air aki biru. Jangan asal air.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p2.jpg",
+     "prompt": "gloved hand carefully pouring distilled water from a plastic bottle into a motorcycle battery cell, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "icons",
+      "items": [
+       {
+        "icon": "drop",
+        "y": 1000,
+        "size": 170,
+        "label": "AQUADES"
+       }
+      ],
+      "title": [
+       "AIR AKI",
+       "BIRU"
+      ]
+     },
+     "title": [
+      "PAKAI",
+      "AQUADES"
+     ],
+     "pill": "AIR AKI BIRU",
+     "pill_color": "blue"
+    }
+   ]
+  },
+  {
+   "id": "luber",
+   "vo": "Kalau kepenuhan, air gampang keluar lewat lubang tutup aki. Bagian sekitarnya bisa korosi dan karatan.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "photo",
+     "img": "p3.jpg",
+     "prompt": "corroded rusty metal bracket and battery terminal with white crust on an old motorcycle, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "hero_alert",
+      "text": "KOROSI!",
+      "icon": "warn"
+     },
+     "title": [
+      "MELUBER",
+      "= KOROSI"
+     ],
+     "color": "yellow"
+    },
+    {
+     "at": 0.6,
+     "scene": "hero_alert",
+     "text": "KARATAN!",
+     "icon": "warn"
+    }
+   ]
+  },
+  {
+   "id": "bj",
+   "vo": "Menurut Battery Technical Advisor Astra Otoparts di GridOto, kelebihan air juga bikin berat jenis turun. Idealnya satu koma dua lima nol sampai satu koma dua delapan nol.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "bigtext",
+     "text": "1,250 - 1,280",
+     "color": "yellow",
+     "sub": "BERAT JENIS IDEAL"
+    },
+    {
+     "at": 0.55,
+     "scene": "gauge",
+     "title": [
+      "BERAT JENIS",
+      "TURUN"
+     ],
+     "value": [
+      0.75,
+      0.3
+     ],
+     "gauge_text": "KEBANYAKAN AIR",
+     "gauge_color": "red"
+    }
+   ]
+  },
+  {
+   "id": "efek",
+   "vo": "Efeknya arus aki nggak maksimal, mesin lebih susah distarter. Pas ngecek, pakai sarung tangan, cairannya asam. Ragu? Cek di bengkel.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "icons",
+     "items": [
+      {
+       "icon": "battery",
+       "x": 540,
+       "y": 1000,
+       "size": 170,
+       "label": "ARUS LEMAH"
+      }
+     ],
+     "title": [
+      "SUSAH",
+      "DISTARTER"
+     ]
+    },
+    {
+     "at": 0.5,
+     "scene": "photo",
+     "img": "p4.jpg",
+     "prompt": "mechanic wearing rubber gloves checking a motorcycle battery in a repair shop, photorealistic, natural light, shallow depth of field, no logos, no text, no license plate, face not visible",
+     "fallback": {
+      "at": 0,
+      "scene": "checklist",
+      "title": [
+       "AMAN NGECEK"
+      ],
+      "items": [
+       {
+        "text": "Sarung tangan",
+        "mark": "v",
+        "color": "green"
+       },
+       {
+        "text": "Cek di bengkel",
+        "mark": "v",
+        "color": "green"
+       }
+      ]
+     },
+     "title": [
+      "PAKAI",
+      "SARUNG TANGAN"
+     ],
+     "color": "green",
+     "pill": "CAIRANNYA ASAM",
+     "pill_color": "red"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "vo": "Terakhir kapan kamu cek air aki? Komen, dan follow buat tips perawatan lainnya.",
+   "beats": [
+    {
+     "at": 0,
+     "scene": "cta",
+     "refs": "GridOto",
+     "title": [
+      "TERAKHIR",
+      "CEK KAPAN?"
+     ],
+     "badge": "TIPS MOTOR",
+     "next": "Nanti sore: CB tahun 1979 lahir lagi"
+    }
+   ]
+  }
+ ]
+}
